@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poranna Gazeta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#06080c;--panel:#0b0f16;--panel2:#10161f;--line:#1a2331;--line2:#243044;
+  --text:#e4ebf5;--muted:#7d8aa0;--dim:#4d5a6e;
+  --cyan:#3dd6ff;--cyan-s:rgba(61,214,255,.12);
+  --amber:#ffb84d;--amber-s:rgba(255,184,77,.12);
+  --red:#ff5f5f;--red-s:rgba(255,95,95,.12);
+  --green:#3ee39b;--green-s:rgba(62,227,155,.12);
+  --r:14px;--mono:'JetBrains Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 'Space Grotesk',system-ui,sans-serif}
+body{background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:32px 32px;background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% -10%,rgba(61,214,255,.10),transparent 60%),linear-gradient(var(--bg),transparent 30%,transparent 70%,var(--bg));opacity:.95;z-index:0}
+.wrap{position:relative;z-index:1;max-width:1100px;margin:0 auto;padding:14px 14px 60px}
+
+/* top bar */
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 2px 12px}
+.brand{font-weight:700;font-size:20px;letter-spacing:.02em}
+.brand span{color:var(--cyan)}
+.badge{font:600 11px var(--mono);letter-spacing:.08em;padding:4px 8px;border-radius:6px;border:1px solid var(--line2);color:var(--muted);text-transform:uppercase}
+.badge.live{color:var(--green);border-color:rgba(62,227,155,.35);display:flex;align-items:center;gap:6px}
+.badge.live i{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 8px var(--green)}
+.badge.demo{color:var(--amber);border-color:rgba(255,184,77,.35)}
+.clock{margin-left:auto;font:600 22px var(--mono);color:var(--cyan);text-shadow:0 0 14px rgba(61,214,255,.45)}
+.date{font:12px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+
+/* ticker */
+.ticker{position:relative;overflow:hidden;border:1px solid var(--line2);border-radius:10px;background:var(--panel);height:38px;display:flex;align-items:center}
+.ticker .lbl{flex:none;height:100%;display:flex;align-items:center;padding:0 12px;font:600 11px var(--mono);letter-spacing:.1em;color:var(--bg);background:var(--cyan);z-index:2}
+.ticker .track{display:flex;white-space:nowrap;animation:tick 60s linear infinite;padding-left:16px}
+.ticker:hover .track{animation-play-state:paused}
+.ticker .track span{margin-right:36px;font-size:14px;color:var(--text)}
+.ticker .track span::before{content:"▸ ";color:var(--cyan)}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* panels */
+.grid{display:grid;gap:12px;margin-top:12px;grid-template-columns:1fr}
+@media(min-width:860px){.grid.hero{grid-template-columns:5fr 7fr}}
+.panel{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line2);border-radius:var(--r);padding:14px 16px;position:relative;overflow:hidden}
+.panel::after{content:"";position:absolute;top:0;left:16px;right:16px;height:1px;background:linear-gradient(90deg,transparent,rgba(61,214,255,.5),transparent)}
+.ph{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.ph h2{margin:0;font:600 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.ph .st{margin-left:auto}
+.pill{font:600 11px var(--mono);padding:3px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:.06em}
+.pill.ok{background:var(--green-s);color:var(--green)}.pill.uwaga{background:var(--amber-s);color:var(--amber)}.pill.utrudnienia{background:var(--red-s);color:var(--red)}
+
+/* summary */
+.summary p{margin:0 0 6px;font-size:16px}.summary p:first-child{font-size:18px;font-weight:500}
+
+/* weather */
+.wnow{display:flex;align-items:center;gap:14px}
+.wicon{width:72px;height:72px;flex:none}
+.wtemp{font:600 54px/1 var(--mono);letter-spacing:-.03em}
+.wtemp sup{font-size:22px;color:var(--muted)}
+.wdesc{color:var(--muted);font-size:14px}
+.wstats{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:12px 0}
+.wstats div{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 8px}
+.wstats b{display:block;font:600 13px var(--mono);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wstats small{font-size:11px;color:var(--dim);text-transform:uppercase;letter-spacing:.06em}
+.chart{width:100%;height:110px;display:block}
+.wnote{font-size:13px;color:var(--muted);margin-top:8px}
+.warn{margin-top:8px;padding:8px 10px;border-radius:8px;font-size:13px;background:var(--amber-s);color:var(--amber);border:1px solid rgba(255,184,77,.3)}
+.warn.l2{background:var(--red-s);color:var(--red);border-color:rgba(255,95,95,.35)}
+.tip{margin-top:8px;font-size:14px}.tip::before{content:"→ ";color:var(--cyan)}
+
+/* map */
+.map{width:100%;height:auto;display:block;border-radius:10px;background:radial-gradient(ellipse at 50% 40%,#0e1724,#070a10)}
+.map .road{fill:none;stroke-linecap:round}
+.map .lbl{font:10px var(--mono);fill:var(--muted);paint-order:stroke;stroke:#070a10;stroke-width:3px}
+.map .city{font:600 11px 'Space Grotesk',system-ui,sans-serif;fill:var(--text);paint-order:stroke;stroke:#070a10;stroke-width:3px}
+.map .rid{font:600 9px var(--mono);fill:var(--bg)}
+.pin{cursor:pointer}
+.pin .pulse{transform-origin:center;transform-box:fill-box;animation:pulse 1.8s ease-out infinite}
+@keyframes pulse{from{transform:scale(.6);opacity:.9}to{transform:scale(2.6);opacity:0}}
+.route{stroke-dasharray:6 6;animation:dash 1.2s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-12}}
+.rsum{font-size:14px;margin:10px 0 6px}
+.alist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.alist li{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:8px;background:var(--bg);border:1px solid var(--line);cursor:pointer}
+.alist li.on{border-color:var(--cyan);box-shadow:0 0 0 1px var(--cyan) inset}
+.sev{flex:none;width:8px;height:8px;border-radius:50%;margin-top:7px}
+.sev.high{background:var(--red);box-shadow:0 0 8px var(--red)}.sev.mid{background:var(--amber);box-shadow:0 0 8px var(--amber)}.sev.low{background:var(--cyan);box-shadow:0 0 8px var(--cyan)}
+.alist .rd{font:600 11px var(--mono);color:var(--muted);margin-right:6px}
+.alist .dt{display:block;color:var(--muted);font-size:13px}
+.alist a{color:var(--cyan);text-decoration:none;font-size:12px}
+
+/* tiles */
+.tiles{display:grid;gap:10px;grid-template-columns:repeat(2,1fr);margin-top:12px}
+@media(min-width:640px){.tiles{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:640px) and (max-width:979px){.tiles{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:980px){.tiles{grid-template-columns:repeat(7,1fr)}}
+.tile{all:unset;box-sizing:border-box;cursor:pointer;background:var(--panel);border:1px solid var(--line2);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:2px;min-height:86px;transition:border-color .15s,transform .15s}
+.tile:hover{border-color:var(--cyan)}
+.tile[aria-pressed=true]{border-color:var(--cyan);background:linear-gradient(180deg,var(--cyan-s),var(--panel));box-shadow:0 0 18px rgba(61,214,255,.15)}
+.tile:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.tile .tn{font:600 10px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.tile .tc{font:600 28px/1.1 var(--mono)}
+.tile .tc em{font-style:normal;font-size:12px;color:var(--amber);margin-left:6px}
+.tile .th{font-size:12px;color:var(--muted);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+
+/* feed */
+.fbar{display:flex;gap:10px;align-items:center;margin:18px 0 6px}
+.fbar h2{margin:0;font:600 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.search{margin-left:auto;width:min(280px,55%);background:var(--panel);border:1px solid var(--line2);border-radius:8px;color:var(--text);padding:8px 10px;font:inherit;font-size:14px}
+.search:focus{outline:2px solid var(--cyan);outline-offset:1px}
+.sech{font:600 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);margin:18px 0 6px;display:flex;align-items:center;gap:8px}
+.sech::after{content:"";flex:1;height:1px;background:var(--line2)}
+.card{background:var(--panel);border:1px solid var(--line2);border-left:3px solid var(--line2);border-radius:10px;margin:8px 0;overflow:hidden}
+.card.imp{border-left-color:var(--amber)}
+.card.read{opacity:.5}
+.card summary{list-style:none;cursor:pointer;padding:12px 14px}
+.card summary::-webkit-details-marker{display:none}
+.card summary:focus-visible{outline:2px solid var(--cyan);outline-offset:-2px}
+.card .t{font-weight:600;font-size:16px;line-height:1.35}
+.card .t .flag{font:600 10px var(--mono);color:var(--amber);letter-spacing:.08em;margin-right:6px;vertical-align:2px}
+.card .meta{font:600 11px var(--mono);color:var(--amber);margin-top:4px;letter-spacing:.04em}
+.card .lead{color:var(--muted);margin-top:3px;font-size:14px}
+.card .more{padding:2px 14px 12px;border-top:1px dashed var(--line2)}
+.card .more p{margin:10px 0 0}
+.why{background:var(--cyan-s);border-radius:8px;padding:8px 10px}
+.why b{color:var(--cyan);font:600 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;margin-right:6px}
+.src{margin-top:10px;font-size:13px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.src a{color:var(--cyan);text-decoration:none}
+.mark{margin-left:auto;background:none;border:1px solid var(--line2);color:var(--muted);border-radius:6px;padding:6px 10px;font:12px var(--mono);cursor:pointer;min-height:32px}
+.empty{color:var(--dim);font:13px var(--mono);padding:4px 2px}
+.err{color:var(--red)}
+.foot{margin-top:28px;font:11px var(--mono);color:var(--dim);text-align:center}
+.boot{opacity:0;transform:translateY(8px);animation:boot .5s ease forwards}
+@keyframes boot{to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.boot{opacity:1;transform:none}.ticker .track{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="brand">PORANNA<span>/</span>GAZETA</div>
+    <span class="badge live"><i></i><span id="ed">wydanie</span></span>
+    <span class="badge demo" id="demo" hidden>przykład</span>
+    <div style="margin-left:auto;text-align:right">
+      <div class="clock" id="clock">--:--</div>
+      <div class="date" id="date"></div>
+    </div>
+  </div>
+
+  <div class="ticker" aria-label="Najważniejsze nagłówki"><div class="lbl">NA ŻYWO</div><div class="track" id="ticker"></div></div>
+
+  <div class="panel summary boot" style="margin-top:12px" id="sumP">
+    <div class="ph"><h2>Podsumowanie dnia</h2></div>
+    <div id="summary"></div>
+  </div>
+
+  <div class="grid hero">
+    <div class="panel boot" style="animation-delay:.08s" id="wP">
+      <div class="ph"><h2>Pogoda</h2><span class="date st" id="wplace"></span></div>
+      <div id="weather"></div>
+    </div>
+    <div class="panel boot" style="animation-delay:.16s" id="rP">
+      <div class="ph"><h2>Drogi</h2><span class="st" id="rstat"></span></div>
+      <div id="mapBox"></div>
+      <p class="rsum" id="rsum"></p>
+      <ul class="alist" id="alist"></ul>
+    </div>
+  </div>
+
+  <div class="tiles" id="tiles" role="toolbar" aria-label="Sekcje"></div>
+
+  <div class="fbar"><h2 id="ftitle">Wszystkie wiadomości</h2><input class="search" id="q" type="search" placeholder="Szukaj…" aria-label="Szukaj w wydaniu"></div>
+  <main id="main"></main>
+  <div class="foot" id="foot"></div>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let D=null,active='all',readSet=new Set(),selAlert=-1;
+
+/* ---------- clock ---------- */
+function tickClock(){const n=new Date();$('#clock').textContent=n.toLocaleTimeString('pl-PL',{hour:'2-digit',minute:'2-digit'})}
+tickClock();setInterval(tickClock,10000);
+
+/* ---------- weather icons ---------- */
+function icon(k){
+  const sun='<g class="sunr"><circle cx="36" cy="30" r="11" fill="#ffb84d"/><g stroke="#ffb84d" stroke-width="3" stroke-linecap="round">'+[0,45,90,135,180,225,270,315].map(a=>`<line x1="36" y1="11" x2="36" y2="15" transform="rotate(${a} 36 30)"/>`).join('')+'</g></g>';
+  const cloud=(x=0,y=0,c='#9fb3cc')=>`<path transform="translate(${x} ${y})" d="M20 54h34a12 12 0 0 0 0-24 16 16 0 0 0-30-4 12 12 0 0 0-4 28z" fill="${c}"/>`;
+  const drops='<g stroke="#3dd6ff" stroke-width="3" stroke-linecap="round"><line x1="26" y1="60" x2="23" y2="68"><animate attributeName="opacity" values="1;.2;1" dur="1s" repeatCount="indefinite"/></line><line x1="38" y1="60" x2="35" y2="68"><animate attributeName="opacity" values=".2;1;.2" dur="1s" repeatCount="indefinite"/></line><line x1="50" y1="60" x2="47" y2="68"><animate attributeName="opacity" values="1;.2;1" dur="1s" begin=".3s" repeatCount="indefinite"/></line></g>';
+  const snow='<g fill="#e4ebf5"><circle cx="26" cy="64" r="2.5"/><circle cx="38" cy="68" r="2.5"/><circle cx="50" cy="64" r="2.5"/></g>';
+  const bolt='<path d="M38 56l-6 10h6l-4 8 10-12h-6l4-6z" fill="#ffb84d"/>';
+  const fog='<g stroke="#7d8aa0" stroke-width="3" stroke-linecap="round"><line x1="14" y1="40" x2="58" y2="40"/><line x1="18" y1="48" x2="62" y2="48"/><line x1="12" y1="56" x2="54" y2="56"/></g>';
+  const m={sun:sun,partly:sun+cloud(4,6),cloud:cloud(0,0,'#6f8299')+cloud(6,4),rain:cloud()+drops,snow:cloud()+snow,storm:cloud(0,0,'#6f8299')+bolt,fog:fog};
+  return `<svg class="wicon" viewBox="0 0 72 72" aria-hidden="true">${m[k]||m.cloud}</svg>`;
+}
+
+/* ---------- hourly chart ---------- */
+function hourly(h){
+  if(!h||!h.length) return '';
+  const W=320,H=110,pl=6,pr=6,pt=18,pb=20,n=h.length;
+  const ts=h.map(x=>x.t),mn=Math.min(...ts)-1,mx=Math.max(...ts)+1;
+  const pmax=Math.max(2,...h.map(x=>x.p||0));
+  const X=i=>pl+i*(W-pl-pr)/(n-1),Y=t=>pt+(mx-t)/(mx-mn)*(H-pt-pb);
+  const line=h.map((x,i)=>`${i?'L':'M'}${X(i).toFixed(1)} ${Y(x.t).toFixed(1)}`).join('');
+  const area=line+`L${X(n-1)} ${H-pb}L${X(0)} ${H-pb}Z`;
+  const bw=(W-pl-pr)/(n-1)*.45;
+  const bars=h.map((x,i)=>x.p?`<rect x="${(X(i)-bw/2).toFixed(1)}" y="${(H-pb-(x.p/pmax)*30).toFixed(1)}" width="${bw.toFixed(1)}" height="${((x.p/pmax)*30).toFixed(1)}" rx="2" fill="rgba(61,214,255,.35)"/>`:'').join('');
+  const lbl=h.map((x,i)=>`<text x="${X(i)}" y="${H-5}" text-anchor="middle" font-size="9" font-family="JetBrains Mono" fill="#4d5a6e">${esc(x.h)}</text><text x="${X(i)}" y="${Y(x.t)-6}" text-anchor="middle" font-size="9" font-family="JetBrains Mono" fill="#e4ebf5">${x.t}°</text>`).join('');
+  return `<svg class="chart" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Temperatura i opady w ciągu dnia">
+  <defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb84d" stop-opacity=".35"/><stop offset="1" stop-color="#ffb84d" stop-opacity="0"/></linearGradient></defs>
+  ${bars}<path d="${area}" fill="url(#ga)"/><path d="${line}" fill="none" stroke="#ffb84d" stroke-width="2" style="filter:drop-shadow(0 0 4px rgba(255,184,77,.6))"/>${lbl}</svg>`;
+}
+
+function renderWeather(w){
+  if(!w){$('#wP').hidden=true;return}
+  $('#wplace').textContent=w.place||'';
+  const n=w.now||{};
+  $('#weather').innerHTML=`<div class="wnow">${icon(n.icon)}<div><div class="wtemp">${n.temp??'–'}<sup>°C</sup></div><div class="wdesc">${esc(n.desc)} · odczuwalna ${n.feels??'–'}°</div></div></div>
+  <div class="wstats"><div><small>max</small><b>${w.max??'–'}°</b></div><div><small>min</small><b>${w.min??'–'}°</b></div><div><small>wiatr</small><b>${esc(w.wind||'–')}</b></div><div><small>opady</small><b>${esc(w.precip||'–')}</b></div></div>
+  ${hourly(w.hourly)}
+  ${w.mountains?`<div class="wnote">⛰ ${esc(w.mountains)}</div>`:''}
+  ${(w.warnings||[]).map(x=>`<div class="warn ${x.level>=2?'l2':''}">⚠ ${esc(x.text)}</div>`).join('')}
+  ${w.tip?`<div class="tip">${esc(w.tip)}</div>`:''}`;
+}
+
+/* ---------- map ---------- */
+const P={ /* schematic coordinates, viewBox 400x300 */
+  'bielsko':[200,128],'czechowice':[178,26],'skoczow':[46,86],'kety':[356,104],
+  'bystra':[176,186],'buczkowice':[152,220],'szczyrk':[122,258],'lodygowice':[236,212],'zywiec':[290,262],
+  's1-north':[188,74],'s1-mikuszowice':[214,160],'s1-south':[262,236],'s52-west':[120,106],'dk52-east':[282,114],
+  'dw942':[188,158],'centrum':[200,128],'jaworze':[150,140],'wilkowice':[205,200]
+};
+const ROADS=[
+  {id:'S1',d:'M178 26 L188 74 L200 128 L214 160 L236 212 L262 236 L290 262',c:'#ff5f5f',w:4},
+  {id:'S52',d:'M46 86 L120 106 L200 128',c:'#ff5f5f',w:4},
+  {id:'DK52',d:'M200 128 L282 114 L356 104',c:'#ffb84d',w:3},
+  {id:'DW942',d:'M200 128 L188 158 L176 186 L152 220 L122 258',c:'#7d8aa0',w:2.5}
+];
+function renderMap(r){
+  const al=(r&&r.alerts)||[];
+  const sevC={high:'#ff5f5f',mid:'#ffb84d',low:'#3dd6ff'};
+  const roads=ROADS.map(x=>`<path class="road" d="${x.d}" stroke="${x.c}" stroke-opacity=".18" stroke-width="${x.w*3}"/><path class="road" d="${x.d}" stroke="${x.c}" stroke-opacity=".75" stroke-width="${x.w}"/>`).join('');
+  const shields=[['S1',196,98,'#ff5f5f'],['S52',84,92,'#ff5f5f'],['DK52',320,105,'#ffb84d'],['942',160,206,'#7d8aa0']].map(([t,x,y,c])=>`<g><rect x="${x-14}" y="${y-7}" width="28" height="13" rx="3" fill="${c}"/><text class="rid" x="${x}" y="${y+3}" text-anchor="middle">${t}</text></g>`).join('');
+  const cities=[['Bielsko-Biała','bielsko',10,-8,1],['Czechowice-Dz.','czechowice',8,4,0],['Skoczów','skoczow',0,-10,0],['Kęty','kety',-10,-10,0],['Bystra','bystra',10,4,1],['Szczyrk','szczyrk',-10,14,0],['Żywiec','zywiec',8,14,0],['Buczkowice','buczkowice',-64,4,0]].map(([n,k,dx,dy,b])=>{const[x,y]=P[k];return `<circle cx="${x}" cy="${y}" r="${b?4.5:3}" fill="${b?'#e4ebf5':'#7d8aa0'}"/><text class="${b?'city':'lbl'}" x="${x+dx}" y="${y+dy}">${n}</text>`}).join('');
+  const pins=al.map((a,i)=>{const p=P[a.place];if(!p)return '';const c=sevC[a.severity]||sevC.low;return `<g class="pin" data-i="${i}" tabindex="0" role="button" aria-label="${esc(a.road+': '+a.title)}"><circle class="pulse" cx="${p[0]}" cy="${p[1]}" r="8" fill="${c}" opacity=".6"/><circle cx="${p[0]}" cy="${p[1]}" r="${i===selAlert?8:6}" fill="${c}" stroke="#06080c" stroke-width="2"/><text x="${p[0]}" y="${p[1]+3}" text-anchor="middle" font-size="8" font-weight="700" fill="#06080c" font-family="JetBrains Mono">!</text></g>`}).join('');
+  $('#mapBox').innerHTML=`<svg class="map" viewBox="0 0 400 300" role="img" aria-label="Schematyczna mapa dróg wokół Bielska-Białej z alertami">
+   <defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#1a2331"/></pattern></defs>
+   <rect width="400" height="300" fill="url(#dots)"/>
+   <path d="M0 300 L0 230 L40 200 L70 215 L98 176 L128 210 L150 196 L170 240 L190 300Z" fill="#0f1a26"/>
+   <path d="M230 300 L250 220 L280 200 L310 175 L338 196 L370 170 L400 190 L400 300Z" fill="#0f1a26"/>
+   <path d="M98 176 L105 186 L110 182" stroke="#243044" fill="none"/>
+   <text class="lbl" x="56" y="196" opacity=".7">Skrzyczne ▲</text><text class="lbl" x="318" y="166" opacity=".7">Beskid Mały</text><text class="lbl" x="22" y="290" opacity=".6">Beskid Śląski</text>
+   <ellipse cx="262" cy="276" rx="22" ry="9" fill="#0d2a3a" opacity=".9"/>
+   ${roads}
+   <path class="road route" d="M176 186 L188 158 L200 128" stroke="#3dd6ff" stroke-width="2.5"/>
+   <text class="lbl" x="112" y="166" style="fill:#3dd6ff">Twoja trasa →</text>
+   ${shields}${cities}${pins}
+  </svg>`;
+  $('#mapBox').querySelectorAll('.pin').forEach(g=>{const f=()=>{selAlert=+g.dataset.i;renderRoads(D.roads)};g.onclick=f;g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}}});
+}
+function renderRoads(r){
+  if(!r){$('#rP').hidden=true;return}
+  const lab={ok:'płynnie',uwaga:'uwaga',utrudnienia:'utrudnienia'};
+  $('#rstat').innerHTML=`<span class="pill ${esc(r.status)}">${lab[r.status]||esc(r.status)}</span>`;
+  renderMap(r);
+  $('#rsum').textContent=r.summary||'';
+  const al=r.alerts||[];
+  $('#alist').innerHTML=al.length?al.map((a,i)=>`<li data-i="${i}" class="${i===selAlert?'on':''}"><span class="sev ${esc(a.severity)}"></span><div><span class="rd">${esc(a.road)}</span><b>${esc(a.title)}</b><span class="dt">${esc(a.detail)}${a.url?` · <a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.source||'źródło')} ↗</a>`:(a.source?' · '+esc(a.source):'')}</span></div></li>`).join(''):'<li style="cursor:default"><span class="sev low"></span><div>Brak zgłoszonych utrudnień w okolicy.</div></li>';
+  $('#alist').querySelectorAll('li[data-i]').forEach(li=>li.onclick=()=>{selAlert=selAlert===+li.dataset.i?-1:+li.dataset.i;renderRoads(r)});
+}
+
+/* ---------- ticker, tiles, feed ---------- */
+function renderTicker(){
+  const heads=D.sections.flatMap(s=>s.items.filter(i=>i.important).map(i=>i.title));
+  const all=heads.length?heads:D.sections.flatMap(s=>s.items.map(i=>i.title)).slice(0,8);
+  const html=all.map(t=>`<span>${esc(t)}</span>`).join('');
+  $('#ticker').innerHTML=html+html;
+}
+const short=n=>n.replace(' i okolice','');
+function renderTiles(){
+  $('#tiles').innerHTML=D.sections.map(s=>{const imp=s.items.filter(i=>i.important).length;return `<button class="tile" type="button" data-id="${s.id}" aria-pressed="${active===s.id}"><span class="tn">${esc(short(s.name))}</span><span class="tc">${s.items.length}${imp?`<em>▲${imp}</em>`:''}</span><span class="th">${esc(s.items[0]?s.items[0].title:'Brak istotnych wiadomości')}</span></button>`}).join('');
+  $('#tiles').querySelectorAll('.tile').forEach(b=>b.onclick=()=>{active=active===b.dataset.id?'all':b.dataset.id;store.set('pg-tab',active);renderTiles();renderFeed()});
+  const s=D.sections.find(x=>x.id===active);
+  $('#ftitle').textContent=s?s.name:'Wszystkie wiadomości';
+}
+const k=(sid,i)=>D.edition+'|'+sid+'|'+i;
+function renderFeed(){
+  const q=$('#q').value.trim().toLowerCase(),main=$('#main');main.innerHTML='';
+  D.sections.forEach(sec=>{
+    if(active!=='all'&&active!==sec.id)return;
+    const items=sec.items.map((it,i)=>({it,i})).filter(({it})=>!q||[it.title,it.lead,it.body,it.why].join(' ').toLowerCase().includes(q));
+    if(q&&!items.length)return;
+    const s=document.createElement('section');
+    s.innerHTML=`<div class="sech">${esc(sec.name)}</div>`;
+    if(!items.length)s.insertAdjacentHTML('beforeend','<div class="empty">// dziś bez istotnych wiadomości</div>');
+    items.forEach(({it,i})=>{
+      const key=k(sec.id,i),rd=readSet.has(key);
+      const srcs=(it.sources||[]).filter(x=>x.url).map(x=>`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)} ↗</a>`).join('');
+      const d=document.createElement('details');d.className='card'+(it.important?' imp':'')+(rd?' read':'');
+      d.innerHTML=`<summary><div class="t">${it.important?'<span class="flag">WAŻNE</span>':''}${esc(it.title)}</div><div class="lead">${esc(it.lead)}</div>${it.meta?`<div class="meta">${esc(it.meta)}</div>`:''}</summary>
+      <div class="more">${it.body?`<p>${esc(it.body)}</p>`:''}${it.why?`<p class="why"><b>Dla Ciebie</b>${esc(it.why)}</p>`:''}
+      <div class="src">${srcs||'<span>źródło: —</span>'}<button class="mark" type="button">${rd?'↺ nieprzeczytane':'✓ przeczytane'}</button></div></div>`;
+      d.querySelector('.mark').onclick=()=>{readSet.has(key)?readSet.delete(key):readSet.add(key);store.set('pg-read',[...readSet]);renderFeed()};
+      s.appendChild(d);
+    });
+    main.appendChild(s);
+  });
+  if(!main.children.length)main.innerHTML='<p class="empty">// brak wyników</p>';
+}
+
+async function init(){
+  try{const r=await fetch('news.json?'+Date.now(),{cache:'no-store'});D=await r.json()}
+  catch(e){$('#summary').innerHTML='<p class="err">Nie udało się wczytać wydania.</p>';return}
+  $('#date').textContent=new Date(D.edition).toLocaleDateString('pl-PL',{weekday:'long',day:'numeric',month:'long'});
+  $('#ed').textContent='wydanie '+(D.generated?new Date(D.generated).toLocaleTimeString('pl-PL',{hour:'2-digit',minute:'2-digit'}):'');
+  $('#demo').hidden=!D.demo;
+  $('#summary').innerHTML=(D.summary||[]).map(p=>`<p>${esc(p)}</p>`).join('');
+  readSet=new Set((store.get('pg-read')||[]).filter(x=>x.startsWith(D.edition+'|')));
+  const t=store.get('pg-tab');if(t&&D.sections.some(s=>s.id===t))active=t;
+  renderTicker();renderWeather(D.weather);renderRoads(D.roads);renderTiles();renderFeed();
+  $('#q').addEventListener('input',renderFeed);
+  $('#foot').textContent='// dane: '+(D.demo?'przykładowe':'zebrane automatycznie o '+new Date(D.generated).toLocaleTimeString('pl-PL',{hour:'2-digit',minute:'2-digit'}))+' · mapa schematyczna';
+}
+init();
+</script>
+</body>
+</html>
