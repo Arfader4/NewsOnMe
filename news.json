@@ -1,40 +1,562 @@
 {
-"edition":"2026-11-08","generated":"2026-11-08T07:00:00+01:00","demo":false,
-"summary":[
-"Po strzelaninie na Rynku Głównym w Krakowie w całej Polsce obowiązuje żałoba narodowa 8–9 listopada; wśród osób, które interweniowały, był mieszkaniec Bielska-Białej, ranny i potrzebujący krwi.",
-"W Bielsku-Białej trwa awaria magistrali ciepłowniczej, a dziś w Hałcnowie utrudnienia przez biegi uliczne (13:30–ok. 15:00).",
-"Na trasie Bystra→Bielsko (DW942) nie znaleziono zgłoszeń o utrudnieniach, ale nie sprawdzano źródeł GDDKiA.",
-"S&P obniżyła perspektywę ratingu Polski; ceny paliw na weekend niższe niż w piątek.",
-"Pogoda: tym razem nie udało się pobrać prognozy (źródła zablokowane)."],
-"weather":{"place":"Bystra / Bielsko-Biała","now":{"temp":null,"feels":null,"desc":"brak danych prognozy","icon":"cloud"},"max":null,"min":null,"wind":"brak danych","precip":"brak danych","hourly":[],"mountains":"","warnings":[],"tip":"Dzisiejszej prognozy nie udało się pobrać automatycznie — sprawdź pogodę w aplikacji przed wyjazdem; w listopadzie na DW942 możliwa śliska nawierzchnia."},
-"roads":{"status":"uwaga","summary":"Na trasie Bystra→Bielsko (DW942) nie znaleziono żadnych zgłoszeń o wypadkach ani zamknięciach, jednak źródła oficjalne (GDDKiA) nie były sprawdzane. W mieście: remont ul. Czerwonej (jeden pas, sygnalizacja) i dziś biegi w Hałcnowie.",
-"alerts":[
-{"place":"bielsko","road":"inna","severity":"mid","title":"Hałcnów: biegi uliczne, ograniczenia ruchu","detail":"Dziś bieg rodzinny o 13:30 i główny 5 km o 14:00 (ul. Szewczyk, Janowicka, Zagrody, Wyzwolenia); ruch ograniczany lub wstrzymywany do ok. 15:00. Parking przy ul. Szewczyk zamknięty do ok. 17:00.","source":"bielskiedrogi.pl","url":"https://www.bielskiedrogi.pl/informacje/21069-biegacze-na-ulicach-halcnowa-kierowcow-czekaja-utrudnienia"},
-{"place":"centrum","road":"inna","severity":"low","title":"Remont ul. Czerwonej – ruch wahadłowy","detail":"Od 5 listopada, ok. dwa tygodnie: odcinek Cegielniana–Hubala zwężony do jednego pasa, ruch sterowany sygnalizacją, tymczasowe przystanki.","source":"bielskiedrogi.pl (MZD)","url":"https://www.bielskiedrogi.pl/informacje/21073-remont-czerwonej-jeden-pas-ruchu-i-tymczasowe-przystanki"}]},
-"sections":[
-{"id":"bielsko","name":"Bielsko-Biała i okolice","items":[
-{"title":"Bielszczanin powstrzymał zamachowca z Krakowa, jest ranny","lead":"Mieszkaniec Bielska-Białej interweniował podczas strzelaniny w Krakowie i został ranny.","body":"Według komunikatu miasta mężczyzna potrzebuje krwi. Sprawa wywołała duży odzew lokalnie.","why":"Jeśli możesz, rozważ oddanie krwi — szczegóły w komunikacie miasta.","important":true,"sources":[{"name":"bielsko.biala.pl","url":"https://bielsko.biala.pl/aktualnosci/62753/bielszczanin-powstrzymal-zamachowca-z-krakowa-w-trakcie-strzelaniny-zostal-ranny-i-potrzebuje-krwi"}]},
-{"title":"Żałoba narodowa także w Bielsku-Białej","lead":"Od północy w całej Polsce trwa żałoba narodowa, co wiąże się z pewnymi ograniczeniami.","body":"Miasto opublikowało komunikat o skutkach ogłoszenia żałoby. Obowiązuje ona 8 i 9 listopada.","why":"Mogą zmienić się plany imprez i wydarzeń w weekend i w poniedziałek.","important":false,"sources":[{"name":"bielsko.biala.pl","url":"https://bielsko.biala.pl/aktualnosci/62754/od-polnocy-w-calej-polsce-trwa-zaloba-narodowa-jej-ogloszenie-wiaze-sie-z-pewnymi-ograniczeniami"}]},
-{"title":"Awaria magistrali ciepłowniczej – druga doba","lead":"W Bielsku-Białej od dwóch dni trwa poważna awaria sieci ciepłowniczej.","body":"Serwisy lokalne informowały o braku ciepła na kilku ulicach; ciepło miało wrócić w nocy.","why":"Warto sprawdzić, czy awaria dotyczy bliskich lub znajomych w mieście.","important":false,"sources":[{"name":"bielsko.biala.pl","url":"https://bielsko.biala.pl/aktualnosci/62751/druga-dobe-walcza-z-powazna-awaria-magistrali-w-godzinach-nocnych-powinno-wrocic-cieplo"},{"name":"bielsko.info","url":"https://www.bielsko.info/wiadomosci/49579-awaria-sieci-cieplowniczej-w-bielsku-bialej-piec-ulic-z-przerwa-w-dostawie-ciepla-bielsko-biala"}]},
-{"title":"Jarmark św. Marcina wraca na bielski Rynek","lead":"Gęsina, rogale i pokaz ognia – jarmark wraca na Rynek.","body":"Portal bielsko.info zapowiada wydarzenie z lokalnymi smakami i pokazem ognia.","why":"Pomysł na niedzielny spacer, o ile pozwolą na to ograniczenia związane z żałobą.","important":false,"sources":[{"name":"bielsko.info","url":"https://www.bielsko.info/wiadomosci/49510-gesina-rogale-i-pokaz-ognia-jarmark-sw-marcina-wraca-na-bielski-rynek-bielsko-biala"}]},
-{"title":"Ruszyła rejestracja wolontariuszy na 35. finał WOŚP","lead":"Bielski sztab czeka na wolontariuszy; znana jest data finału.","body":"Rejestracja już trwa, szczegóły w komunikacie miasta.","why":"Okazja, by zaangażować się lokalnie.","important":false,"sources":[{"name":"bielsko.biala.pl","url":"https://bielsko.biala.pl/aktualnosci/62750/ruszyla-rejestracja-bielski-sztab-czeka-na-wolontariuszy-poznalismy-date-35-finalu-wosp"}]}]},
-{"id":"polska","name":"Polska","items":[
-{"title":"Strzelanina na Rynku Głównym w Krakowie","lead":"Według mediów sprawca strzelał z karabinu AR-15; są zabici i ranni, w tym obcokrajowcy i policjanci.","body":"Money.pl podaje, że zginęło 6 osób (wcześniej 5). Premier poinformował też o znalezieniu martwych osób w domu sprawcy. Odbył się briefing premiera i służb.","why":"Największe wydarzenie dnia w kraju, dotyczy też bielszczanina, który interweniował.","important":true,"sources":[{"name":"TVN24","url":"https://tvn24.pl/krakow/strzelanina-w-krakowie-kim-sa-zabici-i-ranni-to-rowniez-obcokrajowcy-st9328183"},{"name":"money.pl","url":"https://www.money.pl/gospodarka/strzelanina-w-krakowie-nie-zyje-5-osob-premier-jedzie-na-miejsce-7348507957418464a.html"}]},
-{"title":"Dwudniowa żałoba narodowa 8–9 listopada","lead":"Od północy obowiązuje żałoba, flagi na budynkach państwowych opuszczono do połowy.","body":"Decyzję podjął prezydent po wydarzeniach w Krakowie.","why":"Możliwe odwołane imprezy i zmiany w programach mediów.","important":true,"sources":[{"name":"TVN24","url":"https://tvn24.pl/polska/zaloba-narodowa-bedzie-obowiazywala-8-i-9-listopada-komunikat-st9328075"}]},
-{"title":"Sejm odrzucił wotum nieufności wobec szefa MSWiA","lead":"Marcin Kierwiński pozostaje na stanowisku.","body":"Informacja pochodzi z nagłówka PAP.","why":"Brak zmian na czele resortu odpowiedzialnego za bezpieczeństwo.","important":false,"sources":[{"name":"PAP","url":"https://www.pap.pl/aktualnosci/sejm-odrzucil-wniosek-o-wotum-nieufnosci-wobec-szefa-mswia-0"}]},
-{"title":"Hegseth spotka się z Kosiniakiem-Kamyszem","lead":"Spotkanie w Pentagonie we wtorek, 10 listopada.","body":"Zapowiedział je resort obrony USA.","why":"Sygnał dla relacji obronnych Polski i USA.","important":false,"sources":[{"name":"PAP","url":"https://www.pap.pl/aktualnosci/usa-szef-pentagonu-hegseth-spotka-sie-z-wicepremierem-kosiniakiem-kamyszem-we-wtorek"}]}]},
-{"id":"swiat","name":"Świat","items":[
-{"title":"Leon XIV w Ameryce Południowej","lead":"Papież przybył do Montevideo na 12-dniową podróż.","body":"Powitał go prezydent Urugwaju Yamandú Orsi.","why":"Ważne wydarzenie dla katolików, także w Polsce.","important":false,"sources":[{"name":"PAP","url":"https://www.pap.pl/aktualnosci/urugwaj-papiez-leon-xiv-przybyl-do-montevideo"}]},
-{"title":"Zatrzymano 49-latka, który groził papieżowi","lead":"Argentyńskie służby zatrzymały mężczyznę grożącego śmiercią Leonowi XIV.","body":"Papież przebywa w Ameryce Południowej.","why":"Kontekst bezpieczeństwa podróży papieża.","important":false,"sources":[{"name":"TVN24","url":"https://tvn24.pl/swiat/argentynskie-sluzby-zatrzymaly-49-latka-ktory-grozil-smiercia-papiezowi-leonowi-xiv-st9328268"}]},
-{"title":"Tankowiec w płomieniach w Cieśninie Ormuz","lead":"Statek miał wpłynąć do strefy zakazanej.","body":"Według TVN24 doszło do pożaru tankowca w rejonie Ormuzu.","why":"Napięcia w regionie mogą wpływać na ceny ropy i paliw.","important":true,"sources":[{"name":"TVN24","url":"https://tvn24.pl/swiat/tankowiec-w-plomieniach-w-ciesninie-ormuz-mial-wplynac-do-strefy-zakazanej-st9327589"}]},
-{"title":"Konta powiązane z Chinami podszywały się pod amerykańskich wyborców","lead":"Według PAP chodzi o fałszywe konta w mediach społecznościowych w USA.","body":"Informacja pochodzi z nagłówka PAP (z 4 listopada).","why":"Kolejny przykład dezinformacji wokół wyborów.","important":false,"sources":[{"name":"PAP","url":"https://www.pap.pl/aktualnosci/usa-konta-powiazane-z-chinami-podszywaly-sie-pod-amerykanskich-wyborcow"}]}]},
-{"id":"gospodarka","name":"Gospodarka","items":[
-{"title":"S&P obniżyła perspektywę ratingu Polski","lead":"Agencja zmieniła perspektywę ratingu naszego kraju.","body":"Money.pl określa to jako ważny sygnał dla rządu.","why":"Może wpływać na koszt obsługi długu i kurs złotego.","important":true,"sources":[{"name":"money.pl","url":"https://www.money.pl/gospodarka/jest-decyzja-s-p-w-sprawie-ratingu-polski-wazny-sygnal-nie-tylko-dla-rzadu-7348075487119840a.html"}]},
-{"title":"Ceny maksymalne paliw na weekend niższe niż w piątek","lead":"Benzyna 95 do 6,12 zł, 98 do 6,80 zł, diesel do 7,83 zł.","body":"Wg obwieszczenia Ministra Energii.","why":"Tańsze tankowanie przed poniedziałkowym dojazdem do pracy.","important":false,"sources":[{"name":"PAP","url":"https://www.pap.pl/aktualnosci/ile-zaplacimy-za-paliwo-w-weekend-ceny-nizsze-niz-w-piatek"}]},
-{"title":"Resort energii chce limitu cen gazu w 2027 r.","lead":"Ministerstwo planuje cenę maksymalną gazu.","body":"Dostępny jest tylko nagłówek PAP.","why":"Może wpłynąć na rachunki za ogrzewanie.","important":false,"sources":[{"name":"PAP","url":"https://www.pap.pl/aktualnosci/ministerstwo-energii-chce-wprowadzic-w-2027-r-cene-maksymalna-gazu"}]}]},
-{"id":"technologia","name":"Technologia","items":[
-{"title":"Cyberataki na chłodnie i domowe kamery","lead":"Eksperci apelują o ostrożność i zabezpieczanie urządzeń.","body":"TVN24 omawia ryzyko ataków na urządzenia podłączone do sieci.","why":"Warto zmienić hasła i zaktualizować domowe kamery.","important":false,"sources":[{"name":"TVN24","url":"https://tvn24.pl/biznes/tech/cyberataki-na-chlodnie-i-domowe-kamery-eksperci-karol-bojke-i-oskar-klimczuk-ostrzegaja-przed-hakerami-jak-zabezpieczyc-urzadzenia-przed-hakerami-st9327208"}]}]},
-{"id":"nauka","name":"Nauka","items":[
-{"title":"Mars „uśpiony”, nie martwy","lead":"Sonda ExoMars wykryła chlorowodór nad szczelinami na zboczach wulkanu.","body":"Prof. Daniel Mège z CBK PAN uważa to za przesłankę, że Mars jest geologicznie uśpiony.","why":"Ciekawostka o aktywności planety.","important":false,"sources":[{"name":"Nauka w Polsce","url":"http://naukawpolsce.pl/aktualnosci/news%2C115784%2Cnaukowiec-cbk-pan-mars-nie-jest-geologicznie-martwy-tylko-uspiony.html"}]},
-{"title":"Ziemia ma nowy miniksiężyc","lead":"Obiekt wcześniej uznawany za kosmiczny śmieć krąży wokół planety.","body":"Nie zostanie z nami na długo.","why":"Ciekawostka astronomiczna.","important":false,"sources":[{"name":"TVN24","url":"https://tvn24.pl/tvnmeteo/nauka/mamy-nowy-miniksiezyc-nie-zostanie-z-nami-na-dlugo-st9327793"}]}]}
-]}
+ "edition": "2026-12-05",
+ "generated": "2026-12-05T19:10:00+01:00",
+ "demo": false,
+ "summary": [
+  "Od 4 grudnia na ok. miesiąc zamknięte są oba wloty ul. Słowackiego przy Piastowskiej – są objazdy.",
+  "Bielsko podpisało porozumienie w sprawie odoru ze składowiska w Lipniku: powstanie biometanownia.",
+  "W niedzielę 6.12 rozbłyśnie choinka na pl. Chrobrego, po mieście jeździ już Elfobus.",
+  "Rosja ponownie zaatakowała Kijów; w części Podkarpacia wydano Alert RCB, wojsko w gotowości.",
+  "Rynek kryptowalut w panice – bitcoin najniżej od 2024 r."
+ ],
+ "weather": {
+  "place": "Bystra / Bielsko-Biała",
+  "now": {
+   "temp": 8,
+   "feels": 8,
+   "desc": "Pochmurno, wieczorem mgły",
+   "icon": "cloud"
+  },
+  "max": 9,
+  "min": 4,
+  "wind": "S 5–11 km/h",
+  "precip": "do 20%",
+  "hourly": [
+   {
+    "h": "06",
+    "t": 4,
+    "p": 0
+   },
+   {
+    "h": "08",
+    "t": 4,
+    "p": 0
+   },
+   {
+    "h": "10",
+    "t": 5,
+    "p": 0
+   },
+   {
+    "h": "12",
+    "t": 8,
+    "p": 0
+   },
+   {
+    "h": "14",
+    "t": 9,
+    "p": 0
+   },
+   {
+    "h": "16",
+    "t": 7,
+    "p": 0
+   },
+   {
+    "h": "18",
+    "t": 5,
+    "p": 0
+   },
+   {
+    "h": "20",
+    "t": 5,
+    "p": 0
+   },
+   {
+    "h": "22",
+    "t": 4,
+    "p": 0
+   }
+  ],
+  "mountains": "Skrzyczne: brak aktualnych danych w tej edycji; w dolinach zapowiadane mgły, w górach prawdopodobnie chmury nisko.",
+  "warnings": [],
+  "tip": "Prognoza godzinowa dotyczy niedzieli 6.12: rano i wieczorem gęste mgły – jedź na światłach mijania i uważaj na oblodzone chodniki."
+ },
+ "roads": {
+  "status": "uwaga",
+  "summary": "Na trasie Bystra→Bielsko (DW942) nie znaleziono zgłoszeń o utrudnieniach. W mieście od 4.12 zamknięte oba wloty ul. Słowackiego przy Piastowskiej (ok. miesiąc), a rano spodziewane mgły.",
+  "alerts": [
+   {
+    "place": "centrum",
+    "road": "inna",
+    "severity": "mid",
+    "title": "Zamknięte wloty Słowackiego przy Piastowskiej",
+    "detail": "Od 4.12 na ok. miesiąc. Objazd do ronda Hulanka: Listopadowa–Grunwaldzka–Konopnickiej; z Piastowskiej do Słowackiego ul. Korna, w drugą stronę Czechowicka–Warszawska.",
+    "source": "bielsko.info",
+    "url": "https://www.bielsko.info/wiadomosci/49962-zamykaja-oba-wloty-slowackiego-przy-piastowskiej-sprawdz-objazdy-bielsko-biala"
+   },
+   {
+    "place": "bielsko",
+    "road": "inna",
+    "severity": "low",
+    "title": "Lód na chodnikach i bocznych ulicach",
+    "detail": "Główne drogi czarne, ale na chodnikach i bocznych jezdniach wciąż bywa ślisko; były już ofiary upadków.",
+    "source": "bielsko.info",
+    "url": "https://www.bielsko.info/wiadomosci/49894-na-chodnikach-i-bocznych-jezdniach-w-bielsku-bialej-jest-szklanka-dwie-osoby-trafily-do-szpitala-bielsko-biala"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "id": "bielsko",
+   "name": "Bielsko-Biała i okolice",
+   "items": [
+    {
+     "title": "Porozumienie w sprawie odoru z Lipnika",
+     "lead": "Miasto, ZGO i przedstawiciele mieszkańców podpisali porozumienie o ograniczeniu odoru ze składowiska w Lipniku.",
+     "body": "Kluczową inwestycją będzie biometanownia z czterema bioreaktorami. Do tego modernizacja kompostowni, wymiana napowietrzania i filtracji oraz uszczelnienie odgazowania składowiska. Miasto mówi o jedynym takim porozumieniu w kraju.",
+     "why": "Długofalowo lepsze powietrze w południowo-zachodniej części miasta.",
+     "important": true,
+     "sources": [
+      {
+       "name": "bielsko.biala.pl",
+       "url": "https://bielsko.biala.pl/aktualnosci/63055/odor-zostanie-ograniczony-powstanie-nowa-instalacja-to-jedyne-takie-porozumienie-w-kraju-foto"
+      }
+     ]
+    },
+    {
+     "title": "Słowackiego zamknięta przy Piastowskiej",
+     "lead": "Od 4 grudnia na około miesiąc zamknięte są oba wloty ul. Słowackiego przy Piastowskiej.",
+     "body": "Objazdy prowadzą m.in. ulicami Listopadową, Grunwaldzką, Konopnickiej, Korna, Czechowicką i Warszawską. Utrudnienie potrwa prawdopodobnie do stycznia.",
+     "why": "Jeśli jeździsz przez centrum, zaplanuj objazd.",
+     "important": true,
+     "sources": [
+      {
+       "name": "bielsko.info",
+       "url": "https://www.bielsko.info/wiadomosci/49962-zamykaja-oba-wloty-slowackiego-przy-piastowskiej-sprawdz-objazdy-bielsko-biala"
+      }
+     ]
+    },
+    {
+     "title": "Jutro rozbłyśnie choinka na pl. Chrobrego",
+     "lead": "W niedzielę zapalona zostanie miejska choinka i pozostałe iluminacje.",
+     "body": "To część mikołajkowego weekendu: po mieście jeździ Elfobus, są też warsztaty. Bombki uczniów bielskiego „Plastyka” zawisły na choince w Pałacu Prezydenckim.",
+     "why": "Pomysł na niedzielne wyjście do centrum.",
+     "important": false,
+     "sources": [
+      {
+       "name": "bielsko.biala.pl",
+       "url": "https://bielsko.biala.pl/aktualnosci/63056/juz-jutro-rozblysnie-choinka-na-placu-chrobrego-zablysna-tez-pozostale-iluminacje-w-calym-miescie-foto"
+      },
+      {
+       "name": "bielsko.info",
+       "url": "https://www.bielsko.info/wiadomosci/49953-mikolajkowy-weekend-w-bielsku-bialej-elfobus-warsztaty-i-miejska-choinka-bielsko-biala"
+      }
+     ]
+    },
+    {
+     "title": "Zbiórka dla rannego policjanta",
+     "lead": "OSP Leszczyny uruchomiła zbiórkę dla policjanta Jakuba Kulika.",
+     "body": "Funkcjonariusz przechodzi rehabilitację po odniesionych obrażeniach. Zbiórka ma pomóc w jej finansowaniu.",
+     "why": "Lokalna akcja pomocowa.",
+     "important": false,
+     "sources": [
+      {
+       "name": "bielsko.biala.pl",
+       "url": "https://bielsko.biala.pl/aktualnosci/63057/osp-leszczyny-uruchomila-zbiorke-dla-jakuba-kulika-trwa-rehabilitacja-rannego-policjanta"
+      }
+     ]
+    },
+    {
+     "title": "Oszustki „sprawdzające wodę”",
+     "lead": "Kobiety podające się za kontrolerki wody straszyły seniorkę karą.",
+     "body": "Starsza pani zatrzasnęła im drzwi. To kolejny sygnał, że w regionie działają oszuści metodą „na kontrolę”.",
+     "why": "Warto uprzedzić starszych członków rodziny.",
+     "important": false,
+     "sources": [
+      {
+       "name": "bielsko.info",
+       "url": "https://www.bielsko.info/wiadomosci/49963-chcialy-sprawdzic-wode-potem-straszyly-kara-seniorka-zatrzasnela-drzwi-bielsko-biala"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "polska",
+   "name": "Polska",
+   "items": [
+    {
+     "title": "Alert RCB na Podkarpaciu, wojsko w gotowości",
+     "lead": "W związku z rosyjskim atakiem na Ukrainę wydano Alert RCB dla części Podkarpacia.",
+     "body": "Dowództwo Operacyjne prewencyjnie poderwało siły ochrony przestrzeni powietrznej. Podobny alert dla części Lubelszczyzny został już odwołany.",
+     "why": "Pokazuje stałe napięcie przy wschodniej granicy.",
+     "important": true,
+     "sources": [
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/polska/alert-rcb-dla-czesci-wojewodztwa-podkarpackiego-wojsko-w-gotowosci-st9373360"
+      },
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/polska/alert-rcb-dla-czesci-wojewodztwa-lubelskiego-st9373295"
+      }
+     ]
+    },
+    {
+     "title": "Wspólnoty ograniczą najem krótkoterminowy",
+     "lead": "Sejm przyjął przepisy pozwalające wspólnotom i spółdzielniom ograniczać najem krótkoterminowy.",
+     "body": "Ustawa czeka na podpis prezydenta. Mieszkańcy zyskają wpływ na to, czy w ich bloku działają mieszkania na doby.",
+     "why": "Może zmienić rynek wynajmu także w turystycznym Szczyrku.",
+     "important": true,
+     "sources": [
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/polska/wspolnoty-i-spoldzielnie-beda-mogly-ograniczyc-najem-krotkoterminowy-ustawa-czeka-na-podpis-prezydenta-st9371545"
+      }
+     ]
+    },
+    {
+     "title": "Ruch towarowy wróci do Kuźnicy",
+     "lead": "MSWiA planuje wznowić ruch autobusowy i towarowy na przejściu z Białorusią w Kuźnicy.",
+     "body": "Przejście było dotąd zamknięte dla tego ruchu. Termin wznowienia zależy od decyzji resortu.",
+     "why": "Wpływa na logistykę i handel ze Wschodem.",
+     "important": false,
+     "sources": [
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/polska/mswia-planuje-wznowic-ruch-autobusowy-i-towarowy-na-przejsciu-granicznym-z-bialorusia-w-kuznicy-st9373355"
+      }
+     ]
+    },
+    {
+     "title": "Sikorski o fałszywej rozmowie Macrona",
+     "lead": "Rosja opublikowała sfałszowaną rozmowę Macrona i Burnhama; Sikorski nazwał to groteską.",
+     "body": "Szef MSZ ocenił publikację jako prowokację. Londyn również odrzucił nagranie jako nonsens.",
+     "why": "Przykład dezinformacji, której będzie przybywać.",
+     "important": false,
+     "sources": [
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/polska/rosja-publikuje-sfalszowana-rozmowe-emmanuela-macrona-i-andy-ego-burnhama-radoslaw-sikorski-komentuje-st9372902"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "swiat",
+   "name": "Świat",
+   "items": [
+    {
+     "title": "Rosyjski atak rakietowy na Kijów",
+     "lead": "Rosja zaatakowała Kijów rakietami balistycznymi, są ranni.",
+     "body": "W mieście słychać było wybuchy. Atak wywołał reakcję polskiego systemu obrony powietrznej.",
+     "why": "Wojna wciąż bezpośrednio wpływa na bezpieczeństwo Polski.",
+     "important": true,
+     "sources": [
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/swiat/wojna-w-ukrainie-rosjanie-zaatakowali-kijow-rakietami-balistycznymi-sa-ranni-st9373326"
+      }
+     ]
+    },
+    {
+     "title": "John Bolton skazany na 6 miesięcy",
+     "lead": "Były doradca Trumpa ds. bezpieczeństwa trafi na pół roku do więzienia.",
+     "body": "Sąd uznał go winnym bezprawnego przechowywania tajnych materiałów przy pracy nad wspomnieniami. Sędzia odrzucił wniosek o karę w zawieszeniu.",
+     "why": "Głośna sprawa na styku polityki i tajemnicy państwowej w USA.",
+     "important": true,
+     "sources": [
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/swiat/usa-john-bolton-byly-doradca-a-nastepnie-krytyk-donalda-trumpa-skazany-st9373356"
+      }
+     ]
+    },
+    {
+     "title": "F-16 rozbił się przy cieśninie Ormuz",
+     "lead": "Amerykański myśliwiec spadł w rejonie cieśniny Ormuz.",
+     "body": "Pojawiły się sugestie, że mógł zostać trafiony. Trump wypowiadał się o losie pilota.",
+     "why": "Napięcie w kluczowym regionie dla cen ropy.",
+     "important": false,
+     "sources": [
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/swiat/amerykanski-mysliwiec-f-16-rozbil-sie-w-poblizu-ciesniny-ormuz-donald-trump-o-pilocie-st9373368"
+      }
+     ]
+    },
+    {
+     "title": "Majątek Buffetta trafi na cele charytatywne",
+     "lead": "Zmarły w tym tygodniu Warren Buffett (96 l.) zostawił ok. 158 mld USD.",
+     "body": "Majątek, głównie akcje Berkshire Hathaway, ma do 2034 r. trafić na cele charytatywne pod nadzorem jego dzieci. Mniej niż 1% dostanie rodzina.",
+     "why": "Koniec epoki jednego z najsłynniejszych inwestorów.",
+     "important": false,
+     "sources": [
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/swiat/warren-buffet-nie-zyje-dzieci-miliardera-musza-rozdac-158-miliardow-dolarow-w-10-lat-st9372141"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gospodarka",
+   "name": "Gospodarka",
+   "items": [
+    {
+     "title": "Bitcoin najniżej od 2024 r.",
+     "lead": "Rynek kryptowalut przeżywa gwałtowną wyprzedaż.",
+     "body": "W ciągu doby zlikwidowano pozycje warte miliardy dolarów. Bitcoin spadł do poziomów niewidzianych od 2024 roku.",
+     "why": "Jeśli trzymasz krypto – nie panikuj, ale sprawdź ekspozycję.",
+     "important": true,
+     "sources": [
+      {
+       "name": "money.pl",
+       "url": "https://www.money.pl/waluty/kryptowaluty-pikuja-bitcoin-najnizej-od-2024-r-7358101483121024a.html"
+      },
+      {
+       "name": "money.pl",
+       "url": "https://www.money.pl/gielda/panika-na-rynku-kryptowalut-w-ciagu-doby-zlikwidowano-miliardy-7358248692689344a.html"
+      }
+     ]
+    },
+    {
+     "title": "Blisko 20 tys. osób straciło pracę",
+     "lead": "Ministerstwo podało dane o zwolnieniach grupowych.",
+     "body": "Liczba osób, które straciły pracę, zbliża się do 20 tysięcy. Równolegle zamykają się zakłady w Niemczech.",
+     "why": "Rynek pracy się ochładza – także w IT warto dbać o rozwój.",
+     "important": false,
+     "sources": [
+      {
+       "name": "money.pl",
+       "url": "https://www.money.pl/praca/blisko-20-tys-osob-stracilo-prace-ministerstwo-ujawnia-dane-7358261496281472a.html"
+      }
+     ]
+    },
+    {
+     "title": "Glapiński chce kupić kolejne 300 ton złota",
+     "lead": "Mimo spadku cen złota prezes NBP chce dalej powiększać rezerwy.",
+     "body": "W grze jest kolejne ok. 300 ton kruszcu. Sejm zajmował się też budżetem na 2027 r.",
+     "why": "Wpływa na postrzeganie stabilności złotego.",
+     "important": false,
+     "sources": [
+      {
+       "name": "money.pl",
+       "url": "https://www.money.pl/banki/zloto-potanialo-glapinski-chce-kupowac-dalej-w-grze-kolejne-300-ton-7358318629181888a.html"
+      },
+      {
+       "name": "money.pl",
+       "url": "https://www.money.pl/gospodarka/budzet-na-2027-r-sejm-zdecydowal-7357939753400576a.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "technologia",
+   "name": "Technologia",
+   "items": [
+    {
+     "title": "Google Play Integrity blokuje alternatywne Androidy",
+     "lead": "Mechanizm Play Integrity coraz częściej odcina od aplikacji telefony z GrapheneOS i innymi systemami.",
+     "body": "Dotyczy to m.in. aplikacji bankowych. Temat wywołał dużą dyskusję o prawach konsumentów.",
+     "why": "Ważne, jeśli rozważasz custom ROM lub budujesz aplikacje mobilne.",
+     "important": true,
+     "sources": [
+      {
+       "name": "consumerrights.wiki",
+       "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
+      }
+     ]
+    },
+    {
+     "title": "Kalifornia: obowiązkowe wsparcie od człowieka",
+     "lead": "Projekt ustawy wymaga od firm zapewnienia klientom kontaktu z żywym konsultantem.",
+     "body": "To odpowiedź na zastępowanie obsługi klienta chatbotami AI.",
+     "why": "Trend regulacyjny, który może dotrzeć do UE.",
+     "important": false,
+     "sources": [
+      {
+       "name": "CalMatters",
+       "url": "https://calmatters.digitaldemocracy.org/bills/b-29278"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nauka",
+   "name": "Nauka",
+   "items": [
+    {
+     "title": "Gładka 4-wymiarowa hipoteza Poincarégo obalona?",
+     "lead": "OpenAI opublikowało preprint o egzotycznych 4-sferach wykrytych homologią Chovanova.",
+     "body": "Jeśli wynik się potwierdzi, rozstrzygnie jeden z najstarszych otwartych problemów topologii. Praca czeka na weryfikację matematyków.",
+     "why": "AI coraz realniej wspiera badania podstawowe.",
+     "important": true,
+     "sources": [
+      {
+       "name": "preprint (GitHub)",
+       "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+      }
+     ]
+    },
+    {
+     "title": "Gaz nad marsjańskim wulkanem",
+     "lead": "Sonda wykryła gaz nad gigantycznym wulkanem na Marsie.",
+     "body": "Odkrycie ożywia pytanie, czy Mars jest wciąż aktywny wulkanicznie.",
+     "why": "Ciekawostka z eksploracji kosmosu.",
+     "important": false,
+     "sources": [
+      {
+       "name": "Science in Poland",
+       "url": "https://scienceinpoland.pl/en/news/news%2C115784%2Cmars-still-volcanically-active-probe-detects-gas-above-giant-volcano.html"
+      }
+     ]
+    },
+    {
+     "title": "Polscy fizycy i egzotyczny stan kwantowy",
+     "lead": "Fizycy z Polski stworzyli nietypowy kwantowy stan materii za pomocą światła.",
+     "body": "Polscy programiści pomagają też budować system ESA do sterowania przyszłymi misjami.",
+     "why": "Polskie osiągnięcia w fizyce i IT kosmicznym.",
+     "important": false,
+     "sources": [
+      {
+       "name": "Science in Poland",
+       "url": "https://scienceinpoland.pl/en/news/news%2C115826%2Cpolish-physicists-create-exotic-quantum-state-matter-using-light.html"
+      },
+      {
+       "name": "Science in Poland",
+       "url": "https://scienceinpoland.pl/en/news/news%2C115793%2Cpolish-developers-help-build-esa-system-control-future-space-missions.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hackernews",
+   "name": "Hacker News",
+   "items": [
+    {
+     "title": "Czy AI odkryło atak na ECC znany NSA od 2015?",
+     "lead": "Autor sugeruje, że 256-bitowe krzywe (P-256, Curve25519) mają słabość, którą LLM-y potrafią odtworzyć.",
+     "body": "(Did AI rediscover a cryptographic attack NSA had known since 2015?) Tekst jest w dużej mierze spekulacją, ale zaleca przejście na silniejsze algorytmy lub kryptografię postkwantową. Powiązane wpisy na HN: jak znaleźć i wymienić klucze SSH/PGP na 256-bitowych krzywych oraz zmiana domyślnego typu klucza w OpenSSH na ECDSA P-384.",
+     "why": "Warto przejrzeć swoje klucze SSH i śledzić rekomendacje – bez paniki.",
+     "important": true,
+     "sources": [
+      {
+       "name": "artykuł",
+       "url": "https://an.dywa.ng/ecc.html"
+      },
+      {
+       "name": "dyskusja HN",
+       "url": "https://news.ycombinator.com/item?id=50762585"
+      }
+     ],
+     "meta": "▲ 955 · 640 komentarzy"
+    },
+    {
+     "title": "Jak znaleźć i wymienić klucze SSH/PGP na krzywych 256-bit",
+     "lead": "Praktyczny poradnik wymiany kluczy P-256, Ed25519 i Curve25519.",
+     "body": "(How to find and upgrade SSH and PGP keys…) Seth Larson pokazuje, jak zinwentaryzować klucze i na co je zmienić.",
+     "why": "Konkretna checklista do zrobienia na własnych maszynach.",
+     "important": false,
+     "sources": [
+      {
+       "name": "artykuł",
+       "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"
+      },
+      {
+       "name": "dyskusja HN",
+       "url": "https://news.ycombinator.com/item?id=50767789"
+      }
+     ],
+     "meta": "▲ 322 · 113 komentarzy"
+    },
+    {
+     "title": "Co się zepsuło po włączeniu PQC w Git i SSH",
+     "lead": "Relacja z wdrożenia kryptografii postkwantowej w codziennych narzędziach.",
+     "body": "(What broke when I enabled PQC for Git and SSH) Autor opisuje problemy z kompatybilnością.",
+     "why": "Przegląd pułapek, zanim sam to włączysz.",
+     "important": false,
+     "sources": [
+      {
+       "name": "artykuł",
+       "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f"
+      },
+      {
+       "name": "dyskusja HN",
+       "url": "https://news.ycombinator.com/item?id=50770294"
+      }
+     ],
+     "meta": "▲ 168 · 66 komentarzy"
+    },
+    {
+     "title": "Dług intelektualny po generatywnej AI",
+     "lead": "Esej o tym, że rozumiemy coraz mniej z tego, co działa.",
+     "body": "(Intellectual Debt After Generative AI, Noema) Analogia do długu technicznego: rozwiązania działają, ale nikt nie wie dlaczego.",
+     "why": "Dotyczy też kodu generowanego przez AI w codziennej pracy.",
+     "important": false,
+     "sources": [
+      {
+       "name": "artykuł",
+       "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
+      },
+      {
+       "name": "dyskusja HN",
+       "url": "https://news.ycombinator.com/item?id=50757517"
+      }
+     ],
+     "meta": "▲ 631 · 421 komentarzy"
+    },
+    {
+     "title": "Twoja uwaga kosztuje 100 tys. dolarów",
+     "lead": "Tekst o koszcie rozproszenia uwagi dla programisty.",
+     "body": "(Attention Costs $100k) Autor przelicza, ile tracimy na przełączaniu kontekstu.",
+     "why": "Motywacja do ochrony bloków głębokiej pracy.",
+     "important": false,
+     "sources": [
+      {
+       "name": "artykuł",
+       "url": "https://tornikeo.com/your-attention-costs-100k/"
+      },
+      {
+       "name": "dyskusja HN",
+       "url": "https://news.ycombinator.com/item?id=50772169"
+      }
+     ],
+     "meta": "▲ 550 · 265 komentarzy"
+    },
+    {
+     "title": "Dlaczego nie przepisać ESLinta w Rust?",
+     "lead": "Dyskusja zespołu ESLint o przepisaniu narzędzia.",
+     "body": "(Why not rewrite ESLint in Rust?) Opiekunowie tłumaczą kompromisy między wydajnością a ekosystemem wtyczek.",
+     "why": "Dobry case study decyzji „przepisać czy nie”.",
+     "important": false,
+     "sources": [
+      {
+       "name": "artykuł",
+       "url": "https://github.com/eslint/eslint/discussions/21626"
+      },
+      {
+       "name": "dyskusja HN",
+       "url": "https://news.ycombinator.com/item?id=50773224"
+      }
+     ],
+     "meta": "▲ 79 · 75 komentarzy"
+    },
+    {
+     "title": "BetterSPICE – darmowy symulator obwodów",
+     "lead": "Otwartoźródłowy symulator SPICE z nowoczesnym interfejsem.",
+     "body": "(BetterSPICE is a free, open-source SPICE circuit simulator) Przydatny na zajęcia z elektroniki.",
+     "why": "Może się przydać na studiach.",
+     "important": false,
+     "sources": [
+      {
+       "name": "artykuł",
+       "url": "https://bspicesim.com/"
+      },
+      {
+       "name": "dyskusja HN",
+       "url": "https://news.ycombinator.com/item?id=50770393"
+      }
+     ],
+     "meta": "▲ 180 · 65 komentarzy"
+    }
+   ]
+  }
+ ]
+}
