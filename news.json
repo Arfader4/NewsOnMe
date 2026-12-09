@@ -1,103 +1,48 @@
 {
- "edition": "2026-12-08",
- "generated": "2026-12-08T06:55:00+01:00",
+ "edition": "2026-12-09",
+ "generated": "2026-12-09T06:55:00+01:00",
  "demo": false,
  "summary": [
-  "Rano wokół zera i ślisko: ostrzeżenie IMGW przed marznącą mżawką wygasło o 6:00, ale w ciągu dnia możliwy słaby śnieg (ok. 4 mm).",
-  "Bielskie szpitale przepełnione po upadkach na lodzie – ortopedia przesuwa planowe zabiegi.",
-  "Od dziś nowe maksymalne ceny paliw: Pb95 5,99 zł, ON 7,23 zł; złoty mocno się umocnił (EUR/PLN ok. 4,43).",
-  "Tesla i SpaceX zerwały rozmowy o fuzji; Microsoft, OpenAI i Nvidia tworzą konsorcjum dla interoperacyjności agentów AI.",
-  "Intel potwierdził lukę w hyper-threadingu w wielu generacjach CPU bez planowanej poprawki."
+  "Poranek w Bystrej i Bielsku mroźny (ok. -1°C), do 6:00 obowiązywało ostrzeżenie IMGW 1. stopnia przed oblodzeniem, w ciągu dnia słaby śnieg – jedź ostrożnie DW942.",
+  "Komunikacja Beskidzka podnosi od stycznia ceny biletów podmiejskich: jednorazowy 7 zł, miesięczny 220 zł.",
+  "Premier Tusk kończy wizytę w Chinach – pierwszą oficjalną polskiego premiera od 2008 r.; prezydent Nawrocki odwołał ambasadorów Kumocha i Solocha.",
+  "W Niemczech AfD po raz pierwszy przejęła władzę w landzie (Saksonia-Anhalt).",
+  "Dla devów: podatność w jądrze Linuksa pozwala przejąć porty TCP (od 4.11), a HashiCorp bada włamanie do swoich systemów CI – przypnij wersje providerów Terraform."
  ],
  "weather": {
   "place": "Bystra / Bielsko-Biała",
   "now": {
    "temp": -1,
-   "feels": -4,
-   "desc": "pochmurno, słaby śnieg możliwy",
+   "feels": -5,
+   "desc": "pochmurno, słaby śnieg",
    "icon": "snow"
   },
-  "max": 1,
-  "min": -2,
-  "wind": "W do 27 km/h",
-  "precip": "ok. 4 mm (słaby śnieg)",
-  "hourly": [
-   {
-    "h": "06",
-    "t": -1,
-    "p": 0.2
-   },
-   {
-    "h": "08",
-    "t": -1,
-    "p": 0.4
-   },
-   {
-    "h": "10",
-    "t": 0,
-    "p": 0.5
-   },
-   {
-    "h": "12",
-    "t": 1,
-    "p": 0.6
-   },
-   {
-    "h": "14",
-    "t": 1,
-    "p": 0.6
-   },
-   {
-    "h": "16",
-    "t": 0,
-    "p": 0.5
-   },
-   {
-    "h": "18",
-    "t": -1,
-    "p": 0.4
-   },
-   {
-    "h": "20",
-    "t": -1,
-    "p": 0.4
-   },
-   {
-    "h": "22",
-    "t": -2,
-    "p": 0.3
-   }
-  ],
-  "mountains": "Skrzyczne/Szczyrk: od -5 do 0°C, słaby śnieg (ok. 5 mm), wiatr zachodni ok. 25 km/h – w wyższych partiach mocniej.",
+  "max": 0,
+  "min": -5,
+  "wind": "SW do 16 km/h",
+  "precip": "ok. 2,4 mm (słaby śnieg)",
+  "hourly": [],
+  "mountains": "Skrzyczne/Szczyrk: od -8 do -2°C, słaby śnieg (ok. 2 mm), wiatr SW do 17 km/h. Brak osobnych danych ze szczytu.",
   "warnings": [
    {
     "level": 1,
-    "text": "IMGW: marznące opady (gołoledź) w Bielsku-Białej i powiecie bielskim – ostrzeżenie obowiązywało do 8.12 godz. 6:00; ślisko może być dalej."
+    "text": "IMGW: oblodzenie (1. stopień) dla powiatu bielskiego i Bielska-Białej, ważne do 9.12 godz. 6:00 – przy gruncie do -8°C."
    }
   ],
-  "tip": "Ślisko na bocznych drogach i chodnikach – wyjedź kilka minut wcześniej i zabierz skrobaczkę. Rozkład godzinowy szacunkowy (z dziennego min/max)."
+  "tip": "Zarezerwuj kilka minut na skrobanie szyb i licz się ze śliskimi odcinkami na DW942 i mostkach – rano przy gruncie było nawet -8°C."
  },
  "roads": {
   "status": "uwaga",
-  "summary": "Na trasie Bystra→Bielsko (DW942) nie znaleziono zgłoszonych wypadków ani zamknięć, ale po nocnej gołoledzi i przy słabym śniegu nawierzchnia może być śliska. Główne drogi miasta były w ostatnich dniach czarne, boczne ulice i chodniki – oblodzone.",
+  "summary": "Na trasie Bystra→Bielsko (DW942) nie znalazłem doniesień o wypadkach ani zamknięciach, ale po nocnym ostrzeżeniu przed oblodzeniem i przy słabym śniegu nawierzchnia może być śliska. Na S1 i S52 brak zgłoszonych utrudnień w dostępnych źródłach.",
   "alerts": [
    {
     "place": "dw942",
     "road": "DW942",
-    "severity": "mid",
-    "title": "Śliska nawierzchnia po marznącej mżawce",
-    "detail": "IMGW ostrzegał przed gołoledzią do 6:00; w ciągu dnia słaby śnieg.",
-    "source": "bielsko.info",
-    "url": "https://www.bielsko.info/wiadomosci/49992-gololedz-do-rana-imgw-znow-przedluzyl-ostrzezenie-dla-bielska-bialej-bielsko-biala"
-   },
-   {
-    "place": "bielsko",
-    "road": "inna",
     "severity": "low",
-    "title": "Oblodzone boczne ulice i chodniki",
-    "detail": "Główne drogi odśnieżone, na mniejszych ulicach wciąż lód.",
-    "source": "bielsko.info",
-    "url": "https://www.bielsko.info/goracetematy/49830-glowne-drogi-czarne-na-chodnikach-i-bocznych-ulicach-wciaz-lod-bielsko-biala"
+    "title": "Możliwa gołoledź po nocnym mrozie",
+    "detail": "Ostrzeżenie IMGW 1. stopnia przed oblodzeniem do 6:00; temperatura przy gruncie do -8°C, w ciągu dnia słaby śnieg.",
+    "source": "IMGW / Tylko Śląsk",
+    "url": "https://tylkoslask.pl/pogoda-bielsko-biala-cieszyn-09-12-2026-prognoza-dla-podbeskidzia-i-beskidow"
    }
   ]
  },
@@ -107,27 +52,49 @@
    "name": "Bielsko-Biała i okolice",
    "items": [
     {
-     "title": "Lód zapchał szpital – setki pacjentów na SOR",
-     "lead": "Po upadkach na oblodzonych chodnikach ortopedia jest pełna, szpital przesuwa planowe przyjęcia.",
-     "body": "Przez kilka dni na SOR trafiły setki osób z urazami po upadkach. Część zabiegów planowych odwołano, a IMGW kilkakrotnie przedłużał ostrzeżenie przed gołoledzią.",
-     "why": "Uważaj na chodnikach – szpital ma ograniczone możliwości przyjęć.",
+     "title": "Bilety podmiejskie zdrożeją od stycznia",
+     "lead": "Komunikacja Beskidzka podnosi ceny biletów jednorazowych i okresowych od 1 stycznia 2027.",
+     "body": "Bilet jednorazowy podrożeje z 6 do 7 zł, całodzienny z 18 do 21 zł, a miesięczny normalny i 50-przejazdowy z 200 do 220 zł. Przewoźnik tłumaczy to rosnącymi kosztami, m.in. paliwa.",
+     "why": "Jeśli czasem zamiast auta jedziesz z Bystrej autobusem, od stycznia zapłacisz więcej.",
      "important": true,
      "sources": [
       {
        "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63076/oblodzone-chodniki-zapchaly-szpital-setki-pacjentow-na-sor-i-odwolywane-planowane-zabiegi-foto"
-      },
+       "url": "https://bielsko.biala.pl/aktualnosci/63087/od-stycznia-ceny-biletow-komunikacji-podmiejskiej-do-gory-zarowno-jednorazowych-jak-i-miesiecznych"
+      }
+     ]
+    },
+    {
+     "title": "Miasto chce zlikwidować przedszkole i oddziały",
+     "lead": "Kolejny etap reorganizacji oświaty w Bielsku-Białej.",
+     "body": "Do końca sierpnia 2027 ma zniknąć Przedszkole nr 16 na os. Śródmiejskim oraz część Przedszkola nr 40 w SP 29 w Komorowicach. Powodem jest niż demograficzny i koszty; uchwały są intencyjne i czekają na opinię kuratora.",
+     "why": "Pokazuje skalę spadku liczby dzieci w mieście i oszczędności w budżecie oświaty.",
+     "important": false,
+     "sources": [
       {
-       "name": "bielsko.info",
-       "url": "https://www.bielsko.info/wiadomosci/49991-po-upadkach-na-lodzie-ortopedia-jest-pelna-szpital-przesuwa-planowe-przyjecia-bielsko-biala"
+       "name": "bielsko.biala.pl",
+       "url": "https://bielsko.biala.pl/aktualnosci/63089/likwidacja-przedszkola-i-oddzialow-w-szkole-miasto-szykuje-kolejnym-etap-reorganizacji-w-oswiacie"
+      }
+     ]
+    },
+    {
+     "title": "Program miejskiego sylwestra na koniec roku Stolicy Kultury",
+     "lead": "Miasto opublikowało program sylwestrowej zabawy.",
+     "body": "Impreza ma zamknąć rok, w którym Bielsko-Biała było Polską Stolicą Kultury. Szczegóły programu podano na stronie miejskiej.",
+     "why": "Warto zaplanować wieczór 31 grudnia.",
+     "important": false,
+     "sources": [
+      {
+       "name": "bielsko.biala.pl",
+       "url": "https://bielsko.biala.pl/aktualnosci/63093/tak-pozegnamy-rok-polskiej-stolicy-kultury-poznalismy-szczegoly-miejskiej-zabawy-sylwestrowej-program"
       }
      ]
     },
     {
      "title": "Zmarł prof. Igor Kurytnik",
-     "lead": "Zmarł wybitny elektrotechnik i wykładowca bielskiej uczelni.",
-     "body": "Prof. Igor Piotr Kurytnik był związany z Uniwersytetem Bielsko-Bialskim, gdzie kształcił pokolenia inżynierów.",
-     "why": "Postać ważna dla lokalnej uczelni technicznej.",
+     "lead": "Odszedł elektrotechnik i wykładowca bielskiej uczelni.",
+     "body": "Prof. Igor Piotr Kurytnik był znanym specjalistą elektrotechniki i wieloletnim nauczycielem akademickim w Bielsku-Białej.",
+     "why": "Dla studenta informatyki – wspomnienie postaci związanej z lokalnym środowiskiem akademickim.",
      "important": false,
      "sources": [
       {
@@ -137,58 +104,15 @@
      ]
     },
     {
-     "title": "Radny rezygnuje z mandatu – kłopot z następcą",
-     "lead": "Kolejne osoby z listy nie chcą objąć mandatu lub nie żyją.",
-     "body": "Rezygnacja radnego Bielska-Białej wywołała problem z obsadzeniem miejsca w radzie – kandydaci z listy odmawiają albo już nie żyją.",
-     "why": "Sprawa może wpłynąć na układ sił w radzie miasta.",
+     "title": "27-latek zaatakował brata nożem, trafił do aresztu",
+     "lead": "Po latach znęcania się nad rodziną mężczyzna został aresztowany.",
+     "body": "Według relacji 27-latek przez dziesięć lat terroryzował bliskich, aż zaatakował brata nożem. Sąd zastosował tymczasowy areszt.",
+     "why": "Lokalna kronika policyjna.",
      "important": false,
      "sources": [
       {
        "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63075/radny-bielska-bialej-rezygnuje-z-mandatu-kolejne-osoby-z-listy-nie-chca-objac-mandatu-lub-nie-zyja"
-      }
-     ]
-    },
-    {
-     "title": "Pożar domku letniskowego w Szczyrku",
-     "lead": "Ogień strawił cały domek, straty ok. 300 tys. zł.",
-     "body": "Strażacy gasili domek letniskowy w Szczyrku, który spłonął doszczętnie. W Bielsku z kolei pożar kotłowni wymagał siedmiu zastępów straży.",
-     "why": "W sezonie grzewczym warto sprawdzić instalacje i piece.",
-     "important": false,
-     "sources": [
-      {
-       "name": "bielsko.info",
-       "url": "https://www.bielsko.info/wiadomosci/49981-ogien-objal-caly-domek-letniskowy-w-szczyrku-straty-siegaja-300-tys-zl-bielsko-biala"
-      },
-      {
-       "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/nasygnale/aktualnosci/63077/zgloszono-pozar-w-budynku-na-miejsce-wyslano-siedem-zastepow-ogien-wydobywal-sie-z-kotlowni-foto"
-      }
-     ]
-    },
-    {
-     "title": "Pijany kierowca BMW rozbił cztery auta",
-     "lead": "44-latek miał dwa promile, w bagażniku wiózł leki.",
-     "body": "Policja zatrzymała kierowcę BMW, który uszkodził cztery samochody. Sprawca innej pijackiej szarży, który rozbił pięć aut, trafił do aresztu.",
-     "why": "Przypomnienie, że w mieście nie brakuje nietrzeźwych kierowców.",
-     "important": false,
-     "sources": [
-      {
-       "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63070/cztery-uszkodzone-auta-dwa-promile-i-bagaznik-z-lekami-44-letni-kierowca-bmw-zatrzymany-przez-policje-foto"
-      }
-     ]
-    },
-    {
-     "title": "Zamiana działek pod nową komendę policji",
-     "lead": "Radni zgodzili się na zamianę gruntów ze Skarbem Państwa.",
-     "body": "Dzięki decyzji rady miasta możliwa będzie budowa nowej komendy policji w Bielsku-Białej.",
-     "why": "Inwestycja poprawi warunki pracy policji w mieście.",
-     "important": false,
-     "sources": [
-      {
-       "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63067/radni-dali-zgode-na-zamiane-dzialek-ze-skarbem-panstwa-dzieki-temu-powstanie-nowa-komenda"
+       "url": "https://bielsko.biala.pl/aktualnosci/63085/przez-dziesiec-lat-terroryzowal-rodzine-az-siegnal-po-noz-i-zaatakowal-brata-27-latek-trafil-do-aresztu"
       }
      ]
     }
@@ -199,71 +123,58 @@
    "name": "Polska",
    "items": [
     {
-     "title": "Wyrok za pobicie Adama Niedzielskiego",
-     "lead": "Sąd skazał dwóch mężczyzn za atak na byłego ministra zdrowia.",
-     "body": "Rafał G. i Aleksander B. bili i kopali byłego ministra, wykrzykując o „zdrajcach ojczyzny”. Sąd w Siedlcach wydał wyrok.",
-     "why": "Sygnał, że przemoc polityczna jest karana.",
+     "title": "Tusk z oficjalną wizytą w Chinach",
+     "lead": "Pierwsza oficjalna wizyta polskiego premiera w Chinach od 2008 roku.",
+     "body": "Premier rozmawiał z Xi Jinpingiem i premierem Li Qiangiem o relacjach gospodarczych i bezpieczeństwie; zaplanowano podpisanie umów dwustronnych. W środę ma spotkać się z prezesami firm i odwiedzić Chipolbrok. Chińskie media podkreśliły słowa Tuska o znaczeniu Chin.",
+     "why": "Relacje handlowe z Chinami wpływają na ceny elektroniki i polski eksport.",
      "important": true,
      "sources": [
       {
-       "name": "TVN24",
-       "url": "https://tvn24.pl/tvnwarszawa/okolice/siedlce-wyrok-w-sprawie-pobicia-bylego-ministra-zdrowia-st9376365"
-      }
-     ]
-    },
-    {
-     "title": "Kaczyński otwarty na koalicję z Braunem",
-     "lead": "Prezes PiS sugeruje, że dla władzy jest gotów współpracować z Grzegorzem Braunem.",
-     "body": "Deklaracja wywołała dyskusję o przyszłych koalicjach. Równocześnie krakowski IPN postawił Braunowi kolejne zarzuty za wypowiedzi o komorach gazowych.",
-     "why": "Może to zmienić układ sił przed kolejnymi wyborami.",
-     "important": true,
-     "sources": [
-      {
-       "name": "TVP Info",
-       "url": "https://www.tvp.info/96923893/przeglad-najciekawszych-wydarzen-z-7-grudnia-2026-r-w-portalu-tvpinfo"
+       "name": "Defence24",
+       "url": "https://defence24.pl/polityka-obronna/tusk-w-pekinie-geopolityka-i-gospodarka-na-agendzie"
       },
       {
        "name": "TVN24",
-       "url": "https://tvn24.pl/polska/europosel-grzegorz-braun-uslyszal-w-krakowskim-oddziale-instytutu-pamieci-narodowej-kolejne-zarzuty-chodzi-o-wypowiedzi-na-temat-komor-gazowych-st9376104"
+       "url": "https://tvn24.pl/swiat/chinskie-media-o-wizycie-donalda-tuska-zwrocily-uwage-na-slowa-o-wielkosci-chin-i-o-xi-jinpingu-st9378709"
       }
      ]
     },
     {
-     "title": "Kierwiński: nie mam nic do ukrycia",
-     "lead": "Szef MSWiA odpowiada na pytania po materiale „Czarno na białym”.",
-     "body": "Minister spraw wewnętrznych odniósł się do ustaleń dziennikarzy TVN24, zapewniając, że nie ma nic do ukrycia.",
-     "why": "Sprawa może mieć konsekwencje polityczne dla rządu.",
-     "important": false,
+     "title": "Nawrocki odwołał ambasadorów Kumocha i Solocha",
+     "lead": "Sikorski podziękował prezydentowi i prosi o kolejne decyzje.",
+     "body": "Prezydent odwołał ambasadorów w Chinach i Rumunii, którzy zrezygnowali w 2025 r. Szef MSZ apeluje o odwołanie 37 kolejnych i podpisanie 46 nominacji czekających na decyzję.",
+     "why": "Spór MSZ z Pałacem o ambasadorów trwa od 2024 r. – to pierwszy sygnał odwilży.",
+     "important": true,
      "sources": [
       {
        "name": "TVN24",
-       "url": "https://tvn24.pl/polska/marcin-kierwinski-o-ustaleniach-czarno-na-bialym-nie-mam-tutaj-nic-do-ukrycia-st9375938"
+       "url": "https://tvn24.pl/polska/radoslaw-sikorski-karol-nawrocki-odwolal-ambasadorow-jakuba-kumocha-i-pawla-solocha-st9378708"
       }
      ]
     },
     {
-     "title": "Poszukiwania turystki w Tatrach",
-     "lead": "Kobieta prawdopodobnie wjechała kolejką na Kasprowy Wierch.",
-     "body": "TOPR i służby szukają zaginionej turystki. Warunki w górach są zimowe.",
-     "why": "Przestroga przed zimowymi wyjściami w góry – także w Beskidy.",
+     "title": "GIS ostrzega przed talerzami z ołowiem",
+     "lead": "Chińskie talerze wycofano z obrotu.",
+     "body": "Główny Inspektorat Sanitarny wydał ostrzeżenie dotyczące naczyń, z których może uwalniać się ołów.",
+     "why": "Warto sprawdzić, czy nie masz takich naczyń w kuchni.",
      "important": false,
      "sources": [
       {
        "name": "TVN24",
-       "url": "https://tvn24.pl/krakow/tatry-poszukiwania-zaginionej-turystki-st9376147"
+       "url": "https://tvn24.pl/biznes/handel/chinskie-talerze-wycofane-z-obrotu-ostrzezenie-gis-st9378777"
       }
      ]
     },
     {
-     "title": "Koniec śledztwa ws. dotacji dla fundacji Sakiewicza",
-     "lead": "Prokuratura zakończyła postępowanie dotyczące dotacji.",
-     "body": "Śledztwo dotyczyło publicznych pieniędzy przekazanych fundacji Tomasza Sakiewicza.",
-     "why": "Kolejny wątek rozliczeń z poprzednich lat.",
+     "title": "Oblodzenie w dziesięciu województwach",
+     "lead": "IMGW ostrzegał w nocy przed śliskimi drogami.",
+     "body": "Ostrzeżenia 1. stopnia obejmowały m.in. większość województwa śląskiego; temperatura przy gruncie spadała do -8°C.",
+     "why": "Bezpośrednio dotyczy porannego dojazdu.",
      "important": false,
      "sources": [
       {
-       "name": "TVN24",
-       "url": "https://tvn24.pl/polska/puszcza-tv-koniec-sledztwa-w-sprawie-dotacji-dla-fundacji-tomasza-sakiewicza-st9375684"
+       "name": "TVN24 Meteo",
+       "url": "https://tvn24.pl/tvnmeteo/prognoza/ostrzezenia-imgw-oblodzenia-na-drogach-i-chodnikach-w-dziewieciu-wojewodztwach-st9373560"
       }
      ]
     }
@@ -274,71 +185,62 @@
    "name": "Świat",
    "items": [
     {
-     "title": "Zełenski: USA mogą zatrzymać wojnę",
-     "lead": "Prezydent Ukrainy wzywa Waszyngton do presji na Rosję.",
-     "body": "Zełenski oskarża Moskwę o wykluczanie Wielkiej Brytanii i Francji z rozmów pokojowych i ostrzega przed rosyjskimi atakami na Londyn i rynki finansowe.",
-     "why": "Losy rozmów pokojowych wpływają na bezpieczeństwo regionu.",
+     "title": "AfD rządzi w Saksonii-Anhalt",
+     "lead": "Ulrich Siegmund wybrany na premiera landu.",
+     "body": "To pierwszy rząd skrajnej prawicy na szczeblu landu w Niemczech od II wojny światowej. Wyborowi towarzyszyły protesty.",
+     "why": "Zmiana polityczna u największego partnera handlowego Polski.",
      "important": true,
      "sources": [
       {
        "name": "Euronews",
-       "url": "https://www.euronews.com/2026/12/07/zelenskyy-us-can-stop-war-in-ukraine-by-putting-pressure-on-russia"
+       "url": "https://www.euronews.com/2026/12/08/saxony-anhalt-parliament-votes-on-afds-siegmund-as-state-premier-amid-protests"
+      }
+     ]
+    },
+    {
+     "title": "USA grożą Iranowi, uderzają w sieć naftową",
+     "lead": "Sekretarz skarbu Bessent zapowiada „druzgocącą odpowiedź”.",
+     "body": "Waszyngton liczy, że załamanie gospodarcze zmusi Teheran do ustępstw. Kryzys w cieśninie Ormuz zmienia rynki energii – Katar kupuje LNG z USA.",
+     "why": "Napięcia wokół Ormuzu przekładają się na ceny paliw.",
+     "important": true,
+     "sources": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/12/08/bessent-threatens-iran-with-devastating-response-as-us-targets-oil-network"
       },
       {
-       "name": "TVN24",
-       "url": "https://tvn24.pl/swiat/prezydent-ukrainy-wolodymyr-zelenski-ostrzega-przed-atakami-ze-strony-rosji-ich-celem-maja-byc-wielka-brytania-i-rynki-finansowe-st9375900"
-      }
-     ]
-    },
-    {
-     "title": "F-16 nad Ormuz zestrzelony przez własne siły",
-     "lead": "Armia USA przyznaje, że myśliwiec został błędnie namierzony.",
-     "body": "Pilot katapultował się i został uratowany. Incydent wpisuje się w napięcia na Bliskim Wschodzie, które podbijają ceny ropy.",
-     "why": "Napięcia w Zatoce przekładają się na ceny paliw.",
-     "important": true,
-     "sources": [
-      {
        "name": "Euronews",
-       "url": "https://www.euronews.com/2026/12/07/fighter-jet-downed-near-hormuz-was-incorrectly-targeted-by-own-side-us-military-says"
+       "url": "https://www.euronews.com/2026/12/08/qatarenergy-turns-to-us-lng-as-hormuz-crisis-puts-pressure-on-global-energy-markets"
       }
      ]
     },
     {
-     "title": "ONZ zaostrza ostrzeżenia przed AI",
-     "lead": "Wśród zagrożeń wymieniono broń biologiczną.",
-     "body": "Rosną apele o globalną konwencję ONZ dotyczącą zabezpieczeń AI.",
-     "why": "Regulacje AI mogą dotknąć także branży IT.",
+     "title": "Rosyjski atak na środkową Ukrainę",
+     "lead": "Trzy osoby zginęły, 13 rannych.",
+     "body": "Rosja zaatakowała 11 obwodów, głównie infrastrukturę energetyczną. Trump stwierdził, że Zełenski dostanie zaproszenie na G20, „jeśli zakończy wojnę”.",
+     "why": "Wojna za wschodnią granicą wciąż wpływa na bezpieczeństwo i energetykę regionu.",
      "important": false,
      "sources": [
       {
        "name": "Euronews",
-       "url": "https://www.euronews.com/2026/12/07/un-increases-its-warnings-over-ai-including-biological-warfare-threat"
+       "url": "https://www.euronews.com/2026/12/08/three-killed-and-13-injured-in-russian-strike-on-central-ukraine"
+      },
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/12/08/trump-says-zelenskyy-will-get-g20-invitation-if-he-ends-the-war"
       }
      ]
     },
     {
-     "title": "Bejrut: szósty dzień blokad Hezbollahu",
-     "lead": "Zwolennicy organizacji blokują główne drogi stolicy Libanu.",
-     "body": "Protest dotyczy decyzji rządu w sprawie przejętego transportu broni.",
-     "why": "Kolejne ognisko napięć w regionie.",
+     "title": "EPL zawiesza partię Vučicia",
+     "lead": "Serbska SNS zawieszona za więzi z Rosją i Chinami.",
+     "body": "Europejska Partia Ludowa dała SNS 12 miesięcy na zmianę kursu.",
+     "why": "Sygnał o napięciach na drodze Serbii do UE.",
      "important": false,
      "sources": [
       {
        "name": "Euronews",
-       "url": "https://www.euronews.com/video/2026/12/07/hezbollah-supporters-block-beirut-roads-for-sixth-consecutive-day-amid-rising-tensions"
-      }
-     ]
-    },
-    {
-     "title": "Zima sparaliżowała Grecję",
-     "lead": "Śliskie drogi i zamknięte szkoły.",
-     "body": "Intensywne opady śniegu utrudniły życie w części kraju.",
-     "why": "Zima daje się we znaki w całej Europie.",
-     "important": false,
-     "sources": [
-      {
-       "name": "TVN24 Meteo",
-       "url": "https://tvn24.pl/tvnmeteo/swiat/atak-zimy-w-grecji-sliskie-drogi-zamkniete-szkoly-st9376135"
+       "url": "https://www.euronews.com/2026/12/08/epp-suspends-vucics-sns-over-ties-with-russia-and-china"
       }
      ]
     }
@@ -349,58 +251,28 @@
    "name": "Gospodarka",
    "items": [
     {
-     "title": "Nowe ceny maksymalne paliw",
-     "lead": "Od 8 grudnia: Pb95 5,99 zł, Pb98 6,60 zł, ON 7,23 zł.",
-     "body": "Ceny ustalono w warunkach napięć na Bliskim Wschodzie, które podbijają notowania ropy. Zapasy gazu w UE są wyraźnie poniżej średniej.",
-     "why": "Bezpośrednio wpływa na koszt dojazdów autem do pracy.",
+     "title": "RPP trzyma stopy, inflacja spada do 3,1%",
+     "lead": "Stopa referencyjna NBP bez zmian na 3,75%.",
+     "body": "Na grudniowym posiedzeniu RPP nie zmieniła stóp. Wstępne dane GUS: inflacja w listopadzie 3,1% r/r (z 3,5%), głównie przez tańsze paliwa; wzrost PKB w III kw. zwolnił do 3,5%.",
+     "why": "Raty kredytów na razie bez zmian.",
      "important": true,
      "sources": [
       {
-       "name": "Strefa Inwestorów",
-       "url": "https://strefainwestorow.pl/wiadomosci/20261207/skrot-wiadomosci-poniedzialek-7-grudnia-2100"
+       "name": "bank.pl",
+       "url": "https://bank.pl/?p=566893"
       }
      ]
     },
     {
-     "title": "Złoty mocno się umacnia",
-     "lead": "EUR/PLN spadł do ok. 4,43, USD/PLN poniżej 4,07.",
-     "body": "Credit Agricole obniżył prognozę inflacji na 2027 r. do 3,5%. Rynek czeka na decyzję RPP.",
-     "why": "Tańsze zakupy w walutach obcych i szansa na niższe stopy.",
-     "important": true,
-     "sources": [
-      {
-       "name": "Strefa Inwestorów",
-       "url": "https://strefainwestorow.pl/wiadomosci/20261207/skrot-wiadomosci-poniedzialek-7-grudnia-2100"
-      },
-      {
-       "name": "XTB",
-       "url": "https://xtb.com/pl/analizy-rynkowe/wiadomosci-rynkowe/komentarz-walutowy-zloty-ma-przestrzen-do-umocnienia-07-12-2026"
-      }
-     ]
-    },
-    {
-     "title": "Tesla i SpaceX rezygnują z fuzji",
-     "lead": "Nie osiągnięto porozumienia co do warunków i wyceny.",
-     "body": "Rozmowy o połączeniu spółek Elona Muska zakończyły się fiaskiem.",
-     "why": "Ważne dla rynków technologicznych i inwestorów.",
+     "title": "Francja zbuduje osiem nowych reaktorów",
+     "lead": "Macron wskazał lokalizacje.",
+     "body": "Prezydent Francji ogłosił, gdzie powstanie osiem dodatkowych reaktorów jądrowych.",
+     "why": "Europa stawia na atom – kontekst dla polskiego programu jądrowego.",
      "important": false,
      "sources": [
       {
        "name": "TVN24 Biznes",
-       "url": "https://tvn24.pl/biznes/tech/tesla-i-spacex-rezygnuja-z-fuzji-nie-osiagnieto-porozumienia-st9376309"
-      }
-     ]
-    },
-    {
-     "title": "Spada zatrudnienie, słabnie rynek mieszkań",
-     "lead": "Zatrudnienie w III kw. -0,5% r/r; sprzedaż mieszkań w listopadzie -27% m/m.",
-     "body": "Dane Eurostatu i Tabelaofert pokazują schłodzenie rynku pracy i mieszkaniowego. WIG20 zyskał 0,57%.",
-     "why": "Słabszy rynek pracy to mniejsza siła negocjacyjna przy podwyżkach.",
-     "important": false,
-     "sources": [
-      {
-       "name": "Strefa Inwestorów",
-       "url": "https://strefainwestorow.pl/wiadomosci/20261207/skrot-wiadomosci-poniedzialek-7-grudnia-2100"
+       "url": "https://tvn24.pl/biznes/ze-swiata/nowe-reaktory-jadrowe-we-francji-macron-wskazal-lokalizacj-st9378635"
       }
      ]
     }
@@ -411,45 +283,41 @@
    "name": "Technologia",
    "items": [
     {
-     "title": "Microsoft, OpenAI i Nvidia: konsorcjum agentów AI",
-     "lead": "Firmy chcą ułatwić przenoszenie i współpracę agentów AI.",
-     "body": "Nowa inicjatywa ma zwiększyć interoperacyjność agentów między platformami.",
-     "why": "Standardy agentów trafią do ekosystemu Microsoftu, w tym .NET.",
+     "title": "HashiCorp bada włamanie do systemów CI",
+     "lead": "Możliwy dostęp do poświadczeń do budowania i podpisywania.",
+     "body": "Atak wykryto 5 grudnia; dotąd brak dowodów na skompromitowane wydania i klucz podpisujący. Firma zaleca przypięcie providerów Terraform plikiem lock i wstrzymanie automatycznych aktualizacji.",
+     "why": "Jeśli używasz Terraforma/Vaulta – sprawdź lock-file i źródła providerów.",
      "important": true,
      "sources": [
       {
-       "name": "Bloomberg",
-       "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful"
-      },
-      {
-       "name": "Neowin",
-       "url": "https://www.neowin.net/news/openai-microsoft-and-nvidia-want-to-make-it-easier-for-users-to-switch-between-ai-agents/"
+       "name": "HashiCorp",
+       "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
       }
      ]
     },
     {
-     "title": "ARC Prize 2026 – główna nagroda przyznana",
-     "lead": "Cztery zespoły przekroczyły 85% w ARC-AGI-2.",
-     "body": "Najlepszy wynik to 91,25%. Nagroda za ARC-AGI-3 (700 tys. USD) wciąż nieprzyznana.",
-     "why": "Pokazuje tempo postępu w rozumowaniu AI.",
-     "important": false,
-     "sources": [
-      {
-       "name": "ARC Prize",
-       "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis"
-      }
-     ]
-    },
-    {
-     "title": "YouTube przestaje płacić za muzykę w pełni z AI",
-     "lead": "Utwory generowane wyłącznie przez AI bez wypłat z subskrypcji.",
-     "body": "Artyści dostaną narzędzie do wykrywania imitacji głosu.",
-     "why": "Przykład regulowania treści generatywnych przez platformy.",
+     "title": "Cohere Transcribe 2 – otwarte rozpoznawanie mowy",
+     "lead": "Nowe modele na licencji Apache 2.0.",
+     "body": "Transcribe 2 i mniejszy Nano obsługują 14 języków z automatycznym wykrywaniem; pełny model ma 4,39% WER w angielskim.",
+     "why": "Dobra opcja do lokalnej transkrypcji bez chmury.",
      "important": false,
      "sources": [
       {
        "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+       "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+      }
+     ]
+    },
+    {
+     "title": "AI podbija rynek reklamy",
+     "lead": "WPP Media podnosi prognozę wzrostu wydatków reklamowych do 11%.",
+     "body": "Globalny rynek ma sięgnąć ok. 1,3 bln dolarów, a reklamy w wyszukiwarkach generatywnych mają się ponad podwoić w 2027 r.",
+     "why": "Pokazuje, gdzie płyną pieniądze w AI.",
+     "important": false,
+     "sources": [
+      {
+       "name": "The Neuron",
+       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/"
       }
      ]
     }
@@ -460,45 +328,32 @@
    "name": "Nauka",
    "items": [
     {
-     "title": "AI obala gładką hipotezę Poincarégo w 4D",
-     "lead": "OpenAI twierdzi, że jego model skonstruował egzotyczne sfery.",
-     "body": "Jedna z konstrukcji została zweryfikowana w Lean; wynik czeka na niezależną weryfikację matematyków.",
-     "why": "Jeśli się potwierdzi – przełom w matematyce wspomaganej AI.",
-     "important": true,
-     "sources": [
-      {
-       "name": "Nature",
-       "url": "https://www.nature.com/articles/d41586-026-03994-0"
-      },
-      {
-       "name": "blog K. Buzzarda/kim-em",
-       "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/"
-      }
-     ]
-    },
-    {
-     "title": "Polscy naukowcy a leczenie glejaka",
-     "lead": "Pęcherzyki z zakażonych wirusem komórek guza mogą wspierać odporność.",
-     "body": "Badania prowadził Instytut Mossakowskiego PAN w ramach terapii eksperymentalnej.",
-     "why": "Polski wkład w terapie nowotworów mózgu.",
+     "title": "Tajny klucz z publicznego sygnału",
+     "lead": "Polscy badacze o nowej metodzie kryptograficznej.",
+     "body": "Science in Poland opisuje badanie nad generowaniem tajnego klucza na podstawie publicznie dostępnego sygnału.",
+     "why": "Ciekawostka z pogranicza kryptografii i fizyki.",
      "important": false,
      "sources": [
       {
        "name": "Science in Poland",
-       "url": "https://scienceinpoland.pl/en/news/news%2C116097%2Cresearch-polish-scientists-may-improve-glioma-treatment-effectiveness.html"
+       "url": "https://scienceinpoland.pl/en/news/news%2C116154%2Csecret-key-public-signal"
       }
      ]
     },
     {
-     "title": "DeepMind: 28 tys. prac w Lean 4",
-     "lead": "Gemini sformalizował prawie 28 tys. prac matematycznych.",
-     "body": "Ok. 1100 wyników oznaczono jako potencjalnie błędne, ale zbiór nie przeszedł jeszcze weryfikacji ludzi.",
-     "why": "Formalna weryfikacja wchodzi do głównego nurtu.",
-     "important": false,
+     "title": "Alpöge ogłasza dowody hipotez ABC i Vojty",
+     "lead": "Matematyk twierdzi, że udowodnił kilka wielkich hipotez teorii liczb.",
+     "body": "Zapowiedź wywołała żywą dyskusję (ponad 500 komentarzy na HN); dowody czekają na weryfikację środowiska.",
+     "why": "Jeśli się potwierdzi – jedno z największych osiągnięć matematyki dekady.",
+     "important": true,
      "sources": [
       {
-       "name": "Emergent",
-       "url": "https://emergent.sh/news/deepmind-formal-papers-27-939-lean-proofs"
+       "name": "X/Twitter",
+       "url": "https://twitter.com/__alpoge__/status/2130080183470411888"
+      },
+      {
+       "name": "dyskusja HN",
+       "url": "https://news.ycombinator.com/item?id=50802204"
       }
      ]
     }
@@ -509,126 +364,126 @@
    "name": "Hacker News",
    "items": [
     {
-     "title": "Intel potwierdza lukę w hyper-threadingu",
-     "lead": "Luka dotyczy wielu generacji procesorów, poprawki nie będzie.",
-     "body": "(Intel confirms hyper-threading flaw across multiple CPU generations) Intel nie planuje łatki; jedyną mitygacją może być wyłączenie HT.",
-     "why": "Wpływa na bezpieczeństwo serwerów i wydajność po mitygacjach.",
+     "title": "Linux: nieuprzywilejowani użytkownicy mogą przejmować porty TCP",
+     "lead": "CVE-2026-143532 w jądrach od 4.11 (2017).",
+     "body": "Sockety z SO_REUSEPORT omijały kontrolę konfliktów (ignorując SO_BINDTODEVICE i IPV6_V6ONLY), więc atakujący mógł przechwycić ruch usługi. Poprawki: 7.4-rc4 oraz 6.1.194, 6.6.164, 6.12.121, 6.18.67, 7.3.8. (Unprivileged users can hijack TCP ports on Linux kernels since 4.11)",
+     "why": "Dotyczy serwerów z Kestrel/.NET na Linuksie – zaktualizuj jądro.",
      "important": true,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned"
+       "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50781892"
+       "url": "https://news.ycombinator.com/item?id=50800677"
       }
      ],
-     "meta": "▲ 390 · 164 komentarzy"
+     "meta": "▲ 720 · 167 komentarzy"
     },
     {
-     "title": "Zdalne wykonanie kodu w TeamViewerze",
-     "lead": "Producent wydał biuletyn bezpieczeństwa o RCE.",
-     "body": "(RCE Exploit in TeamViewer) Krytyczna podatność umożliwia zdalne uruchomienie kodu – trzeba aktualizować.",
-     "why": "Jeśli używasz TeamViewera w pracy lub w domu – zaktualizuj od razu.",
+     "title": "Włamanie do CI HashiCorp",
+     "lead": "Komunikat bezpieczeństwa HCSEC-2026-64.",
+     "body": "Patrz sekcja Technologia; wątek HN zawiera praktyczne wskazówki dot. weryfikacji providerów. (Security Update Regarding HashiCorp CI Systems)",
+     "why": "Atak na łańcuch dostaw – lekcja dla każdego pipeline'u CI/CD.",
      "important": true,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+       "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50793983"
+       "url": "https://news.ycombinator.com/item?id=50807594"
       }
      ],
-     "meta": "▲ 349 · 96 komentarzy"
+     "meta": "▲ 588 · 220 komentarzy"
     },
     {
-     "title": "NSA rozważa ograniczenia dla kryptografii wspieranej AI",
-     "lead": "Reuters: agencja może ograniczyć prace nad kryptografią z użyciem AI.",
-     "body": "(NSA weighing restrictions on AI-powered cryptography work) Gorąca dyskusja – ponad 400 komentarzy.",
-     "why": "Może wpłynąć na badania i narzędzia kryptograficzne.",
+     "title": "„Vibecodują w terenie”",
+     "lead": "Esej o nietechnicznych ludziach piszących oprogramowanie z AI.",
+     "body": "Autor opisuje, jak osoby spoza branży tworzą narzędzia z pomocą AI, i co to znaczy dla jakości i utrzymania. (They are vibecoding in the field)",
+     "why": "Zmiana roli programisty – temat obecny też w „Ask HN: Is AI skill irrelevant?”.",
      "important": false,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+       "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50787397"
+       "url": "https://news.ycombinator.com/item?id=50797510"
       }
      ],
-     "meta": "▲ 429 · 434 komentarzy"
+     "meta": "▲ 653 · 347 komentarzy"
     },
     {
-     "title": "RCE na www.google.com przez szablony Django",
-     "lead": "Opis znalezionej podatności w formularzu Google.",
-     "body": "(I Found an RCE on www.google.com) Write-up o template injection prowadzącym do wykonania kodu.",
-     "why": "Świetna lekcja o niebezpieczeństwach renderowania szablonów z danych użytkownika.",
+     "title": "Ask HN: Czy nauka to strata czasu?",
+     "lead": "Wielka dyskusja o sensie uczenia się w erze AI.",
+     "body": "Ponad 780 komentarzy o tym, czy warto inwestować w głęboką wiedzę, skoro AI tyle potrafi. (Ask HN: Is learning a waste of time?)",
+     "why": "Jako student – warto przeczytać argumenty doświadczonych inżynierów.",
+     "important": false,
+     "sources": [
+      {
+       "name": "dyskusja HN",
+       "url": "https://news.ycombinator.com/item?id=50797973"
+      }
+     ],
+     "meta": "▲ 914 · 787 komentarzy"
+    },
+    {
+     "title": "21-letni błąd jądra Linuksa omija firewall przez IPv6",
+     "lead": "Spreparowane pakiety IPv6 omijają reguły zapory.",
+     "body": "Orca Security opisuje stary błąd pozwalający obejść filtrowanie. (21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets)",
+     "why": "Kolejny powód do aktualizacji jądra i przeglądu reguł IPv6.",
      "important": false,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://simonkoeck.com/writeups/google-formbox-django-template-rce"
+       "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50794603"
+       "url": "https://news.ycombinator.com/item?id=50800830"
       }
      ],
-     "meta": "▲ 92 · 25 komentarzy"
+     "meta": "▲ 342 · 113 komentarzy"
     },
     {
-     "title": "Android 17 w karcie przeglądarki dzięki WebAssembly",
-     "lead": "Projekt unkernel kompiluje Androida do WASM.",
-     "body": "(Android 17 running in a browser tab on Linux compiled to WebAssembly) Demo działa bez emulatora.",
-     "why": "Pokazuje możliwości WASM – ciekawe też w kontekście Blazora.",
+     "title": "Zero-day RCE w kodeku wideo Zooma",
+     "lead": "Badacz znalazł zdalne wykonanie kodu we własnym kodeku Zooma.",
+     "body": "Opis procesu fuzzingu i eksploatacji niestandardowego kodeka. (Finding a zero-day RCE in Zoom's custom video codec)",
+     "why": "Świetny materiał o reverse engineeringu i bezpieczeństwie parserów.",
      "important": false,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://wasmdroid.dev/"
+       "url": "https://mrbruh.com/zoom/"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50792971"
+       "url": "https://news.ycombinator.com/item?id=50803168"
       }
      ],
-     "meta": "▲ 197 · 39 komentarzy"
+     "meta": "▲ 295 · 49 komentarzy"
     },
     {
-     "title": "FreeCAD 26.3 – trzy wydania rocznie",
-     "lead": "Nowa wersja i przyspieszony cykl wydań.",
-     "body": "(FreeCAD 26.3 released, moving to three releases a year) Projekt przechodzi na częstsze wydania.",
-     "why": "Przykład zmiany procesu release w dużym projekcie open source.",
+     "title": "Cloudflare zmienia ceny R2 w 2027",
+     "lead": "Aktualizacja cennika magazynu obiektowego R2.",
+     "body": "Cloudflare opublikował zmiany w cenach R2 od 2027 r. (Updates to R2 Pricing in 2027)",
+     "why": "Jeśli trzymasz pliki w R2 – sprawdź wpływ na koszty.",
      "important": false,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3"
+       "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50790663"
+       "url": "https://news.ycombinator.com/item?id=50809372"
       }
      ],
-     "meta": "▲ 268 · 174 komentarzy"
-    },
-    {
-     "title": "Wyciek danych DoorDash – 274 mln kont",
-     "lead": "Ask HN: czy dostaliście powiadomienie?",
-     "body": "(Ask HN: Were you notified by DoorDash about its 274M-account data breach?) Użytkownicy dzielą się doświadczeniami.",
-     "why": "Przypomnienie o haszowaniu i minimalizacji danych w aplikacjach.",
-     "important": false,
-     "sources": [
-      {
-       "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50795410"
-      }
-     ],
-     "meta": "▲ 234 · 66 komentarzy"
+     "meta": "▲ 74 · 37 komentarzy"
     }
    ]
   }
