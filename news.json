@@ -1,52 +1,52 @@
 {
- "edition": "2026-12-10",
- "generated": "2026-12-10T06:58:00+01:00",
+ "edition": "2026-12-11",
+ "generated": "2026-12-11T07:05:00+01:00",
  "demo": false,
  "summary": [
-  "Dziś w Bielsku deszcz i ok. 2–3°C, w Szczyrku deszcz ze śniegiem; jutro przymrozek do -4°C i opady śniegu – wieczorem i w piątek rano może być ślisko.",
-  "Od 15 grudnia woda i ścieki w Bielsku-Białej drożeją o kilka procent, a od 1 stycznia bilety Komunikacji Beskidzkiej (jednorazowy 7 zł, miesięczny 220 zł).",
-  "Afera korupcyjna w piłce nożnej prowadzona przez bielską prokuraturę: zatrzymano kolejnych siedem osób, zarzuty ma już 20.",
-  "Fed podniósł stopy procentowe o 25 pb do 4–4,25% – druga podwyżka w ciągu trzech miesięcy.",
-  "Rosja zapowiada zdobycie całego Zaporoża, a USA naciskają na rozmowy pokojowe; nocne ataki zabiły cztery osoby."
+  "W Bielsku-Białej ruszają „Święta na Starówce” – od dziś zamknięte Cyniarska i Targowa, Plac Ratuszowy bez parkingu do poniedziałku rana.",
+  "Pogoda: deszcz ze śniegiem i śnieg, od -4 do 4°C, w Beskidach ok. 10 mm opadu – na drogach może być mokro i ślisko, w sobotę ryzyko gołoledzi.",
+  "Krytyczna luka RCE w ASP.NET na .NET Framework (CVSS 9.8) – łatka w grudniowych aktualizacjach z 8.12.",
+  "Fed podniósł stopy o 25 pb do 4,00–4,25%; dług publiczny Polski przekroczył 2,2 bln zł.",
+  "Izrael ma nowy rząd Gadiego Ajzenkota – koniec ery Netanjahu."
  ],
  "weather": {
   "place": "Bystra / Bielsko-Biała",
   "now": {
-   "temp": 1,
-   "feels": -3,
-   "desc": "słaby deszcz, pochmurno",
-   "icon": "rain"
+   "temp": 4,
+   "feels": 0,
+   "desc": "Pochmurno, deszcz ze śniegiem i śnieg",
+   "icon": "snow"
   },
-  "max": 3,
-  "min": 1,
-  "wind": "SW do 28 km/h",
-  "precip": "ok. 5,6 mm",
+  "max": 4,
+  "min": -4,
+  "wind": "W do 25 km/h",
+  "precip": "ok. 9 mm (deszcz ze śniegiem, śnieg)",
   "hourly": [],
-  "mountains": "Skrzyczne: brak bieżących pomiarów; w Szczyrku 0–2°C, deszcz ze śniegiem (ok. 6 mm), w Karpatach przyrost śniegu 5–7 cm, porywy do 60 km/h i zawieje.",
+  "mountains": "Skrzyczne/Szczyrk: od -5 do 2°C, śnieg ok. 10 mm, wiatr zachodni do 23 km/h.",
   "warnings": [],
-  "tip": "Weź parasol i zostaw zapas czasu – wieczorem i jutro rano mokre drogi mogą zamarzać (w piątek do -4°C i śnieg)."
+  "tip": "Licz się ze śliską nawierzchnią na DW942 i w centrum – wyjedź kilka minut wcześniej; w sobotę rano możliwa gołoledź."
  },
  "roads": {
   "status": "uwaga",
-  "summary": "Na trasie Bystra→Bielsko (DW942) nie znaleziono zgłoszonych wypadków ani zamknięć, ale pada deszcz, a w wyżej położonych miejscach deszcz ze śniegiem – jedź ostrożnie. Na S1 i S52 brak doniesień o utrudnieniach.",
+  "summary": "Na trasie Bystra→Bielsko (DW942) nie znaleziono zgłoszonych utrudnień, ale opady deszczu ze śniegiem mogą robić ślisko. W centrum Bielska od dziś zamknięcia ulic w związku ze „Świętami na Starówce”.",
   "alerts": [
    {
-    "place": "szczyrk",
+    "place": "centrum",
     "road": "inna",
-    "severity": "low",
-    "title": "Ślisko w Beskidach",
-    "detail": "Deszcz ze śniegiem w Szczyrku i okolicach; w nocy na piątek spadek temperatury i opady śniegu – możliwa gołoledź.",
-    "source": "Tylko Śląsk",
-    "url": "https://tylkoslask.pl/pogoda-bielsko-biala-cieszyn-10-12-2026-prognoza-dla-podbeskidzia-i-beskidow"
+    "severity": "mid",
+    "title": "Zamknięte ulice na Starym Mieście",
+    "detail": "Plac Ratuszowy bez parkingu do pon. 6:00; od piątku do niedzieli zamknięte Cyniarska i Targowa, w weekend także m.in. Celna, Orkana, Waryńskiego, 11 Listopada, Ratuszowa; w sob. 15–19 zamknięta Stojałowskiego (3 Maja–Dmowskiego).",
+    "source": "bielsko.biala.pl",
+    "url": "https://bielsko.biala.pl/aktualnosci/63107/dzis-zaczna-sie-utrudnienia-w-ruchu-w-centrum-zmiany-w-parkowaniu-i-betonowe-bariery-na-ulicach"
    },
    {
     "place": "bielsko",
     "road": "inna",
     "severity": "low",
-    "title": "Akcja „Bezpieczny Pieszy” w powiecie bielskim",
-    "detail": "Drogówka kontroluje zachowanie kierowców przy przejściach dla pieszych.",
-    "source": "bielsko.info",
-    "url": "https://www.bielsko.info/wiadomosci/50029-policja-przyjrzy-sie-kierowcom-przy-przejsciach-akcja-bezpieczny-pieszy-w-powiecie-bielskim-bielsko-biala"
+    "title": "Opady śniegu – ślisko",
+    "detail": "Deszcz ze śniegiem i śnieg przez cały dzień, ok. 9 mm; w sobotę możliwe oblodzenie.",
+    "source": "Tylko Śląsk",
+    "url": "https://tylkoslask.pl/pogoda-bielsko-biala-cieszyn-11-12-2026-prognoza-dla-podbeskidzia-i-beskidow"
    }
   ]
  },
@@ -56,80 +56,84 @@
    "name": "Bielsko-Biała i okolice",
    "items": [
     {
-     "title": "Woda i ścieki drożeją od 15 grudnia",
-     "lead": "Wody Polskie zatwierdziły nową taryfę Aquy – w Bielsku-Białej rachunki wzrosną o kilka procent.",
-     "body": "Woda zdrożeje z 7,32 do 7,55 zł/m³, ścieki z 6,88 do 6,99 zł/m³. Taryfa obejmuje 13 gmin i przewiduje kolejne podwyżki w grudniu 2027 i 2028 r.",
-     "why": "Wyższe rachunki za media od połowy miesiąca – także w gminach obsługiwanych przez Aquę.",
+     "title": "Święta na Starówce i pożegnanie Polskiej Stolicy Kultury",
+     "lead": "Od piątku koncerty, jarmark i odsłonięcie pomnika na Starym Mieście.",
+     "body": "Miasto zamyka program Polskiej Stolicy Kultury serią wydarzeń na Starówce. Do Katowic ma ruszyć specjalny pociąg związany z przekazaniem tytułu.",
+     "why": "Weekendowe wydarzenie w centrum – ale też korki i zamknięte ulice.",
      "important": true,
      "sources": [
       {
        "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63098/panstwowy-regulator-przyjal-nowa-taryfe-za-wode-i-scieki-mieszkancow-bielska-bialej-czeka-podwyzka"
-      }
-     ]
-    },
-    {
-     "title": "Komunikacja Beskidzka podnosi ceny biletów od 1 stycznia",
-     "lead": "Jednorazowy bilet podrożeje z 6 do 7 zł, całodzienny z 18 do 21 zł.",
-     "body": "Miesięczny normalny i pakiet 50 przejazdów wzrosną z 200 do 220 zł; miesięczny studencki będzie kosztował 107,80 zł, uczniowski 112,20 zł.",
-     "why": "Jeśli czasem zostawiasz auto i jedziesz busem z Bystrej – od stycznia drożej (studencki 107,80 zł).",
-     "important": true,
-     "sources": [
+       "url": "https://bielsko.biala.pl/aktualnosci/63108/swieta-na-starowce-juz-jutro-koncerty-jarmark-pozegnanie-polskiej-stolicy-kultury-i-pomnik-program"
+      },
       {
        "name": "bielsko.info",
-       "url": "https://www.bielsko.info/wiadomosci/50008-komunikacja-beskidzka-z-nowym-cennikiem-ile-zaplacimy-od-1-stycznia"
+       "url": "https://www.bielsko.info/najnowsze/50011-bielsko-biala-zegna-sie-z-tytulem-polskiej-stolicy-kultury-do-katowic-ruszy-specjalny-pociag-bielsko-biala"
       }
      ]
     },
     {
-     "title": "Afera „ustawionych” meczów: kolejne zatrzymania",
-     "lead": "Prokuratura w Bielsku-Białej nadzoruje śledztwo w sprawie korupcji w piłce nożnej – zatrzymano kolejne siedem osób.",
-     "body": "Zarzuty ma już 20 osób, m.in. byli piłkarze Górnika Zabrze i Widzewa, a zyski grupy szacuje się na ponad 600 tys. zł. Sprawę zapoczątkował kuriozalny gol w meczu Rekordu Bielsko-Biała z Sokołem Kleczew.",
-     "why": "Głośne śledztwo z bielskim wątkiem, które może objąć kolejne kluby.",
-     "important": false,
+     "title": "Utrudnienia w centrum: bariery i zamknięte ulice",
+     "lead": "Plac Ratuszowy wyłączony z parkowania, Cyniarska i Targowa zamknięte.",
+     "body": "Zmiany obowiązują od czwartku wieczorem do poniedziałku rano; w weekend zamknięte też kolejne ulice Starówki, a w sobotę po południu odcinek Stojałowskiego.",
+     "why": "Jeśli jedziesz do centrum – omiń Starówkę.",
+     "important": true,
      "sources": [
       {
        "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63096/kuriozalny-gol-poczatkiem-wielkiego-sledztwa-i-afery-korupcyjnej-zatrzymano-kolejnych-siedem-osob"
+       "url": "https://bielsko.biala.pl/aktualnosci/63107/dzis-zaczna-sie-utrudnienia-w-ruchu-w-centrum-zmiany-w-parkowaniu-i-betonowe-bariery-na-ulicach"
       }
      ]
     },
     {
-     "title": "Inwestycja za blisko 100 mln zł w Bielsku i Jasienicy",
-     "lead": "Rusza duża, trzyletnia inwestycja na pograniczu Bielska-Białej i Jasienicy.",
-     "body": "Według portalu bielsko.biala.pl prace potrwają trzy lata i pochłoną blisko 100 mln zł. Szczegóły w relacji ze zdjęciami.",
-     "why": "Wieloletnie prace w regionie mogą wpłynąć na ruch w zachodniej części miasta.",
+     "title": "Zderzenie osobówki z jednośladem",
+     "lead": "Mężczyzna trafił do szpitala po kolizji z samochodem.",
+     "body": "Do zdarzenia doszło w czwartek w Bielsku-Białej; służby udzieliły pomocy poszkodowanemu.",
+     "why": "Przy śliskiej nawierzchni szczególnie uważaj na jednoślady.",
      "important": false,
      "sources": [
       {
        "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63092/wielka-inwestycja-w-bielsku-bialej-i-jasienicy-potrwa-trzy-lata-jej-koszt-to-blisko-100-mln-zl-foto"
+       "url": "https://bielsko.biala.pl/nasygnale/aktualnosci/63112/z-ostatniej-chwili-zderzenie-osobowki-z-jednosladem-do-szpitala-odwieziono-mezczyzne-foto"
       }
      ]
     },
     {
-     "title": "Pętla autobusowa z ładowarkami prawie gotowa",
-     "lead": "Przebudowa jednej z pętli jest na finiszu, pojawiły się pierwsze ładowarki dla autobusów elektrycznych.",
-     "body": "Termin powrotu autobusów na pętlę nie jest jeszcze znany. To kolejny element elektryfikacji komunikacji miejskiej.",
-     "why": "Zmiany w MZK mogą dotyczyć Twoich ewentualnych przesiadek w mieście.",
+     "title": "Miejska inwestycja opóźniona – zamiast miesiąca ponad dwa",
+     "lead": "Miejska spółka nie dotrzymała pierwotnego terminu.",
+     "body": "Prace, które miały trwać miesiąc, potrwają ponad dwa miesiące.",
+     "why": "Przykład poślizgów w miejskich inwestycjach.",
      "important": false,
      "sources": [
       {
        "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63100/przebudowa-petli-na-finiszu-pojawily-sie-tu-pierwsze-ladowarki-kiedy-wroca-tam-autobusy"
+       "url": "https://bielsko.biala.pl/aktualnosci/63110/mial-byc-miesiac-beda-ponad-dwa-miejska-spolka-nie-dotrzymala-pierwotnego-terminu-inwestycji-foto"
       }
      ]
     },
     {
-     "title": "Pierwszy woonerf w Bielsku-Białej w połowie gotowy",
-     "lead": "Powstaje pierwsza w mieście ulica z pierwszeństwem pieszych.",
-     "body": "Ponad połowa prac została zrealizowana. Woonerf ma uspokoić ruch i oddać przestrzeń pieszym.",
-     "why": "Nowa organizacja ruchu w centrum – auta pojadą tam wolniej.",
+     "title": "Nie było chętnych na działkę w Kamienicy za 4,5 mln zł",
+     "lead": "Przetarg na atrakcyjny grunt zakończył się fiaskiem.",
+     "body": "Miasto nie sprzedało działki w Kamienicy – nikt nie zgłosił się do przetargu.",
+     "why": "Sygnał o stanie lokalnego rynku nieruchomości.",
      "important": false,
      "sources": [
       {
        "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63013/tak-prezentuje-sie-pierwszy-woonerf-w-bielsku-bialej-ponad-polowa-prac-zrealizowana-foto"
+       "url": "https://bielsko.biala.pl/aktualnosci/63109/fiasko-sprzedazy-atrakcyjnej-dzialki-w-kamienicy-nie-bylo-chetnych-na-grunt-za-45-mln-zl-foto"
+      }
+     ]
+    },
+    {
+     "title": "Lasy społeczne wokół Bielska-Białej",
+     "lead": "Starolasy obronione, ale część zmian budzi sprzeciw.",
+     "body": "Wokół miasta mają powstać lasy społeczne o ograniczonej gospodarce leśnej; część zaproponowanych granic wzbudza protesty.",
+     "why": "Dotyczy terenów spacerowych i rowerowych w okolicy.",
+     "important": false,
+     "sources": [
+      {
+       "name": "bielsko.biala.pl",
+       "url": "https://bielsko.biala.pl/aktualnosci/63103/beda-lasy-spoleczne-wokol-bielska-bialej-starolasy-obronione-ale-czesc-zmian-budzi-sprzeciw-mapa"
       }
      ]
     }
@@ -140,54 +144,71 @@
    "name": "Polska",
    "items": [
     {
-     "title": "Rząd szykuje wyższe mandaty, m.in. za złe parkowanie",
-     "lead": "Planowane są podwyżki kar za wykroczenia drogowe.",
-     "body": "Money.pl informuje o przygotowywanych zmianach, które podniosą m.in. kary za nieprawidłowe parkowanie. Szczegóły i harmonogram zależą od dalszych prac rządu.",
-     "why": "Jako codzienny kierowca odczujesz to bezpośrednio przy każdym mandacie.",
+     "title": "Dług publiczny przekroczył 2,2 bln zł",
+     "lead": "W III kwartale wzrósł o 73,1 mld zł.",
+     "body": "Relacja długu do PKB wyniosła 54,3%, a dług liczony wg metodologii UE (EDP) – 65,6% PKB, powyżej progu 60% z Maastricht.",
+     "why": "Wysoki dług to presja na podatki i koszty obsługi w kolejnych latach.",
      "important": true,
      "sources": [
       {
-       "name": "money.pl",
-       "url": "https://www.money.pl/finanse/rzad-szykuje-podwyzki-mandatow-wyzsze-kary-m-in-za-zle-parkowanie-7360017831446560a.html"
+       "name": "TVN24",
+       "url": "https://tvn24.pl/biznes/pieniadze/dlug-publiczny-w-trzecim-kwartale-2026-roku-nowe-dane-ministerstwa-finansow-st9382095"
       }
      ]
     },
     {
-     "title": "Szczątki drona w Krynicy Morskiej",
-     "lead": "Wiceszef MON Cezary Tomczyk mówił o szczegółach znaleziska.",
-     "body": "Tomczyk odniósł się też do spadających notowań prezydenta Nawrockiego. Sprawa drona wpisuje się w serię incydentów przy granicach.",
-     "why": "Bezpieczeństwo przestrzeni powietrznej pozostaje gorącym tematem.",
+     "title": "Pożar hali stoczni jachtowej w Olecku",
+     "lead": "Hala się zawaliła, mieszkańcy dostali alert RCB.",
+     "body": "Pożar opanowano w nocy z czwartku na piątek, nikt nie został ranny. Mieszkańców ostrzegano przed dymem.",
+     "why": "",
      "important": false,
      "sources": [
       {
        "name": "TVN24",
-       "url": "https://tvn24.pl/polska/szczatki-drona-w-krynicy-morskiej-wiceszef-mon-cezary-tomczyk-o-szczegolach-st9380516"
+       "url": "https://tvn24.pl/olsztyn/olecko-wielki-pozar-w-hali-stoczni-jachtowej-najnowsze-informacje-st9382169"
       }
      ]
     },
     {
-     "title": "Warszawa: policja przejęła ok. 110 kg narkotyków",
-     "lead": "Zatrzymano trzy osoby, towar wart był miliony złotych.",
-     "body": "Akcja objęła Pragę-Południe i Ursynów. To jedno z większych przejęć w stolicy w tym roku.",
-     "why": "Duża akcja przeciw przestępczości narkotykowej.",
+     "title": "Senat tnie budżet Kancelarii Prezydenta o 27 mln zł",
+     "lead": "Komisja senacka poparła 14 poprawek do budżetu na 2027 r.",
+     "body": "Większość poprawek obniża budżet kancelarii Karola Nawrockiego; środki mają trafić m.in. do samorządów.",
+     "why": "Kolejny punkt sporu rząd–prezydent.",
      "important": false,
      "sources": [
       {
        "name": "TVN24",
-       "url": "https://tvn24.pl/tvnwarszawa/praga-poludnie/warszawa-policja-przejela-narkotyki-na-pradze-poludnie-i-ursynowie-trzy-osoby-zatrzymane-st9380351"
+       "url": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-11-grudnia-2026-roku-st9382363"
       }
      ]
     },
     {
-     "title": "Sikorski: Putin jest w tarapatach",
-     "lead": "Szef MSZ ocenia, że wojna w Ukrainie stawia przywódcę Rosji w trudnej sytuacji.",
-     "body": "Wypowiedź pada w czasie, gdy USA naciskają na rozmowy pokojowe, a Rosja nasila ataki.",
-     "why": "Kurs polskiej dyplomacji wobec wojny za wschodnią granicą.",
+     "title": "Sondaż Opinia24: KO 30,6%, PiS 22,1%",
+     "lead": "Konfederacja ma 12%, Konfederacja Korony Polskiej 8,7%.",
+     "body": "Koalicja Obywatelska utrzymuje wyraźną przewagę nad PiS.",
+     "why": "",
      "important": false,
      "sources": [
       {
        "name": "TVN24",
-       "url": "https://tvn24.pl/swiat/radoslaw-sikorski-o-wladimirze-putinie-i-wojnie-w-ukrainie-przywodca-rosji-jest-w-tarapatach-st9380395"
+       "url": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-11-grudnia-2026-roku-st9382363"
+      }
+     ]
+    },
+    {
+     "title": "Tarcia w koalicji wokół Trybunału",
+     "lead": "Kosiniak-Kamysz nadal za „resetem” w TK, Czarzasty: różnice nie zagrażają koalicji.",
+     "body": "Po spotkaniu z marszałkiem Sejmu szef PSL mówi, że doszli do innych wniosków. Czarzasty przyznaje, że wiele dzieli partie.",
+     "why": "",
+     "important": false,
+     "sources": [
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/polska/wladyslaw-kosiniak-kamysz-dalej-bede-sie-opowiadal-za-resetem-w-trybunale-konstytucyjnym-st9382252"
+      },
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/polska/wlodzimierz-czarzasty-o-relacjach-z-psl-wiele-nas-rozni-ale-nie-az-tak-zeby-to-zagrazalo-koalicji-st9382212"
       }
      ]
     }
@@ -198,75 +219,71 @@
    "name": "Świat",
    "items": [
     {
-     "title": "Rosja zapowiada zdobycie całego Zaporoża",
-     "lead": "Rosyjski dowódca twierdzi, że wojska szykują się do ataku na miasto, choć niezależne oceny mówią, że są daleko.",
-     "body": "W tym samym czasie USA naciskają na rozmowy pokojowe, a nocne ataki na dwa ukraińskie regiony zabiły cztery osoby. W Czernihowie Rosjanie uderzyli w centrum handlowe – ok. 20 rannych.",
-     "why": "Eskalacja wojny tuż za granicą wpływa na bezpieczeństwo i gospodarkę Polski.",
+     "title": "Izrael ma nowego premiera – Gadiego Ajzenkota",
+     "lead": "Kneset zatwierdził rząd 58 głosami przy 50 przeciw.",
+     "body": "Były szef sztabu zastępuje Benjamina Netanjahu. Przed nim m.in. Iran, Strefa Gazy i relacje z USA.",
+     "why": "Duża zmiana na Bliskim Wschodzie.",
      "important": true,
      "sources": [
       {
-       "name": "Euronews",
-       "url": "https://www.euronews.com/2026/12/09/russia-vows-to-seize-all-of-zaporizhzhia-as-us-pushes-for-peace-talks"
-      },
-      {
        "name": "TVN24",
-       "url": "https://tvn24.pl/swiat/wojna-w-ukrainie-wolodymyr-zelenski-rosyjski-atak-na-centrum-handlowe-w-czernihowie-20-rannych-w-tym-dzieci-st9380573"
-      }
-     ]
-    },
-    {
-     "title": "Kryzys w cieśninie Ormuz: ONZ ostrzega przed głodem",
-     "lead": "Szef UNOPS: zakłócenia dostaw nawozów mogą zepchnąć 45 mln ludzi w głód.",
-     "body": "Iran zamknął na dzień szkoły i urzędy, by oszczędzać paliwo. Houthi po raz trzeci w tygodniu zaatakowali Rijad – uszkodzony Kingdom Tower, 13 rannych.",
-     "why": "Napięcia na Bliskim Wschodzie przekładają się na ceny paliw i żywności.",
-     "important": true,
-     "sources": [
-      {
-       "name": "Euronews",
-       "url": "https://www.euronews.com/2026/12/09/hormuz-disruption-could-push-45-million-into-hunger-unops-chief-tells-euronews"
+       "url": "https://tvn24.pl/swiat/izrael-ma-nowy-rzad-jest-decyzja-knesetu-st9382308"
       },
       {
        "name": "Euronews",
-       "url": "https://www.euronews.com/2026/12/09/houthi-strike-on-saudi-kingdom-tower-causes-damage-and-injures-13"
+       "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu"
       }
      ]
     },
     {
-     "title": "USA: Izba Reprezentantów oddala widmo shutdownu",
-     "lead": "Przegłosowano prowizorium budżetowe.",
-     "body": "Projekt trafia dalej w procesie legislacyjnym. Zamknięcie administracji federalnej na razie zostało odsunięte.",
-     "why": "Stabilność budżetu USA wpływa na nastroje na rynkach.",
+     "title": "Odwołane rozmowy o budżecie UE na szczycie",
+     "lead": "Costa przełożył kluczowe ustalenia na prośbę Sáncheza.",
+     "body": "Przejściowy rząd w Hiszpanii poprosił o odroczenie, co zablokowało decyzje budżetowe UE.",
+     "why": "",
+     "important": false,
+     "sources": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/12/10/costa-cancels-key-eu-budget-talks-in-summit-after-caretaker-spanish-pm-sanchez-seeks-delay"
+      }
+     ]
+    },
+    {
+     "title": "Niemcy kupią 400 pocisków Patriot",
+     "lead": "Kontrakt za 2,4 mld euro, także dla Ukrainy.",
+     "body": "Pociski trafią do Bundeswehry, a część wesprze obronę Ukrainy.",
+     "why": "",
+     "important": false,
+     "sources": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/12/10/germany-to-buy-400-patriot-missiles-worth-24bn-for-bundeswehr-and-ukraine"
+      }
+     ]
+    },
+    {
+     "title": "Zielone światło dla umowy handlowej UE–Indie",
+     "lead": "Państwa członkowskie zgodziły się na podpisanie.",
+     "body": "Umowa obniży cła m.in. na wino, alkohol i oliwę.",
+     "why": "",
+     "important": false,
+     "sources": [
+      {
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/12/10/eu-india-trade-deal-member-states-give-green-light-to-signature"
+      }
+     ]
+    },
+    {
+     "title": "Trump honorowym agentem FBI",
+     "lead": "W przemowie wspomniał o Polsce.",
+     "body": "Prezydent USA odebrał wyróżnienie FBI i mówił m.in. o przestępczości w Polsce.",
+     "why": "",
      "important": false,
      "sources": [
       {
        "name": "TVN24",
-       "url": "https://tvn24.pl/biznes/ze-swiata/o-krok-od-unikniecia-shutdownu-izba-reprezentantow-usa-przeglosowala-projekt-prowizorium-budzetowego-st9380544"
-      }
-     ]
-    },
-    {
-     "title": "Korea Płn. wystrzeliła pocisk w stronę Morza Japońskiego",
-     "lead": "Start nastąpił dzień po wpisaniu statusu nuklearnego do prawa.",
-     "body": "Seul poinformował o co najmniej jednym niezidentyfikowanym pocisku.",
-     "why": "Kolejny sygnał napięć w Azji Wschodniej.",
-     "important": false,
-     "sources": [
-      {
-       "name": "Euronews",
-       "url": "https://www.euronews.com/2026/12/09/north-korea-fires-at-least-one-unidentified-projectile-into-sea-of-japan-seoul-says"
-      }
-     ]
-    },
-    {
-     "title": "Izrael: ultraortodoksi popierają rząd Eisenkota",
-     "lead": "Kneset ma w czwartek głosować nad nowym rządem.",
-     "body": "Poparcie partii ultraortodoksyjnej może dać Benny'emu Eisenkotowi większość; Netanjahu zapowiada opór.",
-     "why": "Możliwa zmiana władzy w Izraelu po latach rządów Netanjahu.",
-     "important": false,
-     "sources": [
-      {
-       "name": "Euronews",
-       "url": "https://www.euronews.com/2026/12/09/israeli-parliament-to-meet-on-thursday-to-vote-on-eisenkot-government"
+       "url": "https://tvn24.pl/swiat/donald-trump-honorowym-specjalnym-agentem-fbi-wspomnial-o-przestepczosci-w-polsce-st9382332"
       }
      ]
     }
@@ -277,45 +294,45 @@
    "name": "Gospodarka",
    "items": [
     {
-     "title": "Fed podnosi stopy do 4–4,25%",
-     "lead": "Rezerwa Federalna podniosła stopy o 25 pb – drugi raz w ciągu trzech miesięcy.",
-     "body": "Decyzja była zgodna z oczekiwaniami. W październiku Fed utrzymał stopy na poziomie 3,75–4%.",
-     "why": "Droższy dolar i wyższe stopy w USA mogą osłabiać złotego i wpływać na raty kredytów oraz ceny sprzętu.",
+     "title": "Fed podniósł stopy o 25 pb do 4,00–4,25%",
+     "lead": "Decyzja jednogłośna, powodem uporczywa inflacja.",
+     "body": "Ponad połowa składników preferowanego przez Fed wskaźnika inflacji rośnie szybciej niż 3% rocznie. Dolar notuje najdłuższą serię wzrostów od wyboru Trumpa.",
+     "why": "Silny dolar i drożejące finansowanie wpływają na złotego i rynki.",
      "important": true,
      "sources": [
       {
-       "name": "TVN24 Biznes",
-       "url": "https://tvn24.pl/biznes/ze-swiata/usa-rezerwa-federalna-zdecydowala-w-sprawie-stop-procentowych-na-ostatnim-posiedzeniu-w-2026-roku-st9380128"
+       "name": "money.pl",
+       "url": "https://www.money.pl/banki/fed-podnosi-stopy-procentowe-duzy-bank-o-przyczynach-7360098694887456a.html"
       },
       {
        "name": "money.pl",
-       "url": "https://www.money.pl/gielda/fed-podniosl-stopy-procentowe-co-ze-zlotem-i-srebrem-7359890956916768a.html"
+       "url": "https://www.money.pl/gospodarka/rajd-dolara-najdluzsza-seria-wzrostow-od-zwyciestwa-trumpa-7360373381134368a.html"
       }
      ]
     },
     {
-     "title": "Paliwa tanieją w czwartek",
-     "lead": "Według money.pl ceny na stacjach dziś spadają.",
-     "body": "Nowe stawki hurtowe przekładają się na niższe ceny detaliczne.",
-     "why": "Dobry moment, by zatankować w drodze do pracy.",
+     "title": "UE porozumiała się w sprawie cyfrowego euro",
+     "lead": "Ma ograniczyć zależność od Visy i Mastercard.",
+     "body": "Unijne instytucje uzgodniły ramy cyfrowej wersji euro.",
+     "why": "Ważne dla płatności w Europie, także dla devów fintech.",
      "important": false,
      "sources": [
       {
-       "name": "money.pl",
-       "url": "https://www.money.pl/finanse/nowe-stawki-paliw-w-czwartek-ceny-na-stacjach-w-dol-7360013339744736a.html"
+       "name": "Euronews",
+       "url": "https://www.euronews.com/2026/12/10/eu-agrees-on-deal-to-create-a-digital-version-of-the-euro"
       }
      ]
     },
     {
-     "title": "Zmiany w podatkach – ekspert ostrzega małe firmy",
-     "lead": "Ministerstwo przygotowuje zmiany podatkowe.",
-     "body": "Eksperci wskazują, że mogą one uderzyć w mikroprzedsiębiorców.",
-     "why": "Istotne, jeśli rozważasz B2B jako programista.",
+     "title": "Bitcoin stracił w miesiąc ponad 30%",
+     "lead": "Na rynku krypto pojawiły się poważne obawy.",
+     "body": "Spadek zbiega się z umacnianiem dolara i podwyżką stóp w USA.",
+     "why": "",
      "important": false,
      "sources": [
       {
        "name": "money.pl",
-       "url": "https://www.money.pl/gospodarka/ministerstwo-szykuje-zmiany-w-podatkach-ekspert-ostrzega-male-firmy-7359681805617600a.html"
+       "url": "https://www.money.pl/biznes/bitcoin-w-miesiac-stracil-ponad-30-proc-pojawily-sie-powazne-obawy-7360216087996896a.html"
       }
      ]
     }
@@ -326,41 +343,54 @@
    "name": "Technologia",
    "items": [
     {
-     "title": "Google pokazuje Nano Banana 3",
-     "lead": "Nowa wersja modelu do generowania i edycji obrazów w rodzinie Gemini.",
-     "body": "Premiera zebrała ponad 1200 punktów na Hacker News. Google rozwija model jako część ekosystemu Gemini.",
-     "why": "Szybko rośnie jakość narzędzi AI do grafiki – przydatne przy prototypach UI.",
+     "title": "Krytyczna luka RCE w ASP.NET na .NET Framework",
+     "lead": "CVE-2026-142748, CVSS 9.8 – atak bez uwierzytelnienia jednym żądaniem.",
+     "body": "Dotyczy .NET Framework 3.5 i 4.6.2–4.8.1 na Windows Server 2016–2025 z IIS; .NET 5+ i .NET Core nie są podatne. Poprawka w aktualizacjach z 8 grudnia, WAF to tylko obejście.",
+     "why": "Jeśli utrzymujesz aplikacje na .NET Framework – patchuj serwery dziś.",
      "important": true,
      "sources": [
       {
-       "name": "Google Blog",
-       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+       "name": "Cloudflare Radar",
+       "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"
       }
      ]
     },
     {
-     "title": "Cloudflare CLI (cf) 1.0 ogólnie dostępne",
-     "lead": "Cloudflare wydał stabilną wersję nowego narzędzia wiersza poleceń.",
-     "body": "CLI pozwala zarządzać usługami Cloudflare z terminala i w skryptach CI.",
-     "why": "Wygodna automatyzacja DNS, Workers i innych usług w pipeline'ach.",
+     "title": "Cloudflare wycofuje 1.1.1.1 z Belgii",
+     "lead": "Powodem nakaz sądu blokowania stron pirackich na poziomie DNS.",
+     "body": "Od 2 stycznia 2027 r. użytkownicy z Belgii dostaną błąd DNS; Cloudflare się odwołuje. Zero Trust i WARP działają dalej.",
+     "why": "Precedens dla regulacji publicznych resolverów DNS w Europie.",
      "important": false,
      "sources": [
       {
        "name": "Cloudflare",
-       "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/"
+       "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
       }
      ]
     },
     {
-     "title": "Chrome: podpisy konfiguracji z kryptografią postkwantową",
-     "lead": "Chrome przeszedł z samego P-256 na hybrydę ML-DSA + P-256.",
-     "body": "To jeden z pierwszych masowych wdrożeń postkwantowych podpisów w przeglądarce.",
-     "why": "Sygnał, że PQC wchodzi do mainstreamu – warto śledzić wsparcie w .NET.",
+     "title": "Fortinet: aktywnie wykorzystywana luka w FortiManager",
+     "lead": "Obejście uwierzytelnienia, CVSS 9.6.",
+     "body": "Producent potwierdził ataki w praktyce i opublikował komunikat bezpieczeństwa.",
+     "why": "",
      "important": false,
      "sources": [
       {
-       "name": "X/@paulmillr",
-       "url": "https://twitter.com/paulmillr/status/2129049156719427881"
+       "name": "FortiGuard",
+       "url": "https://www.fortiguard.com/psirt/FG-IR-26-290"
+      }
+     ]
+    },
+    {
+     "title": "Wyciek z FBI dotknął 100 tys. osób",
+     "lead": "Grupa ShinyHunters ujawniła dane m.in. sędziów i pracowników Białego Domu.",
+     "body": "Reuters opisuje skalę włamania przypisywanego ShinyHunters.",
+     "why": "",
+     "important": false,
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/"
       }
      ]
     }
@@ -371,41 +401,41 @@
    "name": "Nauka",
    "items": [
     {
-     "title": "Misja Hera zbada skutki zderzenia z asteroidą",
-     "lead": "Europejska sonda przyjrzy się asteroidzie po celowym uderzeniu sondy DART.",
-     "body": "Badania pomogą ocenić, czy można skutecznie odchylać groźne obiekty.",
-     "why": "Obrona planetarna w praktyce.",
+     "title": "AlphaFold Kinome mapuje sygnalizację w komórce",
+     "lead": "DeepMind przewiduje, które kinazy włączają i wyłączają białka.",
+     "body": "Ponad 150 mln przewidywań dla sześciu gatunków trafiło bezpłatnie do AlphaFold Database (z EMBL-EBI).",
+     "why": "Kolejny krok AI w biologii i projektowaniu leków.",
+     "important": true,
+     "sources": [
+      {
+       "name": "Google DeepMind",
+       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+      }
+     ]
+    },
+    {
+     "title": "Meta: jeden model dla pięciu typów urządzeń mierzących mózg",
+     "lead": "Universal Brain Model trenowany na 113 tys. godzin danych.",
+     "body": "Badacze Meta udostępnili enkoder obsługujący sygnały z pięciu rodzajów urządzeń.",
+     "why": "",
      "important": false,
      "sources": [
       {
-       "name": "Science in Poland",
-       "url": "https://scienceinpoland.pl/en/news/news%2C116098%2Ceuropean-hera-mission-investigate-aftermath-intentional-collision-asteroid"
+       "name": "GitHub – Meta Research",
+       "url": "https://github.com/facebookresearch/universal-brain"
       }
      ]
     },
     {
      "title": "Polscy naukowcy a skuteczniejsze leczenie glejaka",
-     "lead": "Badania mogą poprawić terapię guzów mózgu.",
-     "body": "Prace polskich zespołów wskazują nowe kierunki leczenia glejaków.",
-     "why": "Polska nauka w ważnym obszarze onkologii.",
+     "lead": "Badania mogą poprawić terapię tego nowotworu mózgu.",
+     "body": "Science in Poland opisuje prace polskiego zespołu nad leczeniem glejaków.",
+     "why": "",
      "important": false,
      "sources": [
       {
        "name": "Science in Poland",
        "url": "https://scienceinpoland.pl/en/news/news%2C116097%2Cresearch-polish-scientists-may-improve-glioma-treatment-effectiveness.html"
-      }
-     ]
-    },
-    {
-     "title": "Tajny klucz z publicznego sygnału",
-     "lead": "Polscy badacze opisują metodę uzgadniania klucza kryptograficznego z jawnego sygnału.",
-     "body": "To kolejny krok w badaniach nad bezpieczną komunikacją.",
-     "why": "Ciekawostka z pogranicza fizyki i kryptografii.",
-     "important": false,
-     "sources": [
-      {
-       "name": "Science in Poland",
-       "url": "https://scienceinpoland.pl/en/news/news%2C116154%2Csecret-key-public-signal"
       }
      ]
     }
@@ -416,130 +446,130 @@
    "name": "Hacker News",
    "items": [
     {
-     "title": "Knuth o „Claude i sztuce programowania”",
-     "lead": "Omówienie wykładu Donalda Knuth'a o pracy z modelem AI.",
-     "body": "(On Donald Knuth's lecture “Claude and The Art of Computer Programming”) Tekst na LessWrong relacjonuje, jak Knuth ocenia możliwości AI w programowaniu i matematyce.",
-     "why": "Gdy legenda informatyki poważnie traktuje AI, warto wiedzieć, co dokładnie mówi.",
+     "title": "GitHub Sponsors zabrał 1000 $ „opłaty” od donacji 1000 $",
+     "lead": "Jednorazowe sponsorstwa nie zostały wypłacone twórcy.",
+     "body": "(GitHub Sponsors took a $1k fee on a $1k donation) Autor OpenFreeMap stracił ok. 5400 $ – GitHub pobrał pieniądze od darczyńców, ale zaksięgował je jako swoją opłatę. Sprawa czeka na rozwiązanie w supporcie.",
+     "why": "Jeśli korzystasz z GitHub Sponsors – sprawdź wypłaty.",
      "important": true,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+       "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50809071"
+       "url": "https://news.ycombinator.com/item?id=50837118"
       }
      ],
-     "meta": "▲ 1013 · 651 komentarzy"
+     "meta": "▲ 2145 · 492 komentarzy"
     },
     {
-     "title": "Anneal – formalna weryfikacja Rusta w Lean 4",
-     "lead": "Google udostępnia narzędzie do dowodzenia poprawności programów w Ruście.",
-     "body": "(Anneal – Formal verification for Rust programs in Lean 4) Projekt tłumaczy kod Rusta na Lean 4, gdzie można dowodzić jego własności.",
-     "why": "Formalna weryfikacja wychodzi z akademii – przydatne przy krytycznym kodzie.",
+     "title": "Cloudflare wycofuje 1.1.1.1 z Belgii",
+     "lead": "Sąd nakazał blokady DNS, firma woli wyłączyć usługę.",
+     "body": "(Cloudflare's forced withdrawal of 1.1.1.1 from Belgium) Od 2.01.2027 resolver nie będzie działał dla belgijskich IP.",
+     "why": "Ciekawa dyskusja o neutralności DNS.",
+     "important": false,
+     "sources": [
+      {
+       "name": "artykuł",
+       "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+      },
+      {
+       "name": "dyskusja HN",
+       "url": "https://news.ycombinator.com/item?id=50836021"
+      }
+     ],
+     "meta": "▲ 772 · 474 komentarzy"
+    },
+    {
+     "title": "Luka RCE w .NET Framework – atak bez logowania",
+     "lead": "Krytyczna podatność w kompilacji ASP.NET na IIS.",
+     "body": "(.NET Framework flaw lets unauthenticated attackers run code) Łatka w grudniowych aktualizacjach; .NET Core/5+ bezpieczne.",
+     "why": "Bezpośrednio dotyczy ekosystemu .NET.",
      "important": true,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://github.com/google/anneal"
+       "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50818064"
+       "url": "https://news.ycombinator.com/item?id=50828804"
       }
      ],
-     "meta": "▲ 632 · 187 komentarzy"
+     "meta": "▲ 318 · 123 komentarzy"
     },
     {
-     "title": "Nano Banana 3",
-     "lead": "Nowy model obrazowy Google w rodzinie Gemini.",
-     "body": "(Nano Banana 3) Najwyżej punktowany wpis dnia; dyskusja o jakości generowania i edycji obrazów.",
-     "why": "Benchmark tego, co dziś potrafią modele multimodalne.",
+     "title": "Olo – pełny desktop dla Linuksa w duchu BeOS",
+     "lead": "Nowe środowisko graficzne inspirowane BeOS.",
+     "body": "(Olo – A whole desktop for Linux, in the spirit of BeOS)",
+     "why": "Dla fanów alternatywnych desktopów i UI.",
      "important": false,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+       "url": "https://olo-desktop.com/"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50810966"
+       "url": "https://news.ycombinator.com/item?id=50829167"
       }
      ],
-     "meta": "▲ 1233 · 568 komentarzy"
+     "meta": "▲ 536 · 261 komentarzy"
     },
     {
-     "title": "Stan AI w 2026 według OpenRouter",
-     "lead": "Raport o tym, jakich modeli i jak używają deweloperzy.",
-     "body": "(State of AI, 2026) Dane z ruchu przez OpenRouter: udziały modeli, zastosowania, trendy kosztów.",
-     "why": "Twarde dane do wyboru modelu do własnych projektów.",
+     "title": "Qwen-SVG – model generujący grafikę SVG",
+     "lead": "Otwarty model od zespołu Qwen.",
+     "body": "(Qwen-SVG) Repozytorium z modelem tworzącym wektorową grafikę.",
+     "why": "Przydatne do generowania ikon i ilustracji w kodzie.",
      "important": false,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://openrouter.ai/state-of-ai/2026"
+       "url": "https://github.com/QwenLM/Qwen-SVG"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50810899"
+       "url": "https://news.ycombinator.com/item?id=50837516"
       }
      ],
-     "meta": "▲ 572 · 191 komentarzy"
+     "meta": "▲ 373 · 59 komentarzy"
     },
     {
-     "title": "Czy lokalne LLM do programowania już mają sens?",
-     "lead": "Autor testuje programowanie z modelami uruchamianymi lokalnie.",
-     "body": "(Local LLM development is here?) Ponad 400 komentarzy o sprzęcie, modelach i realnej użyteczności.",
-     "why": "Lokalny model = brak kosztów API i kod nie wychodzi z firmy.",
+     "title": "Przetrwać „RAMpokalipsę”: swap, zram i zswap",
+     "lead": "Przewodnik po hierarchii pamięci w Linuksie.",
+     "body": "(Surviving the RAMpocalypse: swap, zram and zswap on Linux)",
+     "why": "Praktyczna wiedza przy drogim RAM-ie i serwerach.",
      "important": false,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
+       "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50806994"
+       "url": "https://news.ycombinator.com/item?id=50807851"
       }
      ],
-     "meta": "▲ 458 · 401 komentarzy"
+     "meta": "▲ 278 · 85 komentarzy"
     },
     {
-     "title": "Cloudflare CLI (cf) 1.0",
-     "lead": "Stabilne CLI do usług Cloudflare.",
-     "body": "(Cloudflare CLI (cf) 1.0 is now generally available) Jedno narzędzie do zarządzania zasobami z terminala.",
-     "why": "Przyda się do automatyzacji wdrożeń.",
+     "title": "Replikacja synchroniczna w Postgresie nie musi kosztować 3×",
+     "lead": "ClickHouse o tańszej wysokiej dostępności.",
+     "body": "(Why Postgres synchronous replication doesn't have to cost 3x)",
+     "why": "Dla pracujących z bazami danych.",
      "important": false,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/"
+       "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50814250"
+       "url": "https://news.ycombinator.com/item?id=50835970"
       }
      ],
-     "meta": "▲ 248 · 78 komentarzy"
-    },
-    {
-     "title": "Hetzner groził zablokowaniem BetterStack",
-     "lead": "Firma opisuje konflikt z dostawcą serwerów.",
-     "body": "(Hetzner threatened to lock out BetterStack) Historia o ryzyku zależności od jednego hostingu.",
-     "why": "Lekcja o vendor lock-in i planie awaryjnym dla infrastruktury.",
-     "important": false,
-     "sources": [
-      {
-       "name": "artykuł",
-       "url": "https://betterstack.com/blog/hetzner-locks-our-servers/"
-      },
-      {
-       "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50823972"
-      }
-     ],
-     "meta": "▲ 127 · 72 komentarzy"
+     "meta": "▲ 79 · 18 komentarzy"
     }
    ]
   }
