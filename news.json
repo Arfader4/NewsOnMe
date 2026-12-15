@@ -1,77 +1,590 @@
 {
- "edition": "2026-12-14",
- "generated": "2026-12-14T07:05:00+01:00",
+ "edition": "2026-12-15",
+ "generated": "2026-12-15T06:55:00+01:00",
  "demo": false,
  "summary": [
-  "IMGW: ostrzeżenie 1. stopnia przed oblodzeniem dla Bielska i okolic do 10:00 – na DW942 jedź ostrożnie.",
-  "Mroźny poniedziałek: w dzień od -3 do -1°C, okresami śnieg; wieczorem z zachodu ciepły front, w nocy śnieg przejdzie w deszcz.",
-  "Od niedzieli nowy rozkład kolei: z Bielska dwa razy więcej połączeń do Krakowa.",
-  "W Miami rusza szczyt G20 – Polska po raz pierwszy zaproszona, reprezentuje ją prezydent Nawrocki.",
-  "Pod Belgradem bilans eksplozji w fabryce broni wzrósł do 14 ofiar; w Niemczech w wypadku autobusu zginął Polak."
+  "Od 15:00 do 22:00 IMGW ostrzega przed opadami marznącymi w powiecie bielskim i żywieckim – powrót z pracy może być po gołoledzi.",
+  "Bielsko-Biała ma nieodpłatnie przejąć od PKP ponad 3 ha w centrum pod węzeł przesiadkowy z nowym dworcem autobusowym (ok. 365 mln zł).",
+  "Prokuratura: wstępną przyczyną śmiertelnego pożaru przy Cyniarskiej było zwarcie instalacji elektrycznej.",
+  "Sąd nakazał wszczęcie śledztwa z zawiadomienia Zbigniewa Ziobry; EMP i Foxconn mają podpisać umowę o fabryce aut elektrycznych w Jaworznie.",
+  "W tech: OpenAI wypuszcza agenta Skydive, Google udostępnia za darmo Gemini Agent, DeepSeek publikuje v4.1-Flash."
  ],
  "weather": {
   "place": "Bystra / Bielsko-Biała",
-  "now": {"temp": -6, "feels": -10, "desc": "duże zachmurzenie, mróz, możliwy słaby śnieg", "icon": "cloud"},
-  "max": -1,
-  "min": -9,
-  "wind": "W/NW 5–15 km/h",
-  "precip": "okresami słaby śnieg",
+  "now": {
+   "temp": -3,
+   "feels": -7,
+   "desc": "Pochmurno, mróz",
+   "icon": "cloud"
+  },
+  "max": 3,
+  "min": -3,
+  "wind": "S do 17 km/h",
+  "precip": "80% (marznące opady po 15:00)",
   "hourly": [],
-  "mountains": "Skrzyczne: mróz, porywisty wiatr w szczytowych partiach Beskidów (w Karpatach porywy do 60 km/h), zamiecie i zawieje śnieżne.",
-  "warnings": [{"level": 1, "text": "IMGW: oblodzenie – Bielsko-Biała i powiat bielski, 14.12 od 05:00 do 10:00 (prawdopodobieństwo 80%)."}],
-  "tip": "Wyjedź kilka minut wcześniej – rano oblodzone drogi i chodniki, a wieczorem z zachodu nadciąga front z opadami."
+  "mountains": "Skrzyczne: rano ok. -2°C (odczuwalna -7°C), wiatr WNW 15–25 km/h, pochmurno; wieczorem ocieplenie do +3–4°C i słaby deszcz. Szczyrk: -4…1°C, słaby śnieg.",
+  "warnings": [
+   {
+    "level": 1,
+    "text": "Opady marznące (gołoledź), 15:00–22:00 – powiaty bielski, cieszyński, pszczyński, żywiecki i Bielsko-Biała."
+   },
+   {
+    "level": 1,
+    "text": "Silny mróz do -17°C do 8:00 – powiat żywiecki."
+   }
+  ],
+  "tip": "Rano mróz, a po południu marznący opad – na powrót z Bielska do Bystrej zaplanuj zapas czasu i jedź ostrożnie, zwłaszcza na podjazdach DW942."
  },
  "roads": {
   "status": "uwaga",
-  "summary": "Na trasie Bystra→Bielsko (DW942) nie znaleziono zgłoszonych wypadków, ale do 10:00 obowiązuje ostrzeżenie IMGW przed oblodzeniem – możliwa ślizgawica, szczególnie na wzniesieniach i wiaduktach.",
+  "summary": "Na trasie Bystra→Bielsko (DW942) rano nie znaleziono zgłoszeń o wypadkach ani zamknięciach. Od 15:00 możliwa gołoledź po marznących opadach – popołudniowy powrót może być śliski.",
   "alerts": [
-   {"place": "dw942", "road": "DW942", "severity": "mid", "title": "Oblodzenie – ostrzeżenie IMGW 1. stopnia", "detail": "14.12 w godz. 05:00–10:00 mokre drogi i chodniki mogą zamarzać po opadach śniegu i deszczu ze śniegiem.", "source": "bielskirynek.pl / IMGW", "url": "https://bielskirynek.pl/pl/11_wiadomosci/30497_ostrzezenie-pierwszego-stopnia-dla-miejscowosci-bielsko-biala-i-dla-okolic.html"},
-   {"place": "centrum", "road": "inna", "severity": "low", "title": "Zamknięta ul. Słowackiego przy Piastowskiej", "detail": "Oba wloty ul. Słowackiego przy skrzyżowaniu z Piastowską zamknięte, wyznaczone objazdy.", "source": "Bielskie Drogi", "url": "https://bielskiedrogi.pl/"}
+   {
+    "place": "dw942",
+    "road": "DW942",
+    "severity": "mid",
+    "title": "Gołoledź po południu",
+    "detail": "IMGW: opady marznące 15:00–22:00 w powiecie bielskim; śnieg przechodzący w marznący deszcz.",
+    "source": "Tylko Śląsk / IMGW",
+    "url": "https://tylkoslask.pl/pogoda-bielsko-biala-cieszyn-15-12-2026-prognoza-dla-podbeskidzia-i-beskidow"
+   },
+   {
+    "place": "",
+    "road": "inna",
+    "severity": "low",
+    "title": "Cieszyn, ul. Bielska – remont nawierzchni",
+    "detail": "15–16 grudnia frezowanie i nowa warstwa asfaltu przy skrzyżowaniu ze Stawową (ok. 90 m); ruch utrzymany, możliwe opóźnienia.",
+    "source": "Gazeta Codzienna Cieszyn",
+    "url": "https://gzc.cieszyn.pl/2026/12/14/cieszyn-dwa-dni-utrudnien-w-ruchu-na-ul-bielskiej/"
+   }
   ]
  },
  "sections": [
-  {"id": "bielsko", "name": "Bielsko-Biała i okolice", "items": [
-   {"title": "Nowy rozkład: dwa razy więcej pociągów do Krakowa", "lead": "Od 13 grudnia obowiązuje nowy rozkład jazdy kolei.", "body": "Z Bielska-Białej jest dwukrotnie więcej połączeń do Krakowa, a pociągi do Wrocławia kursują w takcie. To efekt zakończonych inwestycji kolejowych w regionie.", "why": "Realna alternatywa dla auta przy wyjazdach do Krakowa.", "important": true, "sources": [{"name": "bielsko.biala.pl", "url": "https://bielsko.biala.pl/aktualnosci/63139/dwa-razy-wiecej-polaczen-do-krakowa-i-w-takcie-do-wroclawia-dzis-wszedl-w-zycie-nowy-rozklad"}]},
-   {"title": "28 ton żywności i Weekend Cudów w regionie", "lead": "Mieszkańcy Podbeskidzia zebrali 28 ton żywności dla potrzebujących.", "body": "W akcji brali udział m.in. strażacy, którzy rozwozili paczki w ramach Weekendu Cudów Szlachetnej Paczki. W całej Polsce darczyńców znalazło wszystkie 21 715 rodzin.", "why": "Region znów w czołówce akcji charytatywnych.", "important": false, "sources": [{"name": "bielsko.biala.pl", "url": "https://bielsko.biala.pl/aktualnosci/63141/wielkie-serca-i-28-ton-zywnosci-mieszkancy-regionu-znow-bezkonkurencyjni-w-niesieniu-dobra-foto"}, {"name": "bielsko.biala.pl – strażacy", "url": "https://bielsko.biala.pl/aktualnosci/63143/czerwone-wozy-zamiast-san-a-w-roli-elfow-strazacy-to-naprawde-byl-weekend-cudow-foto"}]},
-   {"title": "Miasto wyda 416 tys. zł na dwa czasopisma", "lead": "Bielski samorząd nie rezygnuje z wydawania własnej prasy.", "body": "Na dwa miejskie tytuły przeznaczono 416 tys. zł. Decyzja dotyczy kolejnego roku wydawniczego.", "why": "Wydatek z budżetu miasta, w którym płacisz podatki.", "important": false, "sources": [{"name": "bielsko.biala.pl", "url": "https://bielsko.biala.pl/aktualnosci/63142/bielski-samorzad-nie-rezygnuje-z-wydawania-prasy-416-tysiecy-na-dwa-miejskie-czasopisma"}]},
-   {"title": "Odsłonięto pomnik symbolizujący połączenie Bielska i Białej", "lead": "Dwumetrowa rzeźba z brązu przedstawia parę kochanków w uścisku.", "body": "Pomnik ma symbolizować połączenie dwóch miast w jedno. W weekend zakończyły się też Święta na Starówce z koncertami na Placu Wojska Polskiego.", "why": "Nowy punkt na mapie centrum.", "important": false, "sources": [{"name": "bielsko.biala.pl", "url": "https://bielsko.biala.pl/aktualnosci/63138/dwumetrowy-pomnik-z-brazu-odsloniety-dwoje-nagich-kochankow-w-uscisku-symbolizuje-polaczenie-miast-foto"}]},
-   {"title": "Tragiczny pożar kamienicy przy Cyniarskiej", "lead": "W pożarze kamienicy w Bielsku-Białej zginęła jedna osoba.", "body": "Strażacy gasili pożar budynku przy ul. Cyniarskiej. Okoliczności bada policja.", "why": "Sezon grzewczy – warto sprawdzić czujnik dymu i CO.", "important": false, "sources": [{"name": "bielsko.info", "url": "https://www.bielsko.info/wiadomosci/50060-tragiczny-pozar-kamienicy-przy-cyniarskiej-nie-zyje-jedna-osoba-bielsko-biala"}]}
-  ]},
-  {"id": "polska", "name": "Polska", "items": [
-   {"title": "Polska po raz pierwszy na szczycie G20", "lead": "W poniedziałek w Miami rusza dwudniowy szczyt G20.", "body": "Polskę reprezentuje prezydent Karol Nawrocki. Szczyt dotyczy koordynacji globalnej polityki gospodarczej i finansowej.", "why": "Prestiżowy debiut Polski wśród największych gospodarek.", "important": true, "sources": [{"name": "TVN24", "url": "https://tvn24.pl/swiat/rusza-szczyt-g20-z-udzialem-polski-andy-burnham-o-udziale-wladimira-putina-jednoznacznie-potepie-inwazje-rosji-st9386462"}]},
-   {"title": "Polak zginął w wypadku autobusu w Niemczech", "lead": "Autobus z Wilna do Paryża przewrócił się na A24 w Meklemburgii.", "body": "Zginęły dwie osoby, w tym Polak; inny Polak jest w ciężkim stanie. Wstępnie autobus wpadł w poślizg na zaśnieżonej drodze.", "why": "Zimowe warunki zbierają żniwo także na autostradach.", "important": false, "sources": [{"name": "TVN24", "url": "https://tvn24.pl/swiat/niemcy-tragiczny-wypadek-autobusu-dwie-osoby-nie-zyja-st9385980"}]},
-   {"title": "Razem pójdzie do wyborów samodzielnie", "lead": "Kongres partii jednogłośnie zdecydował o własnej liście w 2027 r.", "body": "Adrian Zandberg zapowiedział, że celem jest zdobycie klubu w nowym Sejmie. Partia nie wystartuje z sojusznikami.", "why": "Pierwsze rozstrzygnięcia przed wyborami 2027.", "important": false, "sources": [{"name": "TVN24", "url": "https://tvn24.pl/polska/wybory-parlamentarne-2027-partia-razem-idzie-do-wyborow-samodzielnie-kongres-zdecydowal-jednoglosnie-st9386187"}]},
-   {"title": "Szlachetna Paczka: wszystkie rodziny z darczyńcami", "lead": "Weekend Cudów zakończony rekordem.", "body": "Darczyńców znalazło wszystkie 21 715 rodzin. Organizatorzy mówią o największej akcji pomocy w historii.", "why": "Dobra wiadomość na początek tygodnia.", "important": false, "sources": [{"name": "TVN24", "url": "https://tvn24.pl/polska/rozpoczal-sie-weekend-cudow-szlachetnej-paczki-dla-wszystkich-rodzin-znalezli-sie-darczyncy-st9384517"}]},
-   {"title": "Sikorski apeluje do sojuszników o solidarność", "lead": "Szef MSZ w TVN24: solidarność potrzebna teraz, zanim ktoś zginie.", "body": "Radosław Sikorski wezwał sojuszników do zdecydowanych działań. Wcześniej w weekend odwołano alerty RCB dla części Lubelszczyzny.", "why": "Napięcie bezpieczeństwa na wschodniej flance.", "important": false, "sources": [{"name": "TVN24", "url": "https://tvn24.pl/polska/radoslaw-sikorski-na-antenie-tvn24-apelujemy-do-sojusznikow-o-solidarnosc-juz-teraz-zanim-ktos-zginie-st9385450"}]}
-  ]},
-  {"id": "swiat", "name": "Świat", "items": [
-   {"title": "G20 w Miami, Putin zdalnie", "lead": "Putin weźmie udział w szczycie zdalnie, delegację Rosji prowadzi Ławrow.", "body": "Andy Burnham zapowiedział, że zostanie na sali i potępi rosyjską inwazję na Ukrainę, wzywając do zawieszenia broni. Media w USA opisują też napiętą rozmowę Trumpa z Zełenskim.", "why": "Szczyt może wpłynąć na rozmowy o wojnie w Ukrainie.", "important": true, "sources": [{"name": "TVN24", "url": "https://tvn24.pl/swiat/rusza-szczyt-g20-z-udzialem-polski-andy-burnham-o-udziale-wladimira-putina-jednoznacznie-potepie-inwazje-rosji-st9386462"}, {"name": "TVN24 – Trump/Zełenski", "url": "https://tvn24.pl/swiat/rozmowa-donalda-trumpa-z-wolodymyrem-zelenskim-amerykanskie-media-o-kulisach-st9385507"}]},
-   {"title": "Serbia: 14 ofiar eksplozji w fabryce broni", "lead": "Rośnie bilans wybuchów w zakładach w Bariczu pod Belgradem.", "body": "Mieszkańcy nie mogą wrócić do strefy ewakuacji, prokuratura wprowadziła całkowity zakaz wstępu. Część osób mimo to wracała sprawdzić domy.", "why": "Jedna z najpoważniejszych katastrof przemysłowych w regionie.", "important": false, "sources": [{"name": "TVN24", "url": "https://tvn24.pl/swiat/baricz-serbia-eksplozje-w-fabryce-zbrojeniowej-wzrosl-bilans-ofiar-st9385795"}]},
-   {"title": "USA uniknęły shutdownu", "lead": "Trump w ostatniej chwili podpisał prowizorium budżetowe.", "body": "Dzięki temu administracja federalna nie wstrzyma pracy. Spór o budżet wróci przy kolejnym terminie.", "why": "Mniej niepewności na rynkach przed świętami.", "important": false, "sources": [{"name": "TVN24", "url": "https://tvn24.pl/swiat/prezydent-usa-donald-trump-podpisal-prowizorium-budzetowe-nie-bedzie-shutdownu-st9385472"}]},
-   {"title": "Zmarł Paul Martin, były premier Kanady", "lead": "Polityk miał 88 lat.", "body": "Martin był premierem w latach 2003–2006, wcześniej długoletnim ministrem finansów.", "why": "Odszedł architekt kanadyjskiej konsolidacji budżetu.", "important": false, "sources": [{"name": "TVN24", "url": "https://tvn24.pl/swiat/paul-martin-nie-zyje-byly-premier-kanady-mial-88-lat-st9386473"}]}
-  ]},
-  {"id": "gospodarka", "name": "Gospodarka", "items": [
-   {"title": "Tydzień danych: CPI we wtorek, EBC w środę/czwartek", "lead": "GUS 15.12 poda szczegółowe dane o inflacji za listopad.", "body": "Decyzja EBC w sprawie stóp planowana jest na 16–17 grudnia. Dodatkowo rynki obserwują szczyt G20.", "why": "Inflacja i stopy wpływają na raty kredytów i kurs złotego.", "important": true, "sources": [{"name": "finwire.pl", "url": "https://finwire.pl/kalendarz-ekonomiczny"}]},
-   {"title": "Ceny żywności wzrosną po świętach", "lead": "Producenci zapowiadają falę podwyżek.", "body": "Według money.pl podwyżki mają przyjść dopiero po świętach. Równolegle ceny mieszkań rosną szybciej niż koszty budowy.", "why": "Domowy budżet na początek 2027 r.", "important": false, "sources": [{"name": "money.pl", "url": "https://www.money.pl/biznes/nadchodzi-fala-podwyzek-cen-zywnosci-dopiero-po-swietach-7361266459183584a.html"}, {"name": "money.pl – mieszkania", "url": "https://www.money.pl/gospodarka/ceny-mieszkan-oderwaly-sie-od-kosztow-budowy-czesc-roznicy-przejeli-deweloperzy-7361199611144672a.html"}]},
-   {"title": "SN otwiera drogę do wyrównań emerytur", "lead": "Uchwała Sądu Najwyższego może objąć blisko 200 tys. seniorów.", "body": "W części przypadków wyrównania mogą sięgać ok. 1000 zł brutto. Wstępne prognozy waloryzacji na marzec 2027 to 3,5–4%.", "why": "Ważne dla emerytów w rodzinie.", "important": false, "sources": [{"name": "i.pl", "url": "https://i.pl/prasowka-14-12-2026-podsumowanie-wczorajszych-wydarzen-zobacz-czy-nie-ominelo-cie-cos-waznego/ar/c1p1-23959525"}]}
-  ]},
-  {"id": "technologia", "name": "Technologia", "items": [
-   {"title": "OpenAI wydało GPT-6.3 Astra", "lead": "Nowy flagowy model do programowania w tej samej cenie API.", "body": "Model ma okno kontekstu ok. 1,05 mln tokenów i tryb trwałego rozumowania do 24 godzin nad jednym problemem. Zastępuje GPT-6.2 Astra.", "why": "Kolejne narzędzie do porównania z Twoim obecnym asystentem kodu.", "important": true, "sources": [{"name": "MarkTechPost", "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/"}]},
-   {"title": "Agent AI złamał HDCP 2.x z firmware monitorów", "lead": "Z 814 plików firmware 303 modeli odzyskano 12 kluczy prywatnych.", "body": "Wraz ze wspólnym sekretem LC128 pozwala to odszyfrować chroniony obraz HDMI. Unieważnienie kluczy mogłoby odciąć właścicieli tych monitorów.", "why": "Pokazuje, jak agenci AI przyspieszają analizę bezpieczeństwa.", "important": false, "sources": [{"name": "Tom's Hardware", "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"}]},
-   {"title": "Nvidia zachowa własność chipów sprzedawanych za granicę", "lead": "Jensen Huang przed komisją Izby Reprezentantów USA.", "body": "Systemy Vera Rubin u zagranicznych chmur pozostaną własnością Nvidii, z inspekcjami i wymogiem licencji. Ma to ograniczyć przemyt do Chin.", "why": "Może wpływać na dostępność i ceny mocy obliczeniowej w chmurach.", "important": false, "sources": [{"name": "trak.in", "url": "https://trak.in/stories/nvidia-tightens-global-ai-chip-controls-hardware-ownership-rules/"}]}
-  ]},
-  {"id": "nauka", "name": "Nauka", "items": [
-   {"title": "Gaia: 23 nowe czarne dziury i tysiące kandydatów na planety", "lead": "Najnowsze dane misji Gaia przyniosły setki odkryć.", "body": "Astronomowie znaleźli 23 wcześniej nieznane czarne dziury i tysiące potencjalnych egzoplanet. Polscy badacze mieli kluczowy udział w analizie.", "why": "Polski wkład w jedną z największych misji ESA.", "important": true, "sources": [{"name": "Science in Poland", "url": "https://scienceinpoland.pl/en/news/news%2C116211%2Ccosmic-goldmine-gaia-uncovers-23-black-holes-and-thousands-potential-alien-worlds"}]},
-   {"title": "Powtórzone obrazy w pracach o Alzheimerze", "lead": "Analiza prac 200 grup badawczych wykazała recykling ilustracji w 17 z nich.", "body": "W sześciu przypadkach chodzi o wyniki istotne dla wniosków. Autor nie przesądza o oszustwie i zaznacza, że część to błędy edycyjne.", "why": "Automatyczna analiza obrazów jako narzędzie kontroli jakości nauki.", "important": false, "sources": [{"name": "Casey Handmer", "url": "https://science.caseyhandmer.com/alzheimers/"}]}
-  ]},
-  {"id": "hackernews", "name": "Hacker News", "items": [
-   {"title": "Wykryto powtórnie użyte obrazy w pracach o Alzheimerze", "meta": "▲ 684 · 311 komentarzy", "lead": "Skan rysunków z prac 200 laboratoriów.", "body": "(I found re-used images in Alzheimer's papers) Autor znalazł duplikaty obrazów opisanych jako różne eksperymenty w 17 grupach. Dziedzina ma ok. 2× więcej wycofań niż średnia PubMed.", "why": "Ciekawy przykład automatyzacji audytu danych przez programistę.", "important": true, "sources": [{"name": "artykuł", "url": "https://science.caseyhandmer.com/alzheimers/"}, {"name": "dyskusja HN", "url": "https://news.ycombinator.com/item?id=50870018"}]},
-   {"title": "Preprint OpenAI o hipotezie abc", "meta": "▲ 609 · 570 komentarzy", "lead": "Opublikowany na GitHubie dowód dotyczący słynnej hipotezy abc.", "body": "(The abc conjecture [pdf]) Praca z repozytorium openai/math wywołała gorącą dyskusję o roli AI w dowodach matematycznych.", "why": "AI wkracza w najtrudniejszą matematykę – ważny sygnał o możliwościach modeli.", "important": true, "sources": [{"name": "artykuł", "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"}, {"name": "dyskusja HN", "url": "https://news.ycombinator.com/item?id=50867875"}]},
-   {"title": "Bezpieczne pamięciowo C i C++ sprawdzane w czasie kompilacji", "meta": "▲ 318 · 220 komentarzy", "lead": "Projekt Safe C obiecuje gwarancje bezpieczeństwa pamięci bez zmiany języka.", "body": "(Memory safe C and C++, checked at compile time) Weryfikacja odbywa się statycznie podczas kompilacji.", "why": "Porównanie z modelem bezpieczeństwa .NET/Rust warte uwagi.", "important": false, "sources": [{"name": "artykuł", "url": "https://safe-c-project.github.io/"}, {"name": "dyskusja HN", "url": "https://news.ycombinator.com/item?id=50873078"}]},
-   {"title": "Pierwsze kroki na nowym serwerze", "meta": "▲ 272 · 137 komentarzy", "lead": "Praktyczna lista konfiguracji świeżego serwera Linux.", "body": "(First steps on a new server) Użytkownicy, SSH, firewall, aktualizacje – checklista z dyskusją alternatyw.", "why": "Przydatne przy własnym VPS czy hostowaniu projektów.", "important": false, "sources": [{"name": "artykuł", "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"}, {"name": "dyskusja HN", "url": "https://news.ycombinator.com/item?id=50876802"}]},
-   {"title": "Reset hasła Apple niedostępny (błąd 503)", "meta": "▲ 342 · 188 komentarzy", "lead": "Usługa iforgot.apple.com przestała działać.", "body": "(Apple's password reset is offline with error 503) Dyskusja o awariach usług uwierzytelniania i planach awaryjnych.", "why": "Przypomnienie o odporności systemów logowania.", "important": false, "sources": [{"name": "artykuł", "url": "https://iforgot.apple.com/"}, {"name": "dyskusja HN", "url": "https://news.ycombinator.com/item?id=50875702"}]},
-   {"title": "AI Hulud: kampania malware atakująca agentów AI", "meta": "▲ 61 · 27 komentarzy", "lead": "Aktywna kampania wymierzona w agentów AI rozprzestrzenia się.", "body": "(AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading) Analiza firmy Air Security.", "why": "Jeśli używasz agentów kodujących – sprawdź, co mogą uruchamiać.", "important": false, "sources": [{"name": "artykuł", "url": "https://www.air.security/blog-posts/ai-hulud"}, {"name": "dyskusja HN", "url": "https://news.ycombinator.com/item?id=50879674"}]},
-   {"title": "Ask HN: Z czego jesteście optymistami?", "meta": "▲ 535 · 1037 komentarzy", "lead": "Ponad tysiąc odpowiedzi o pozytywnych trendach.", "body": "(Ask HN: What are you optimistic about?) Wątek o technologii, nauce i społeczeństwie.", "why": "Dobra lektura na przerwę.", "important": false, "sources": [{"name": "dyskusja HN", "url": "https://news.ycombinator.com/item?id=50872798"}]}
-  ]}
+  {
+   "id": "bielsko",
+   "name": "Bielsko-Biała i okolice",
+   "items": [
+    {
+     "title": "Miasto przejmie 3 ha od PKP pod nowy dworzec autobusowy",
+     "lead": "Bielsko-Biała ma nieodpłatnie przejąć użytkowanie wieczyste 15 działek w rejonie Warszawskiej, 3 Maja i Okrzei.",
+     "body": "Grunty są niezbędne do budowy węzła przesiadkowego z nowym dworcem autobusowym, szacowanego na ok. 365 mln zł, oraz układu drogowego, w tym północnej obwodnicy śródmieścia. Bez tego inwestycja nie ruszy.",
+     "why": "To przyszły kształt dojazdu do centrum i komunikacji miejskiej – także dla kogoś, kto codziennie wjeżdża do Bielska autem.",
+     "important": true,
+     "sources": [
+      {
+       "name": "bielsko.biala.pl",
+       "url": "https://bielsko.biala.pl/aktualnosci/63152/miasto-nieodplatnie-przejmie-ponad-trzy-hektary-gruntu-w-centrum-bez-tego-nie-dojdzie-do-inwestycji"
+      }
+     ]
+    },
+    {
+     "title": "Pożar przy Cyniarskiej: wstępnie zwarcie instalacji",
+     "lead": "Prokuratura wszczęła śledztwo po pożarze kamienicy, w którym zmarła 51-letnia kobieta.",
+     "body": "Wstępne ustalenia wskazują na zwarcie w instalacji elektrycznej. Strażacy ewakuowali m.in. mężczyznę na wózku i 10 innych mieszkańców; planowana jest sekcja zwłok.",
+     "why": "Przypomnienie, by zimą zwracać uwagę na stan instalacji i grzejników elektrycznych.",
+     "important": true,
+     "sources": [
+      {
+       "name": "bielsko.biala.pl",
+       "url": "https://bielsko.biala.pl/aktualnosci/63151/sledztwo-po-smiertelnym-pozarze-przy-cyniarskiej-prokuratura-o-wstepnej-przyczynie-tragedii-foto"
+      }
+     ]
+    },
+    {
+     "title": "Awantura na sesji Rady Miejskiej",
+     "lead": "Radni PiS opuścili salę podczas sesji po sporze z większością.",
+     "body": "Wiceprzewodniczący rady porównał opozycję do „wetomatu”. Spór toczył się w trakcie poniedziałkowych obrad.",
+     "why": "Napięcia w radzie mogą wpływać na tempo uchwał, m.in. budżetowych na 2027 rok.",
+     "important": false,
+     "sources": [
+      {
+       "name": "bielsko.biala.pl",
+       "url": "https://bielsko.biala.pl/aktualnosci/63154/awantura-na-sesji-radni-pis-opuscili-sale-wiceprzewodniczacy-porownal-opozycje-do-wetomata-foto"
+      }
+     ]
+    },
+    {
+     "title": "Karetka ugrzęzła w błocie, pacjenta nieśli 500 m",
+     "lead": "Ratownicy musieli przenieść pacjenta do drugiego ambulansu.",
+     "body": "Utkniętą karetkę wyciągali strażacy z pomocą traktora. Zdarzenie pokazuje problem z dojazdem do części posesji przy odwilży.",
+     "why": "Przy zmiennej pogodzie lokalne drogi gruntowe potrafią być nieprzejezdne.",
+     "important": false,
+     "sources": [
+      {
+       "name": "bielsko.biala.pl",
+       "url": "https://bielsko.biala.pl/aktualnosci/63145/karetka-ugrzezla-w-blocie-pacjenta-niesli-przez-500-metrow-ambulans-wydobywali-strazacy-i-traktor-foto"
+      },
+      {
+       "name": "bielsko.info",
+       "url": "https://www.bielsko.info/wiadomosci/50067-karetka-utknela-w-blocie-pacjenta-przeniesiono-do-drugiego-ambulansu-bielsko-biala"
+      }
+     ]
+    },
+    {
+     "title": "Trzech policjantów przed sądem",
+     "lead": "Ruszył proces trzech funkcjonariuszy oskarżonych m.in. o czyny wobec nieletniej.",
+     "body": "Sprawa dotyczy m.in. wożenia radiowozem „zamiast taksówki”. Proces toczy się przed bielskim sądem.",
+     "why": "Głośna lokalna sprawa dotycząca nadużyć w policji.",
+     "important": false,
+     "sources": [
+      {
+       "name": "bielsko.biala.pl",
+       "url": "https://bielsko.biala.pl/aktualnosci/63148/radiowoz-zamiast-taksowki-i-czyny-seksualne-wobec-nieletniej-trzech-policjantow-na-lawie-oskarzonych"
+      }
+     ]
+    },
+    {
+     "title": "Nadchodzi odwilż – nawet +10°C",
+     "lead": "Po mroźnym początku tygodnia prognozy zapowiadają ocieplenie.",
+     "body": "Temperatura ma dojść nawet do 10 stopni, a po weekendzie ma się ochłodzić, co daje nadzieję na białe święta.",
+     "why": "Mróz rano, odwilż później – warto pilnować opon i stanu dróg w kolejnych dniach.",
+     "important": false,
+     "sources": [
+      {
+       "name": "bielsko.biala.pl",
+       "url": "https://bielsko.biala.pl/aktualnosci/63147/nadchodzi-odwilz-i-nawet-10-stopni-na-plusie-po-weekendzie-ochlodzenie-i-nadzieja-na-biale-swieta-foto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "polska",
+   "name": "Polska",
+   "items": [
+    {
+     "title": "Sąd nakazał śledztwo z zawiadomienia Ziobry",
+     "lead": "Sąd Okręgowy w Warszawie uwzględnił zażalenie Zbigniewa Ziobry.",
+     "body": "Śledztwo ma dotyczyć działań m.in. prokuratora generalnego Waldemara Żurka przy zmianach w kierownictwie Prokuratury Krajowej i okoliczności odejścia Dariusza Barskiego.",
+     "why": "Kolejna odsłona sporu o prokuraturę, który wpływa na całą scenę polityczną.",
+     "important": true,
+     "sources": [
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-15-grudnia-2026-roku-st9388316"
+      }
+     ]
+    },
+    {
+     "title": "Foxconn i EMP: fabryka aut elektrycznych w Jaworznie",
+     "lead": "ElectroMobility Poland i Foxconn mają podpisać umowę o joint venture.",
+     "body": "Spółka ma zbudować w Jaworznie fabrykę samochodów elektrycznych; pierwsze auta mają zjechać z linii w 2028 roku. Marki i modeli jeszcze nie ustalono.",
+     "why": "Duża inwestycja przemysłowa na Śląsku, potencjalnie także praca dla IT.",
+     "important": true,
+     "sources": [
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-15-grudnia-2026-roku-st9388316"
+      }
+     ]
+    },
+    {
+     "title": "Spór Lewica–PSL narasta",
+     "lead": "Lewica zapowiada „twardy kurs” w konflikcie z PSL.",
+     "body": "Partia Włodzimierza Czarzastego nie zamierza ustępować, a politycy obu ugrupowań publicznie wymieniają ciosy.",
+     "why": "Napięcia w koalicji mogą utrudnić przyjmowanie ustaw.",
+     "important": false,
+     "sources": [
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/polska/napiecia-pomiedzy-psl-a-lewica-partia-wlodzimierza-czarzastego-nie-zamierza-ustepowac-st9386450"
+      }
+     ]
+    },
+    {
+     "title": "CBA sprawdza studia posła Konfederacji",
+     "lead": "CBA i prokuratura przyglądają się studiom posła Michała Połuboczka.",
+     "body": "Sprawa ma związek z Collegium Humanum i uczelnią z Wołomina.",
+     "why": "Afera Collegium Humanum wciąż zatacza kręgi.",
+     "important": false,
+     "sources": [
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/polska/michal-poluboczek-collegium-humanum-i-uczelnia-z-wolomina-st9383759"
+      }
+     ]
+    },
+    {
+     "title": "Oblodzenie paraliżuje kolej i drogi",
+     "lead": "Na Dolnym Śląsku odwołano i opóźniono pociągi przez oblodzenie sieci.",
+     "body": "W Warszawie na ulice wyjechały pługoposypywarki, a radar pokazuje kolejne opady śniegu nad krajem.",
+     "why": "Zimowe warunki dotyczą dziś także południa Polski.",
+     "important": false,
+     "sources": [
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/wroclaw/wroclaw-utrudnienia-na-kolei-opoznienia-i-odwolane-pociagi-przez-oblodzenie-st9386557"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "swiat",
+   "name": "Świat",
+   "items": [
+    {
+     "title": "Szczyt G20 w Miami, przemówienie Nawrockiego",
+     "lead": "Przywódcy spotkali się na dwudniowym szczycie w Doral na Florydzie.",
+     "body": "Tematy to handel, bezpieczeństwo energetyczne i AI; Putin dołącza zdalnie. Prezydent Nawrocki mówił o barierach dla biznesu i sankcjach wobec Rosji, a premier Tusk pochwalił wystąpienie.",
+     "why": "Decyzje G20 w sprawie AI i handlu mogą wpłynąć na branżę technologiczną.",
+     "important": true,
+     "sources": [
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-15-grudnia-2026-roku-st9388316"
+      },
+      {
+       "name": "Havana Times",
+       "url": "https://havanatimes.org/news/international-news-briefs-for-monday-december-14-2026/"
+      }
+     ]
+    },
+    {
+     "title": "Trzęsienie ziemi w północnych Chinach",
+     "lead": "Liczba ofiar śmiertelnych rośnie do kilkudziesięciu.",
+     "body": "Trwa akcja ratunkowa w rejonie dotkniętym wstrząsami.",
+     "why": "Największa katastrofa naturalna ostatnich dni.",
+     "important": true,
+     "sources": [
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/swiat/chiny-w-trzesieniu-ziemi-na-polnocy-kraju-zginelo-kilkadziesiat-osob-akcja-ratunkowa-st9386478"
+      }
+     ]
+    },
+    {
+     "title": "Serbia: eksplozja w fabryce materiałów wybuchowych",
+     "lead": "Wybuch pod Belgradem zabił 14 osób, ponad 1700 zostało rannych.",
+     "body": "Ogłoszono trzy dni żałoby, władze wzmocniły ochronę obiektów; przyczyna jest badana.",
+     "why": "Poważny incydent przemysłowy w regionie.",
+     "important": false,
+     "sources": [
+      {
+       "name": "Havana Times",
+       "url": "https://havanatimes.org/news/international-news-briefs-for-monday-december-14-2026/"
+      },
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/swiat/serbia-mieszkancy-wracaja-do-baricza-gdzie-doszlo-do-eksplozji-w-fabryce-produkujacej-materialy-wybuchowe-st9386456"
+      }
+     ]
+    },
+    {
+     "title": "Cieśnina Ormuz: tankowce na minach",
+     "lead": "Gwardia Rewolucyjna twierdzi, że trzy tankowce wpadły na miny.",
+     "body": "Iran ogłasza też zestrzelenie kolejnego amerykańskiego drona; wojna z Iranem trwa, a w kraju zamknięto szkoły dla oszczędzania energii.",
+     "why": "Napięcia w Ormuzie przekładają się na ceny paliw.",
+     "important": false,
+     "sources": [
+      {
+       "name": "Havana Times",
+       "url": "https://havanatimes.org/news/international-news-briefs-for-monday-december-14-2026/"
+      }
+     ]
+    },
+    {
+     "title": "USA: budżet do marca, bez shutdownu",
+     "lead": "Trump podpisał ustawę finansującą rząd federalny do marca.",
+     "body": "Ustawa nie zawiera ograniczeń dotyczących wojny z Iranem. Trump rozważa też córkę lub żonę jako ambasadora przy ONZ.",
+     "why": "Stabilność finansowania USA uspokaja rynki.",
+     "important": false,
+     "sources": [
+      {
+       "name": "Havana Times",
+       "url": "https://havanatimes.org/news/international-news-briefs-for-monday-december-14-2026/"
+      },
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/swiat/kto-zostanie-ambasadorem-usa-przy-onz-donald-trump-rozwaza-nominacje-corki-lub-zony-st9386502"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gospodarka",
+   "name": "Gospodarka",
+   "items": [
+    {
+     "title": "Żabka zejdzie z giełdy, Benefit Systems w WIG20",
+     "lead": "Couche-Tard ma ok. 95,6% akcji Żabki po wezwaniu po 32 zł.",
+     "body": "Inwestor zapowiada przymusowy wykup i delisting. Jednocześnie UOKiK postawił Żabce i Dino zarzuty dotyczące mylących promocji wielosztukowych – grożą kary do 10% obrotu.",
+     "why": "Zmiana składu WIG20 i ochrona konsumentów w sklepach, z których korzysta się na co dzień.",
+     "important": true,
+     "sources": [
+      {
+       "name": "BNBN",
+       "url": "https://bnbn.pl/bnbn-skrot-biznes-finanse-2026-12-14/"
+      }
+     ]
+    },
+    {
+     "title": "EBC i Bank Anglii mogą w czwartek podnieść stopy",
+     "lead": "Rynki oczekują podwyżek o 25 pb, w piątek podobnie Bank Japonii.",
+     "body": "Inwestorzy wyceniają też ok. 70% szans na podwyżkę Fed w styczniu. Ropa Brent spadła do ok. 85 USD, najniżej od sierpnia.",
+     "why": "Droższy pieniądz na świecie może wpływać na złotego i raty kredytów.",
+     "important": true,
+     "sources": [
+      {
+       "name": "BNBN",
+       "url": "https://bnbn.pl/bnbn-skrot-biznes-finanse-2026-12-14/"
+      }
+     ]
+    },
+    {
+     "title": "Kursy: euro 4,46 zł, dolar 4,15 zł",
+     "lead": "Złoty stabilny, zagraniczni inwestorzy wracają do polskich obligacji.",
+     "body": "Udział nierezydentów w obligacjach skarbowych jest najwyższy od dwóch lat (221 mld zł). WIG20 odbijał po piątkowym spadku.",
+     "why": "Stabilny kurs to przewidywalne ceny importowanej elektroniki i usług.",
+     "important": false,
+     "sources": [
+      {
+       "name": "BNBN",
+       "url": "https://bnbn.pl/bnbn-skrot-biznes-finanse-2026-12-14/"
+      }
+     ]
+    },
+    {
+     "title": "Nowe banknoty euro z motywami przyrody",
+     "lead": "Według Christine Lagarde w konkursie wygrały motywy przyrodnicze.",
+     "body": "Proponowana na 20 euro Maria Skłodowska-Curie przegrała – na nominale pojawią się żołny. Banknoty mają trafić do obiegu w 2030 r.",
+     "why": "Ciekawostka dla podróżujących do strefy euro.",
+     "important": false,
+     "sources": [
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-15-grudnia-2026-roku-st9388316"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "technologia",
+   "name": "Technologia",
+   "items": [
+    {
+     "title": "OpenAI Skydive i Google Gemini Agent jednego dnia",
+     "lead": "OpenAI uruchamia agenta sterującego aplikacjami desktopowymi, Google udostępnia za darmo Gemini Agent.",
+     "body": "Skydive widzi ekran i obsługuje aplikacje na macOS, ponad 10× szybciej niż dotychczasowe computer use; na start tylko poza EOG, UK i Szwajcarią. Gemini Agent w aplikacji Gemini może m.in. porządkować pocztę i robić zakupy za zgodą użytkownika.",
+     "why": "Agenci AI wchodzą do codziennej pracy z komputerem – w Polsce Skydive na razie niedostępny.",
+     "important": true,
+     "sources": [
+      {
+       "name": "heygotrade",
+       "url": "https://www.heygotrade.com/en/news/ai-agents-openai-skydive-google-gemini-agent/"
+      },
+      {
+       "name": "OpenAI",
+       "url": "https://openai.com/index/meet-skydive/"
+      }
+     ]
+    },
+    {
+     "title": "Poważna awaria usług Meta",
+     "lead": "Facebook, Messenger, Instagram i WhatsApp nie działały w poniedziałek u wielu użytkowników w Polsce.",
+     "body": "Zgłoszenia napływały z całego kraju. Tego samego dnia problemy miały też Microsoft 365 i HCP Terraform.",
+     "why": "Dobry dzień na przemyślenie zależności od pojedynczych dostawców chmury.",
+     "important": false,
+     "sources": [
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/biznes/tech/awaria-facebooka-messengera-instagrama-i-whatsappa-w-polsce-w-poniedzialek-14-grudnia-st9386531"
+      }
+     ]
+    },
+    {
+     "title": "DeepSeek v4.1-Flash bez zmiany cen",
+     "lead": "DeepSeek wypuścił model V4.1-Flash-1214 przy niezmienionym cenniku.",
+     "body": "Model jest dostępny przez API i OpenRouter; na HN to najwyżej oceniany wpis dnia.",
+     "why": "Tani, szybki model może być atrakcyjny do automatyzacji w projektach .NET.",
+     "important": false,
+     "sources": [
+      {
+       "name": "DeepSeek",
+       "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+      },
+      {
+       "name": "OpenRouter",
+       "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nauka",
+   "name": "Nauka",
+   "items": [
+    {
+     "title": "Gaia: 23 nowe czarne dziury i tysiące kandydatów na planety",
+     "lead": "Astronomowie znaleźli w danych misji Gaia 23 nieznane wcześniej czarne dziury.",
+     "body": "W tych samych danych wskazano tysiące potencjalnych egzoplanet.",
+     "why": "Przykład, jak analiza ogromnych zbiorów danych napędza odkrycia.",
+     "important": true,
+     "sources": [
+      {
+       "name": "Science in Poland",
+       "url": "https://scienceinpoland.pl/en/news/news%2C116211%2Ccosmic-goldmine-gaia-uncovers-23-black-holes-and-thousands-potential-alien-worlds"
+      }
+     ]
+    },
+    {
+     "title": "Polka zatrzymuje bakterie zagrażające składowiskom jądrowym",
+     "lead": "Polska badaczka opracowała sposób na powstrzymanie mikroorganizmów niszczących bariery składowisk.",
+     "body": "Bakterie mogą osłabiać zabezpieczenia magazynów odpadów promieniotwórczych.",
+     "why": "Istotne w kontekście budowy polskiej energetyki jądrowej.",
+     "important": false,
+     "sources": [
+      {
+       "name": "Science in Poland",
+       "url": "https://scienceinpoland.pl/en/news/news%2C115854%2Cpolish-researcher-finds-way-stop-bacteria-threaten-nuclear-waste-repositories.html"
+      }
+     ]
+    },
+    {
+     "title": "AI ostrzeże pilotów przed utratą przytomności",
+     "lead": "Powstaje system AI wykrywający zbliżające się omdlenie pilota (blackout) przy przeciążeniach.",
+     "body": "System ma ostrzegać zanim pilot straci świadomość.",
+     "why": "Ciekawe zastosowanie uczenia maszynowego na danych fizjologicznych w czasie rzeczywistym.",
+     "important": false,
+     "sources": [
+      {
+       "name": "Science in Poland",
+       "url": "https://scienceinpoland.pl/en/news/news%2C116209%2Cai-warn-pilots-impending-blackout.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hackernews",
+   "name": "Hacker News",
+   "items": [
+    {
+     "title": "DeepSeek v4.1-Flash-1214",
+     "lead": "Nowa wersja szybkiego modelu DeepSeek.",
+     "body": "(DeepSeek-v4.1-Flash-1214) Notatka w dokumentacji API; ceny bez zmian. Osobny wątek opisuje wrażenia po godzinie używania przez OpenRouter.",
+     "why": "Tani model do agentów i automatyzacji – warto porównać z GPT/Claude.",
+     "important": true,
+     "sources": [
+      {
+       "name": "artykuł",
+       "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+      },
+      {
+       "name": "dyskusja HN",
+       "url": "https://news.ycombinator.com/item?id=50889013"
+      }
+     ],
+     "meta": "▲ 1588 · 698 komentarzy"
+    },
+    {
+     "title": "GitHub Sponsors nadal nie wypłaca pieniędzy twórcom OSS",
+     "lead": "Błąd przenosi konta na ręczne wypłaty bez powiadomienia.",
+     "body": "(GitHub Sponsors is still not paying thousands of dollars to open source devs) Autor czekał 131 dni na 750 AUD; co najmniej 13 osób ma zaległe wypłaty na ponad 5,5 tys. AUD.",
+     "why": "Jeśli wspierasz lub zarabiasz na OSS – warto sprawdzić status wypłat.",
+     "important": true,
+     "sources": [
+      {
+       "name": "artykuł",
+       "url": "https://tadhglewis.dev/github-sponsors-not-paid/"
+      },
+      {
+       "name": "dyskusja HN",
+       "url": "https://news.ycombinator.com/item?id=50888574"
+      }
+     ],
+     "meta": "▲ 1541 · 236 komentarzy"
+    },
+    {
+     "title": "OpenAI Skydive – agent obsługujący pulpit",
+     "lead": "OpenAI pokazało agenta do sterowania aplikacjami desktopowymi.",
+     "body": "(Skydive) Działa w ChatGPT na macOS, ma być ponad 10× szybszy od dotychczasowego computer use.",
+     "why": "Zapowiedź automatyzacji pracy w IDE i narzędziach biurowych.",
+     "important": false,
+     "sources": [
+      {
+       "name": "artykuł",
+       "url": "https://openai.com/index/meet-skydive/"
+      },
+      {
+       "name": "dyskusja HN",
+       "url": "https://news.ycombinator.com/item?id=50895017"
+      }
+     ],
+     "meta": "▲ 523 · 468 komentarzy"
+    },
+    {
+     "title": "HCP Terraform wciąż leży po weekendzie",
+     "lead": "Chmurowa usługa HashiCorp ma długotrwałą awarię.",
+     "body": "(HashiCorp HCP Terraform is still down after the weekend) Użytkownicy w wątku dyskutują o planach awaryjnych i self-hostingu stanu.",
+     "why": "Przypomnienie o ryzyku uzależnienia pipeline'ów IaC od SaaS.",
+     "important": false,
+     "sources": [
+      {
+       "name": "artykuł",
+       "url": "https://status.hashicorp.com"
+      },
+      {
+       "name": "dyskusja HN",
+       "url": "https://news.ycombinator.com/item?id=50889233"
+      }
+     ],
+     "meta": "▲ 448 · 286 komentarzy"
+    },
+    {
+     "title": "Antigravity CLI zapisał 287 GB w 3,5 h",
+     "lead": "Bug w narzędziu Google zapisywał gigantyczne logi.",
+     "body": "(Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log) Zgłoszenie na GitHubie opisuje niekontrolowany zapis na dysk przez proces w tle.",
+     "why": "Lekcja o rotacji logów i limitach I/O w narzędziach deweloperskich.",
+     "important": false,
+     "sources": [
+      {
+       "name": "artykuł",
+       "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641"
+      },
+      {
+       "name": "dyskusja HN",
+       "url": "https://news.ycombinator.com/item?id=50888073"
+      }
+     ],
+     "meta": "▲ 429 · 182 komentarzy"
+    },
+    {
+     "title": "Degradacja usług Microsoft 365",
+     "lead": "Problemy z usługami M365 w poniedziałek.",
+     "body": "(Service Degradation on Microsoft 365) Wpis na stronie statusu Microsoftu; w wątku relacje użytkowników.",
+     "why": "Jeśli firma stoi na M365/Azure – warto znać kanały statusu.",
+     "important": false,
+     "sources": [
+      {
+       "name": "artykuł",
+       "url": "https://status.cloud.microsoft/#2026-12-14"
+      },
+      {
+       "name": "dyskusja HN",
+       "url": "https://news.ycombinator.com/item?id=50891222"
+      }
+     ],
+     "meta": "▲ 211 · 94 komentarzy"
+    },
+    {
+     "title": "Ask HN: Jak radzicie sobie z lękiem przed AI?",
+     "lead": "Duża dyskusja o niepokoju programistów wobec AI.",
+     "body": "(Ask HN: How do you deal with AI anxiety?) Ponad 500 komentarzy z różnymi strategiami – od nauki nowych narzędzi po zmianę specjalizacji.",
+     "why": "Perspektywa innych devów na przyszłość zawodu.",
+     "important": false,
+     "sources": [
+      {
+       "name": "dyskusja HN",
+       "url": "https://news.ycombinator.com/item?id=50890747"
+      }
+     ],
+     "meta": "▲ 441 · 546 komentarzy"
+    }
+   ]
+  }
  ]
 }
