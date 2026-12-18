@@ -1,581 +1,78 @@
 {
- "edition": "2026-12-17",
- "generated": "2026-12-17T07:05:00+01:00",
+ "edition": "2026-12-18",
+ "generated": "2026-12-18T07:05:00+01:00",
  "demo": false,
  "summary": [
-  "Rano gęsta, miejscami marznąca mgła i przymrozek – na DW942 i S52 możliwa ślizgawica, w dzień do 6–7°C bez opadów.",
-  "Na Dębowcu od dziś rusza sezon narciarski; prokuratura zbada dzierżawę „Stefanki” za 956 zł miesięcznie.",
-  "Kancelaria Prezydenta zaprzecza doniesieniom Onetu o ułaskawieniach w zamian za wpłaty na fundację Marty Nawrockiej.",
-  "Inflacja bazowa w listopadzie wzrosła do 3,2% r/r, a WIG20 stracił w środę 1,3%.",
-  "Trwa największa od 2022 r. wymiana jeńców Ukraina–Rosja; do Ukrainy wróciło już ponad 500 żołnierzy."
+  "Od 12:00 IMGW ostrzega przed silnym wiatrem (2. stopień) w powiatach bielskim, cieszyńskim, żywieckim i w Bielsku-Białej: porywy do 90 km/h, w Beskidach do 110 km/h.",
+  "Rada Miejska przyjęła budżet Bielska-Białej na 2027 r.: 720 mln zł na inwestycje (70% na drogi), dług wzrośnie do ok. 820 mln zł.",
+  "Cyberatak na Orlen, prawdopodobnie ze wschodu. Rafinerie działają, a Tauron zgłosił możliwy dostęp do danych klientów.",
+  "Jerzy Owsiak rezygnuje z kierowania WOŚP, a Kongres USA odrzucił weto Trumpa w sprawie akt Epsteina.",
+  "EBC podniósł stopy o 25 pb. Od dziś paliwa tańsze: Pb95 5,87 zł, ON 6,82 zł."
  ],
  "weather": {
   "place": "Bystra / Bielsko-Biała",
-  "now": {
-   "temp": 1,
-   "feels": -1,
-   "desc": "Mgła, rano przymrozek przy gruncie, później przejaśnienia",
-   "icon": "fog"
-  },
-  "max": 7,
-  "min": 0,
-  "wind": "S 8–17 km/h, porywy do 23 km/h",
+  "now": {"temp": 2, "feels": -1, "desc": "pochmurno, rano słaby wiatr", "icon": "cloud"},
+  "max": 8, "min": 2,
+  "wind": "S/SE, od południa 40–50 km/h, porywy do 90 km/h",
   "precip": "0%",
-  "hourly": [
-   {
-    "h": "06",
-    "t": 2,
-    "p": 0
-   },
-   {
-    "h": "08",
-    "t": 3,
-    "p": 0
-   },
-   {
-    "h": "10",
-    "t": 4,
-    "p": 0
-   },
-   {
-    "h": "12",
-    "t": 6,
-    "p": 0
-   },
-   {
-    "h": "14",
-    "t": 5,
-    "p": 0
-   },
-   {
-    "h": "16",
-    "t": 3,
-    "p": 0
-   },
-   {
-    "h": "18",
-    "t": 2,
-    "p": 0
-   },
-   {
-    "h": "20",
-    "t": 1,
-    "p": 0
-   },
-   {
-    "h": "22",
-    "t": 1,
-    "p": 0
-   }
-  ],
-  "mountains": "Skrzyczne: inwersja – na szczycie cieplej niż w dolinie, ok. 6–7°C, rano słonecznie, wiatr WSW ok. 30 km/h (odczuwalna ok. 1°C), po południu słabnie do 15 km/h; Szczyrk -1/4°C.",
-  "warnings": [
-   {
-    "level": 1,
-    "text": "IMGW: gęsta mgła (widzialność miejscami <200 m, lokalnie marznąca) – ostrzeżenie dla powiatu pszczyńskiego do 10:00; w Bielsku i okolicy podobne warunki rano."
-   }
-  ],
-  "tip": "Wyjedź kilka minut wcześniej i uważaj na szklankę na mostkach i w zacienionych miejscach DW942 – po 10:00 mgła powinna się rozejść."
+  "hourly": [{"h":"06","t":2,"p":0},{"h":"08","t":3,"p":0},{"h":"10","t":5,"p":0},{"h":"12","t":7,"p":0},{"h":"14","t":7,"p":0},{"h":"16","t":7,"p":0},{"h":"18","t":7,"p":0},{"h":"20","t":8,"p":0},{"h":"22","t":8,"p":0}],
+  "mountains": "Skrzyczne: ok. 3°C, odczuwalnie do -5°C. Rano wiatr S 40 km/h, po południu SSW 60 km/h, a na grzbietach Karpat porywy do 110 km/h. Bez opadów, chmury nisko (450–850 m).",
+  "warnings": [{"level": 2, "text": "IMGW: silny wiatr od 18.12 12:00 do 19.12 12:00 w powiatach bielskim, cieszyńskim, żywieckim i w Bielsku-Białej. Średnio 40–50 km/h, porywy do 90 km/h, ostrzeżenie może zostać przedłużone."}],
+  "tip": "Rano jest spokojnie, ale po południu zaczną się porywy. Nie parkuj pod drzewami i licz się z gałęziami na DW942 w drodze powrotnej, szczególnie wieczorem."
  },
  "roads": {
   "status": "uwaga",
-  "summary": "Na trasie Bystra→Bielsko (DW942) nie znaleziono zgłoszonych wypadków ani robót, ale rano gęsta, miejscami marznąca mgła i możliwa śliskość. W Czechowicach-Dziedzicach do soboty prace na ul. Niepodległości.",
+  "summary": "Na trasie Bystra→Bielsko (DW942) rano nie znaleziono zgłoszonych utrudnień. Od południa obowiązuje ostrzeżenie przed wiatrem z porywami do 90 km/h, więc wracając, uważaj na połamane gałęzie i boczne podmuchy, zwłaszcza na S1/S52.",
   "alerts": [
-   {
-    "place": "dw942",
-    "road": "DW942",
-    "severity": "mid",
-    "title": "Mgła i możliwa śliskość rano",
-    "detail": "Gęsta, lokalnie marznąca mgła, widzialność miejscami poniżej 200 m, temperatura ok. 0°C – do ok. 10:00.",
-    "source": "Tylko Śląsk / IMGW",
-    "url": "https://tylkoslask.pl/pogoda-bielsko-biala-cieszyn-17-12-2026-prognoza-dla-podbeskidzia-i-beskidow"
-   },
-   {
-    "place": "czechowice",
-    "road": "inna",
-    "severity": "low",
-    "title": "Prace drogowe na ul. Niepodległości w Czechowicach-Dziedzicach",
-    "detail": "17–19 grudnia utrudnienia od ronda Solidarności do ul. Kolejowej; autobusy linii 50 mogą mieć opóźnienia, 19.12 brak wjazdu na dworzec.",
-    "source": "MZK Bielsko-Biała",
-    "url": "https://komunikacja.bielsko-biala.pl/index.php/2026/12/16/utrudnienia-w-kursowaniu-autobusow-linii-nr-50-w-dniach-17-19-grudnia-2026-r/"
-   }
+   {"place": "dw942", "road": "DW942", "severity": "mid", "title": "Silny wiatr od 12:00 (IMGW, 2. stopień)", "detail": "Porywy do 90 km/h do soboty 12:00. Możliwe połamane gałęzie na jezdni, szczególnie na odcinku przez Bystrą i Meszną.", "source": "Tylko Śląsk / IMGW", "url": "https://tylkoslask.pl/ostrzezenie-pogodowe-silny-wiatr-slask-2026-12-18"},
+   {"place": "czechowice", "road": "inna", "severity": "low", "title": "Czechowice: prace na ul. Niepodległości, zmiany dla linii 50", "detail": "Do soboty trwają prace na odcinku od ronda Solidarności do ul. Kolejowej. W sobotę 19.12 autobusy linii 50 zatrzymują się na tymczasowych przystankach przy ul. Towarowej.", "source": "bielsko.info", "url": "https://www.bielsko.info/wiadomosci/50122-utrudnienia-na-linii-50-w-sobote-autobusy-zatrzymaja-sie-przy-ul-towarowej-bielsko-biala"}
   ]
  },
  "sections": [
-  {
-   "id": "bielsko",
-   "name": "Bielsko-Biała i okolice",
-   "items": [
-    {
-     "title": "Sezon narciarski na Dębowcu startuje dziś",
-     "lead": "Po odwilży ośrodek na Dębowcu otwiera stok od czwartku.",
-     "body": "Czynne pn 10–20, pozostałe dni 9–20. Karnet 10 przejazdów kolejką krzesełkową kosztuje 90 zł (ulgowy 60 zł), mały wyciąg 5 zł za przejazd; kaucja za kartę 10 zł tylko gotówką, parking bezpłatny.",
-     "why": "Narty po pracy 10 minut od domu – stok czynny do 20:00.",
-     "important": true,
-     "sources": [
-      {
-       "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63177/przyszla-odwilz-startuje-sezon-narciarski-na-debowcu-poznalismy-godziny-otwarcia-i-cennik"
-      }
-     ]
-    },
-    {
-     "title": "Prokuratura zbada dzierżawę „Stefanki”",
-     "lead": "Umowa do 2038 r. z czynszem 956 zł zawarta bez przetargu trafi pod lupę śledczych.",
-     "body": "Sprawa dotyczy miejskiego obiektu wydzierżawionego na wiele lat bez konkursu ofert. Śledczy sprawdzą, czy warunki umowy nie naraziły miasta na straty.",
-     "why": "Chodzi o gospodarowanie miejskim majątkiem w Bielsku.",
-     "important": true,
-     "sources": [
-      {
-       "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63170/956-zl-czynszu-i-umowa-do-2038-roku-bez-przetargu-sledczy-zbadaja-dzierzawe-stefanki"
-      }
-     ]
-    },
-    {
-     "title": "Onkolog ogłosił kolejny przetarg na rozbudowę",
-     "lead": "Beskidzkie Centrum Onkologii planuje nową pracownię molekularną i dobudowę piętra dla poradni.",
-     "body": "Szpital ogłosił kolejny przetarg na inwestycję. Rozbudowa ma zwiększyć możliwości diagnostyki i przyjęć w poradni.",
-     "why": "Lepsza diagnostyka onkologiczna na miejscu, bez jazdy do Katowic czy Krakowa.",
-     "important": false,
-     "sources": [
-      {
-       "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63173/nowa-pracownia-molekularna-i-dobudowa-pietra-dla-poradni-onkolog-oglosil-kolejny-przetarg-foto"
-      }
-     ]
-    },
-    {
-     "title": "Kradli paliwo z ciężarówek nocą",
-     "lead": "Trzy osoby odpowiedzą za kradzież z włamaniem – spuszczały paliwo z zaparkowanych ciężarówek.",
-     "body": "Policja zatrzymała sprawców nocnych kradzieży paliwa. Grozi im odpowiedzialność za kradzież z włamaniem.",
-     "why": "Warto nie zostawiać auta z pełnym bakiem w ciemnych, niemonitorowanych miejscach.",
-     "important": false,
-     "sources": [
-      {
-       "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63171/pod-oslona-nocy-spuszczali-paliwo-z-ciezarowek-trzy-osoby-odpowiedza-za-kradziez-z-wlamaniem-foto"
-      }
-     ]
-    },
-    {
-     "title": "Ośmiolatek wbiegł pod samochód",
-     "lead": "Dziecko wybiegło na jezdnię przed nadjeżdżające auto; skończyło się na strachu.",
-     "body": "Kierowca zdołał zareagować i nikt nie odniósł poważnych obrażeń. Policja przypomina o ostrożności przy szkołach i przejściach.",
-     "why": "Przed świętami więcej dzieci przy drogach – zwolnij przy szkołach.",
-     "important": false,
-     "sources": [
-      {
-       "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/nasygnale/aktualnosci/63169/osmiolatek-wbiegl-pod-nadjezdzajacy-samochod-skonczylo-sie-tylko-na-duzym-strachu-foto"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "polska",
-   "name": "Polska",
-   "items": [
-    {
-     "title": "Fundacja Marty Nawrockiej: Onet o ułaskawieniach za wpłaty",
-     "lead": "Według Onetu świadek ma zeznać, że oferowano mu pomoc w uzyskaniu ułaskawienia w zamian za wpłaty na fundację.",
-     "body": "Kancelaria Prezydenta zaprzecza publikacji i zapowiada zwrócenie się do ABW. Dziennikarz „Superwizjera” zapoznał się z materiałem, którym ma dysponować prokuratura.",
-     "why": "Sprawa może zdominować polityczną agendę przed świętami.",
-     "important": true,
-     "sources": [
-      {
-       "name": "TVN24",
-       "url": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-17-grudnia-2026-roku-st9392308"
-      }
-     ]
-    },
-    {
-     "title": "Spór o stałą bazę USA w Polsce",
-     "lead": "Członek prezydenckiej Rady Nowych Mediów twierdził, że USA zrezygnowały z bazy; rząd i kancelaria mówią, że rozmowy trwają.",
-     "body": "Minister kultury nazwała te informacje opłaconymi przez Kreml. Baza nie figuruje w budżecie USA, bo Donald Trump nie podjął ostatecznej decyzji.",
-     "why": "Kwestia obecności wojsk USA to fundament bezpieczeństwa regionu.",
-     "important": true,
-     "sources": [
-      {
-       "name": "TVN24",
-       "url": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-17-grudnia-2026-roku-st9392308"
-      }
-     ]
-    },
-    {
-     "title": "MF: euro teraz mogłoby zaburzyć gospodarkę",
-     "lead": "Ministerstwo Finansów uważa, że wejście do strefy euro na obecnym etapie rozwoju byłoby ryzykowne.",
-     "body": "Resort wskazuje na różnice w poziomie rozwoju między Polską a strefą euro. Złoty zostaje na dłużej.",
-     "why": "Kredyty i pensje nadal w złotych – kurs EUR/PLN wciąż ma znaczenie przy zakupach za granicą.",
-     "important": false,
-     "sources": [
-      {
-       "name": "Strefa Inwestorów",
-       "url": "https://strefainwestorow.pl/wiadomosci/20261216/skrot-wiadomosci-sroda-16-grudnia-1700"
-      }
-     ]
-    },
-    {
-     "title": "Poseł opuścił klub Konfederacji",
-     "lead": "Michał Połuboczek przeszedł z klubu Konfederacji do klubu Rozwoju Plus.",
-     "body": "To kolejna zmiana w układzie sił w Sejmie. Klub Konfederacji traci jednego posła.",
-     "why": "Drobne przesunięcia w Sejmie mogą zmieniać wynik głosowań.",
-     "important": false,
-     "sources": [
-      {
-       "name": "Strefa Inwestorów",
-       "url": "https://strefainwestorow.pl/wiadomosci/20261216/skrot-wiadomosci-sroda-16-grudnia-1700"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "swiat",
-   "name": "Świat",
-   "items": [
-    {
-     "title": "Największa od 2022 r. wymiana jeńców Ukraina–Rosja",
-     "lead": "W drugim etapie wymiany do Ukrainy wróciło 502 żołnierzy.",
-     "body": "Wymiana odbywa się na Białorusi pod nadzorem wysłanników Trumpa, Witkoffa i Kushnera, przy mediacji ZEA. Putin deklaruje otwartość na pokój pod warunkami, a według doniesień chce zająć resztę Donbasu do czerwca 2027 r.",
-     "why": "Postęp w rozmowach o końcu wojny bezpośrednio wpływa na bezpieczeństwo Polski.",
-     "important": true,
-     "sources": [
-      {
-       "name": "TVN24",
-       "url": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-17-grudnia-2026-roku-st9392308"
-      },
-      {
-       "name": "Havana Times",
-       "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-16-2026/"
-      }
-     ]
-    },
-    {
-     "title": "Trump i Xi po szczycie G20 w Miami",
-     "lead": "Przywódcy USA i Chin rozmawiali m.in. o regulacji sztucznej inteligencji.",
-     "body": "Trump zapowiedział, że jest przeciw szerokiej globalnej regulacji AI. Premier Wielkiej Brytanii Andy Burnham ostrzegł, że katastrofa z udziałem narzędzi AI może nastąpić w ciągu tygodni lub miesięcy.",
-     "why": "Kierunek regulacji AI zdecyduje, jakich narzędzi będziesz używać w pracy.",
-     "important": true,
-     "sources": [
-      {
-       "name": "Strefa Inwestorów",
-       "url": "https://strefainwestorow.pl/wiadomosci/20261216/skrot-wiadomosci-sroda-16-grudnia-1700"
-      },
-      {
-       "name": "Havana Times",
-       "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-16-2026/"
-      }
-     ]
-    },
-    {
-     "title": "Kanada, Meksyk i Brazylia tworzą blok handlowy",
-     "lead": "Trzy kraje objęte cłami USA zacieśnią współpracę handlową i w sprawach bezpieczeństwa.",
-     "body": "Prezydent Lula da Silva stwierdził, że cła nałożono bez względu na realia poszczególnych państw.",
-     "why": "Przetasowania w handlu światowym przekładają się na ceny i łańcuchy dostaw.",
-     "important": false,
-     "sources": [
-      {
-       "name": "Havana Times",
-       "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-16-2026/"
-      }
-     ]
-    },
-    {
-     "title": "Francja: rząd Lecornu przetrwał wotum nieufności",
-     "lead": "Parlament odrzucił kolejne wnioski o odwołanie rządu.",
-     "body": "Premier Sébastien Lecornu utrzymuje się mimo napiętej sytuacji budżetowej. Stabilność Francji ma znaczenie dla całej UE.",
-     "why": "Kryzysy polityczne w dużych krajach UE ważą na euro i rynkach.",
-     "important": false,
-     "sources": [
-      {
-       "name": "Strefa Inwestorów",
-       "url": "https://strefainwestorow.pl/wiadomosci/20261216/skrot-wiadomosci-sroda-16-grudnia-1700"
-      }
-     ]
-    },
-    {
-     "title": "Wenezuela ułaskawia ponad tysiąc więźniów",
-     "lead": "P.o. prezydent Delcy Rodríguez ogłosiła ułaskawienie ponad 1000 osób oskarżonych o przemoc i przestępstwa polityczne.",
-     "body": "Dziesiątki osób już zwolniono, m.in. z więzienia El Rodeo pod Caracas.",
-     "why": "Sygnał zmian politycznych w Wenezueli po latach represji.",
-     "important": false,
-     "sources": [
-      {
-       "name": "Havana Times",
-       "url": "https://havanatimes.org/news/international-news-briefs-for-wednesday-december-16-2026/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "gospodarka",
-   "name": "Gospodarka",
-   "items": [
-    {
-     "title": "Inflacja bazowa w górę do 3,2%",
-     "lead": "W listopadzie inflacja bazowa wyniosła 3,2% r/r wobec 2,9% miesiąc wcześniej.",
-     "body": "Członkini RPP Joanna Tyrowicz uważa, że stopy procentowe powinny już zostać podniesione. Barometr ofert pracy BIEC pokazał gwałtowny spadek ofert w listopadzie.",
-     "why": "Możliwa podwyżka stóp to droższe kredyty, ale lepsze lokaty.",
-     "important": true,
-     "sources": [
-      {
-       "name": "Strefa Inwestorów",
-       "url": "https://strefainwestorow.pl/wiadomosci/20261216/skrot-wiadomosci-sroda-16-grudnia-1700"
-      }
-     ]
-    },
-    {
-     "title": "Spadki na GPW, banki tracą najmocniej",
-     "lead": "WIG20 spadł w środę o 1,27%, WIG o 1,42%, WIGBANKI aż o 2,62%.",
-     "body": "Grupa Kęty szacuje zysk w IV kw. na 84 mln zł, poniżej oczekiwań. Na giełdzie zadebiutowały dwa nowe ETF-y TFI PZU.",
-     "why": "Grupa Kęty to duży pracodawca z regionu; tańsze ETF-y to prosta opcja na IKE/IKZE.",
-     "important": false,
-     "sources": [
-      {
-       "name": "Strefa Inwestorów",
-       "url": "https://strefainwestorow.pl/wiadomosci/20261216/skrot-wiadomosci-sroda-16-grudnia-1700"
-      }
-     ]
-    },
-    {
-     "title": "Strefa euro: słabszy przemysł i większy deficyt handlowy",
-     "lead": "PMI przemysłu w grudniu spadł do 52,1 pkt z 53,0 pkt, a deficyt handlowy w październiku wzrósł do 18,3 mld euro.",
-     "body": "W USA produkcja przemysłowa w listopadzie spadła o 0,1% m/m. Kurs EUR/USD EBC ustalił na 1,0704.",
-     "why": "Słabnąca koniunktura u głównego partnera handlowego Polski to ryzyko dla eksporterów z Podbeskidzia.",
-     "important": false,
-     "sources": [
-      {
-       "name": "Strefa Inwestorów",
-       "url": "https://strefainwestorow.pl/wiadomosci/20261216/skrot-wiadomosci-sroda-16-grudnia-1700"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "technologia",
-   "name": "Technologia",
-   "items": [
-    {
-     "title": "Google Gemini Titanium – model AI do cyberobrony",
-     "lead": "DeepMind udostępnia wybranym partnerom model do wykrywania i łatania podatności oraz red teamingu.",
-     "body": "Dostęp mają operatorzy infrastruktury krytycznej, rządy sojusznicze i autoryzowani pentesterzy. Cena: 6 USD za mln tokenów wejściowych i 30 USD za mln wyjściowych; testowały go m.in. CrowdStrike i Palo Alto.",
-     "why": "AI szukające luk w kodzie zmieni sposób robienia code review i audytów bezpieczeństwa.",
-     "important": true,
-     "sources": [
-      {
-       "name": "Google Blog",
-       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-      }
-     ]
-    },
-    {
-     "title": "Wyciek w Redis: backupy 26 baz klientów",
-     "lead": "Redis potwierdził incydent w systemach deweloperskich – wyciekły poświadczenia z repozytoriów i 8,4 MB kopii zapasowych.",
-     "body": "Dotyczy 26 baz z najtańszego planu, których właściciele zostali powiadomieni. Nie potwierdzono manipulacji paczkami ani obrazami kontenerów; firma zaleca utrzymanie weryfikacji podpisów APT.",
-     "why": "Jeśli używasz Redisa/Redis Cloud w projektach .NET – sprawdź podpisy paczek i rotuj sekrety.",
-     "important": true,
-     "sources": [
-      {
-       "name": "Redis",
-       "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
-      }
-     ]
-    },
-    {
-     "title": "Google zapłaci 1 mld USD w ugodzie z FTC",
-     "lead": "Ugoda pozwala też szkołom wyłączyć tryb AI w wyszukiwarce.",
-     "body": "Według Reutersa Google zgodził się na ugodę z amerykańską Federalną Komisją Handlu. Szczegóły dotyczą m.in. trybu AI Mode w środowiskach edukacyjnych.",
-     "why": "Regulatorzy zaczynają realnie ograniczać wdrażanie AI w produktach masowych.",
-     "important": false,
-     "sources": [
-      {
-       "name": "Reuters",
-       "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "nauka",
-   "name": "Nauka",
-   "items": [
-    {
-     "title": "Gaia: 23 nowe czarne dziury i tysiące kandydatów na planety",
-     "lead": "Nowe dane misji Gaia ESA ujawniły 23 nieznane czarne dziury i tysiące potencjalnych egzoplanet.",
-     "body": "Polscy badacze odegrali kluczową rolę w analizie danych.",
-     "why": "Przykład wielkiej analizy danych – ciekawe z perspektywy studenta informatyki.",
-     "important": true,
-     "sources": [
-      {
-       "name": "Science in Poland",
-       "url": "https://scienceinpoland.pl/en/news/news%2C116211%2Ccosmic-goldmine-gaia-uncovers-23-black-holes-and-thousands-potential-alien-worlds"
-      }
-     ]
-    },
-    {
-     "title": "Nagroda FNP dla fizyka kwantowego",
-     "lead": "Prof. Rafał Demkowicz-Dobrzański nagrodzony za badania nad granicami pomiarów kwantowych.",
-     "body": "To jedna z najważniejszych polskich nagród naukowych. Badania dotyczą fundamentalnych ograniczeń precyzji pomiarów.",
-     "why": "Metrologia kwantowa to podstawa przyszłych czujników i komputerów kwantowych.",
-     "important": false,
-     "sources": [
-      {
-       "name": "Science in Poland",
-       "url": "https://scienceinpoland.pl/en/news/news%2C116228%2Cpolish-physicist-wins-top-science-prize-research-quantum-measurement-limits.html"
-      }
-     ]
-    },
-    {
-     "title": "Rzymski dowódca słyszalny tylko dla 450 legionistów",
-     "lead": "Badania obozu w Novae w Bułgarii sugerują, że przemowę dowódcy słyszało ok. 450 żołnierzy.",
-     "body": "Polscy archeolodzy kopią w Novae od 1960 r. Wynik podważa filmowe sceny przemów do tysięcy żołnierzy.",
-     "why": "Ciekawostka na przerwę na kawę.",
-     "important": false,
-     "sources": [
-      {
-       "name": "Science in Poland",
-       "url": "https://scienceinpoland.pl/en/news/news%2C116266%2Cgladiator-got-it-wrong-only-450-roman-legionaries-could-hear-their-commander"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "hackernews",
-   "name": "Hacker News",
-   "items": [
-    {
-     "title": "Koniec Anna's Archive",
-     "lead": "Najwyżej punktowany wpis dnia – strona największej „biblioteki cieni” ogłosiła koniec działalności.",
-     "body": "Oryginalny tytuł: „The end of Anna's Archive”. Strona w chwili sprawdzania nie odpowiadała; szczegóły w dyskusji HN.",
-     "why": "Ważne dla dostępu do literatury i danych treningowych dla modeli AI.",
-     "important": true,
-     "sources": [
-      {
-       "name": "artykuł",
-       "url": "https://annas-archive.gl/"
-      },
-      {
-       "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50924202"
-      }
-     ],
-     "meta": "▲ 1855 · 409 komentarzy"
-    },
-    {
-     "title": "Gemini Titanium – frontierowy model do cyberobrony",
-     "lead": "Google udostępnia partnerom model AI do wyszukiwania i łatania podatności.",
-     "body": "(Gemini Titanium). Dostęp tylko dla zweryfikowanych organizacji; cena 6/30 USD za mln tokenów.",
-     "why": "AI w code review i pentestach może szybko trafić do narzędzi dev.",
-     "important": true,
-     "sources": [
-      {
-       "name": "artykuł",
-       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-      },
-      {
-       "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50921547"
-      }
-     ],
-     "meta": "▲ 601 · 291 komentarzy"
-    },
-    {
-     "title": "Redis potwierdza wyciek: backupy 26 baz klientów",
-     "lead": "Wyciekło 8,4 MB kopii zapasowych i poświadczenia z repozytoriów Redis.",
-     "body": "(Redis confirms breach: 8.4 MB of backups from 26 customer databases taken). Brak dowodów na podmianę paczek.",
-     "why": "Przypomnienie o weryfikacji podpisów i rotacji sekretów w łańcuchu dostaw.",
-     "important": false,
-     "sources": [
-      {
-       "name": "artykuł",
-       "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
-      },
-      {
-       "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50923985"
-      }
-     ],
-     "meta": "▲ 199 · 59 komentarzy"
-    },
-    {
-     "title": "„Nie zezwalaj” nie blokowało kamery w iOS",
-     "lead": "Opis luki CVE-2026-86990: aplikacja mogła używać kamery mimo odmowy uprawnień.",
-     "body": "(Tapping Don't Allow did not stop an app from accessing camera in iOS). Analiza obejścia w API CMCapture.",
-     "why": "Dobry case study błędów w modelu uprawnień – przydatny także przy MAUI.",
-     "important": false,
-     "sources": [
-      {
-       "name": "artykuł",
-       "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
-      },
-      {
-       "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50924548"
-      }
-     ],
-     "meta": "▲ 259 · 71 komentarzy"
-    },
-    {
-     "title": "Oddzielenie dynamicznego linkera Uniksa od biblioteki C",
-     "lead": "Praca naukowa proponuje linker niezależny od libc.",
-     "body": "(Decoupling the Unix Dynamic Linker from the C Library). Autorzy pokazują korzyści dla przenośności i bezpieczeństwa.",
-     "why": "Głębsze zrozumienie ładowania bibliotek przydaje się przy debugowaniu natywnych zależności .NET na Linuksie.",
-     "important": false,
-     "sources": [
-      {
-       "name": "artykuł",
-       "url": "https://arxiv.org/abs/2612.23815"
-      },
-      {
-       "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50919789"
-      }
-     ],
-     "meta": "▲ 203 · 76 komentarzy"
-    },
-    {
-     "title": "AI podważa dekady badań nad rozwiązywaniem problemów",
-     "lead": "Esej fast.ai o tym, jak AI zmienia uczenie się rozwiązywania problemów.",
-     "body": "(AI undermines decades of research on effective problem solving). Autor przekonuje, że kluczowe staje się znajdowanie problemów, a nie samo ich rozwiązywanie.",
-     "why": "Dla studenta i programisty – jak korzystać z AI, żeby nie tracić umiejętności.",
-     "important": false,
-     "sources": [
-      {
-       "name": "artykuł",
-       "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/"
-      },
-      {
-       "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50921804"
-      }
-     ],
-     "meta": "▲ 317 · 131 komentarzy"
-    },
-    {
-     "title": "Wolumetryczne chmury w WebGL 2 w czasie rzeczywistym",
-     "lead": "Interaktywne demo renderowania chmur w przeglądarce.",
-     "body": "(Volumetric clouds in WebGL 2, rendered in real time in the browser). Pokaz technik raymarchingu w shaderach.",
-     "why": "Inspirujące demo grafiki w przeglądarce.",
-     "important": false,
-     "sources": [
-      {
-       "name": "artykuł",
-       "url": "https://cloud-lab-lovis.vercel.app"
-      },
-      {
-       "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50917360"
-      }
-     ],
-     "meta": "▲ 426 · 84 komentarzy"
-    }
-   ]
-  }
+  {"id":"bielsko","name":"Bielsko-Biała i okolice","items":[
+   {"title":"Budżet 2027: 720 mln zł na inwestycje i rekordowy dług","lead":"Rada Miejska przyjęła budżet z wydatkami 2,76 mld zł i deficytem 253 mln zł.","body":"Wydatki majątkowe wyniosą ok. 720 mln zł, z czego 70% trafi na drogi, a ok. 305 mln zł ma pochodzić z UE. Zadłużenie wzrośnie z ok. 598 mln zł do ok. 820 mln zł na koniec 2027 r., ale mieści się w limicie wskaźnika. Za głosowali radni KO i klubu prezydenta, przeciw byli radni PiS.","why":"Większość pieniędzy pójdzie na drogi, czyli w 2027 r. także więcej remontów na trasach dojazdowych.","important":true,"sources":[{"name":"bielsko.biala.pl","url":"https://bielsko.biala.pl/aktualnosci/63186/720-milionow-na-inwestycje-i-rekordowe-zadluzenie-na-horyzoncie-najlepiej-byloby-nic-nie-robic"}]},
+   {"title":"Nowa trasa rusza, ale skrzyżowania obok nie przebudują","lead":"MZD wyjaśnia, dlaczego sąsiednie skrzyżowanie zostanie w obecnym kształcie.","body":"Ruszyła budowa nowej trasy w mieście, ale Miejski Zarząd Dróg nie planuje przebudowy pobliskiego skrzyżowania. Powody MZD przedstawiono w artykule ze zdjęciami.","why":"Warto wiedzieć, gdzie w najbliższych miesiącach pojawią się roboty drogowe.","important":false,"sources":[{"name":"bielsko.biala.pl","url":"https://bielsko.biala.pl/aktualnosci/63180/budowa-nowej-trasy-rusza-obok-ale-tego-skrzyzowania-nie-przebuduja-mzd-wyjasnia-powod-foto"}]},
+   {"title":"Częściej pociągiem do Krakowa, remont linii do Cieszyna","lead":"Zapowiedziano zmiany w kolei i zamrożenie cen gazu.","body":"Będzie więcej połączeń kolejowych z Bielska do Krakowa, a linia do Cieszyna przejdzie remont. Zapowiedziano też zamrożenie cen gazu.","why":"Kolej do Krakowa to alternatywa dla auta przy wyjazdach na uczelnię lub w sprawach służbowych.","important":false,"sources":[{"name":"bielsko.biala.pl","url":"https://bielsko.biala.pl/aktualnosci/63175/czesciej-do-krakowa-remont-linii-do-cieszyna-i-zamrozenie-cen-gazu-z-mysla-o-interesie-obywateli"}]},
+   {"title":"Maja Chwalińska debiutantką roku WTA","lead":"Tenisistka z Bielska-Białej wygrała plebiscyt WTA z 75% głosów.","body":"Bielszczanka zdobyła tytuł debiutantki roku w głosowaniu WTA, wyraźnie wyprzedzając rywalki.","why":"Sukces sportowy z Twojego miasta.","important":false,"sources":[{"name":"bielsko.info","url":"https://www.bielsko.info/wiadomosci/50127-maja-chwalinska-debiutantka-roku-wta-zdobyla-75-proc-glosow-bielsko-biala"}]},
+   {"title":"Sąd złagodził karę recydywiście za zabójstwo","lead":"Mimo szczególnego okrucieństwa sąd zastosował nadzwyczajne złagodzenie kary.","body":"Sprawa dotyczy zabójstwa ze szczególnym okrucieństwem, a wyrok z nadzwyczajnym złagodzeniem budzi kontrowersje.","why":"Głośna sprawa lokalna, o której będzie się mówić.","important":false,"sources":[{"name":"bielsko.biala.pl","url":"https://bielsko.biala.pl/aktualnosci/63181/to-bylo-zabojstwo-ze-szczegolnym-okrucienstwem-recydywista-z-nadzwyczajnym-zlagodzeniem-kary"}]},
+   {"title":"Weekend: Sephia Rock świętuje 20. urodziny, w niedzielę koncert K-pop w BCK","lead":"Sephia Rock wróciła do miasta, a w niedzielę 20.12 w BCK odbędzie się rodzinny koncert z piosenkami z „KPop Demon Hunters”.","body":"Klub Sephia Rock obchodzi w weekend 20-lecie. W niedzielę w Bielskim Centrum Kultury odbędzie się koncert dla rodzin z muzyką z filmu.","why":"Pomysły na przedświąteczny weekend.","important":false,"sources":[{"name":"bielsko.biala.pl","url":"https://bielsko.biala.pl/aktualnosci/63184/kultowa-i-prawdziwa-sephia-rock-wrocila-do-bielska-bialej-w-weekend-swietuje-20-urodziny"},{"name":"bielsko.info","url":"https://www.bielsko.info/wiadomosci/50129-piosenki-z-kpop-demon-hunters-na-zywo-niedzielny-koncert-dla-rodzin-w-bck-bielsko-biala"}]}
+  ]},
+  {"id":"polska","name":"Polska","items":[
+   {"title":"Cyberatak na Orlen, Tauron sprawdza wyciek danych","lead":"Orlen zgłosił atak na swoją infrastrukturę, prawdopodobnie ze wschodu.","body":"Rafinerie działają bez zakłóceń, a część systemów wyłączono prewencyjnie. Tauron zgłosił możliwy nieuprawniony dostęp do danych klientów, choć rząd twierdzi, że oba incydenty nie są powiązane. Premier Tusk spotkał się z ministrem aktywów i koordynatorem służb.","why":"Jeśli jesteś klientem Taurona, uważaj na phishing podszywający się pod dostawcę prądu.","important":true,"sources":[{"name":"TVN24","url":"https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-18-grudnia-2026-roku-st9394468"},{"name":"Strefa Inwestorów","url":"https://strefainwestorow.pl/wiadomosci/20261217/skrot-wiadomosci-czwartek-17-grudnia-2100"}]},
+   {"title":"Jerzy Owsiak odchodzi z kierowania WOŚP","lead":"Jako powód podał falę hejtu i oskarżeń po sprawie pani Izabeli z Torunia.","body":"Owsiak powiedział, że odchodzi „w ogromnej goryczy”, ale fundacja będzie grać dalej. Prokuratura umorzyła śledztwo we wrześniu, a premier wyraził mu wsparcie.","why":"To koniec pewnej epoki przed styczniowym Finałem.","important":true,"sources":[{"name":"TVN24","url":"https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-18-grudnia-2026-roku-st9394468"}]},
+   {"title":"Senat tnie budżet kancelarii prezydenta i IPN","lead":"Poprawki do budżetu na 2027 r. przeszły stosunkiem głosów 66 do 27.","body":"Budżet kancelarii prezydenta ma spaść o 27 mln zł, do 326 mln zł. Poprawki wrócą teraz do Sejmu.","why":"Zapowiedź kolejnego sporu między rządem a prezydentem.","important":false,"sources":[{"name":"TVN24","url":"https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-18-grudnia-2026-roku-st9394468"}]},
+   {"title":"Nowi członkowie RPP: Leszczyna i Piątkowski","lead":"Senat powołał Izabelę Leszczynę i Marcina Piątkowskiego do Rady Polityki Pieniężnej.","body":"Z opublikowanego protokołu wynika, że w listopadzie wniosek o podwyżkę stóp o 25 pb. przepadł stosunkiem głosów 4 do 6.","why":"Skład RPP przekłada się na raty kredytów.","important":false,"sources":[{"name":"Strefa Inwestorów","url":"https://strefainwestorow.pl/wiadomosci/20261217/skrot-wiadomosci-czwartek-17-grudnia-2100"}]},
+   {"title":"Nawrocki: Trump jest zdecydowany utworzyć bazę w Polsce","lead":"Prezydent mówi, że plan „Fort Trump” jest aktualny.","body":"Tego samego dnia wicepremier Kosiniak-Kamysz przekazał wojsku 18 Borsuków z Huty Stalowa Wola.","why":"Bezpieczeństwo i zbrojenia nadal dominują w polityce.","important":false,"sources":[{"name":"Strefa Inwestorów","url":"https://strefainwestorow.pl/wiadomosci/20261217/skrot-wiadomosci-czwartek-17-grudnia-2100"}]}
+  ]},
+  {"id":"swiat","name":"Świat","items":[
+   {"title":"Kongres odrzucił weto Trumpa w sprawie akt Epsteina","lead":"Izba Reprezentantów przegłosowała odrzucenie weta 415 do 5.","body":"Senat przegłosował ustawę ponownie tego samego dnia, więc wchodzi ona w życie bez podpisu prezydenta. Akta mają zostać ujawnione.","why":"To rzadka, ponadpartyjna porażka Trumpa w Kongresie.","important":true,"sources":[{"name":"TVN24","url":"https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-18-grudnia-2026-roku-st9394468"}]},
+   {"title":"UE otworzyła ostatnie bloki negocjacyjne z Ukrainą i Mołdawią","lead":"Decyzja zapadła jednomyślnie, a Ukraina dostanie też 3 mld euro.","body":"W ramach programu PURL na Ukrainę trafił sprzęt za ponad 10 mld euro. Niemcy finansują ok. 6 tys. dronów HX-2 firmy Helsing, a Węgry otrzymają 10 mld euro z KPO.","why":"Akcesja Ukrainy wpłynie na polskie rolnictwo, transport i rynek pracy.","important":true,"sources":[{"name":"Strefa Inwestorów","url":"https://strefainwestorow.pl/wiadomosci/20261217/skrot-wiadomosci-czwartek-17-grudnia-2100"}]},
+   {"title":"KE: 1,91 mld euro kary dla TikToka","lead":"Komisja Europejska ukarała TikToka za naruszenie DSA.","body":"To jedna z największych kar nałożonych na podstawie aktu o usługach cyfrowych.","why":"Pokazuje, że DSA jest egzekwowany wobec dużych platform.","important":false,"sources":[{"name":"Strefa Inwestorów","url":"https://strefainwestorow.pl/wiadomosci/20261217/skrot-wiadomosci-czwartek-17-grudnia-2100"}]},
+   {"title":"Senat USA zakazuje sprzedaży chińskich aut","lead":"Zakaz przyjęto jednogłośnie i ma obowiązywać co najmniej do 2042 r.","body":"Jednocześnie Trump i Xi rozmawiali o regulacjach AI i o Nvidii.","why":"Wojna handlowa przesuwa chiński eksport aut w stronę Europy.","important":false,"sources":[{"name":"Strefa Inwestorów","url":"https://strefainwestorow.pl/wiadomosci/20261217/skrot-wiadomosci-czwartek-17-grudnia-2100"}]}
+  ]},
+  {"id":"gospodarka","name":"Gospodarka","items":[
+   {"title":"EBC podnosi stopy o 25 pb.","lead":"Bank prognozuje inflację w strefie euro na 3,1% w 2027 r.","body":"Wzrost PKB strefy euro w 2026 r. zrewidowano do 1,1%. Lagarde zapowiada spadek inflacji w dalszej części 2027 r., a jej następcą od 7 lutego zostanie Pablo Hernández de Cos. BoE, Norges Bank i CNB nie zmieniły stóp.","why":"Polska inflacja HICP to 3,7%, więc decyzja EBC zwiększa presję na RPP.","important":true,"sources":[{"name":"Strefa Inwestorów","url":"https://strefainwestorow.pl/wiadomosci/20261217/skrot-wiadomosci-czwartek-17-grudnia-2100"}]},
+   {"title":"Paliwa tanieją: Pb95 5,87 zł, ON 6,82 zł","lead":"Nowe średnie ceny obowiązują od 18 grudnia.","body":"Olej napędowy potaniał w Polsce o 4,9% tydzień do tygodnia, a benzyna o 1,9%. Pb98 kosztuje 6,50 zł/l.","why":"Tańsze tankowanie przy codziennych dojazdach autem.","important":false,"sources":[{"name":"Strefa Inwestorów","url":"https://strefainwestorow.pl/wiadomosci/20261217/skrot-wiadomosci-czwartek-17-grudnia-2100"},{"name":"TVN24 Biznes","url":"https://tvn24.pl/biznes/pieniadze/ceny-paliw-nowe-stawki-w-piatek-18-grudnia-2026-benzyna-pb95-pb98-i-diesel-on-st9392606"}]},
+   {"title":"Grupa Kęty: 700 mln zł zysku w 2027 r.","lead":"Spółka z sąsiedztwa Bielska prognozuje 1,18 mld zł EBITDA i 425 mln zł inwestycji.","body":"Przejęcie Metry może zostać sfinalizowane w styczniu.","why":"To duży lokalny pracodawca w regionie.","important":false,"sources":[{"name":"Strefa Inwestorów","url":"https://strefainwestorow.pl/wiadomosci/20261217/skrot-wiadomosci-czwartek-17-grudnia-2100"}]}
+  ]},
+  {"id":"technologia","name":"Technologia","items":[
+   {"title":"Prawie połowa Europejczyków używa generatywnej AI","lead":"Według Eurostatu w 2026 r. korzystało z niej 47,9% mieszkańców UE w wieku 16–74 lata, wobec 32,7% rok wcześniej.","body":"GUS podaje, że 96,6% polskich gospodarstw domowych ma internet, a 72,9% osób robiło zakupy online.","why":"Rynek narzędzi AI szybko się upowszechnia, co dotyczy też Twojej pracy.","important":false,"sources":[{"name":"Strefa Inwestorów","url":"https://strefainwestorow.pl/wiadomosci/20261217/skrot-wiadomosci-czwartek-17-grudnia-2100"}]},
+   {"title":"Google płaci 1 mld USD w ugodzie z FTC","lead":"Ugoda dotyczy funkcji AI dostępnych dla dzieci.","body":"To kolejna duża ugoda regulacyjna Google w tym roku.","why":"Regulacje AI zaczynają dotyczyć konkretnych produktów.","important":false,"sources":[{"name":"Strefa Inwestorów","url":"https://strefainwestorow.pl/wiadomosci/20261217/skrot-wiadomosci-czwartek-17-grudnia-2100"}]},
+   {"title":"Mistral 5 Nano i Flash: nowe otwarte modele","lead":"Modele MoE z 7B i 24B aktywnych parametrów, opracowane z NVIDIA.","body":"Flash kosztuje 0,21 USD za milion tokenów wejściowych, a Nano 0,105 USD. Licencja oparta na MIT jest darmowa poza bardzo dużymi przychodami.","why":"To europejska, tania alternatywa do integracji LLM w aplikacjach .NET.","important":true,"sources":[{"name":"Mistral AI","url":"https://mistral.ai/news/mistral-5/"}]}
+  ]},
+  {"id":"nauka","name":"Nauka","items":[
+   {"title":"Gaia odkryła 23 czarne dziury i tysiące kandydatów na planety","lead":"Polscy badacze mieli kluczowy udział w analizie danych misji ESA.","body":"Nowy katalog Gai zawiera 23 nieznane wcześniej czarne dziury i tysiące potencjalnych egzoplanet.","why":"To ciekawy przykład analizy ogromnych zbiorów danych.","important":true,"sources":[{"name":"Science in Poland","url":"https://scienceinpoland.pl/en/news/news%2C116211%2Ccosmic-goldmine-gaia-uncovers-23-black-holes-and-thousands-potential-alien-worlds"}]},
+   {"title":"Nadprzewodnictwo w wodorkach potwierdzone blisko 0°C","lead":"Instytut Maxa Plancka potwierdził nadprzewodnictwo w wodorkach pod wysokim ciśnieniem przy temperaturze bliskiej zamarzania wody.","body":"To ważny krok w stronę nadprzewodników działających w zwykłych temperaturach, choć potrzebne są ekstremalne ciśnienia.","why":"Przełom w fizyce materiałów, szeroko dyskutowany na HN.","important":false,"sources":[{"name":"MPI Chemistry","url":"https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides"}]},
+   {"title":"Tylko 450 legionistów słyszało dowódcę","lead":"Badanie obozu w Novae podważa scenę z filmu „Gladiator”.","body":"Analiza akustyczna wskazuje, że komendy przekazywane głosem docierały jedynie do ok. 450 żołnierzy.","why":"Lekka ciekawostka z polskich badań.","important":false,"sources":[{"name":"Science in Poland","url":"https://scienceinpoland.pl/en/news/news%2C116266%2Cgladiator-got-it-wrong-only-450-roman-legionaries-could-hear-their-commander"}]}
+  ]},
+  {"id":"hackernews","name":"Hacker News","items":[
+   {"title":"Mistral 5 Nano i Flash","lead":"Nowa rodzina otwartych modeli Mistrala w wersji preview.","body":"(Mistral 5 Nano and Flash) Nano ma 95B parametrów i 7B aktywnych, Flash 422B i 24B aktywnych. Ceny API zaczynają się od 0,105 USD za milion tokenów.","why":"Tanie modele z otwartymi wagami można hostować samemu.","important":true,"meta":"▲ 934 · 253 komentarzy","sources":[{"name":"artykuł","url":"https://mistral.ai/news/mistral-5/"},{"name":"dyskusja HN","url":"https://news.ycombinator.com/item?id=50940325"}]},
+   {"title":"OpenCode porzuca Electron na rzecz Rune","lead":"Desktop i wersja webowa działają teraz na Rune z Rustem, bez Chromium.","body":"(Goodbye Electron: Native desktop and web on Rune) Autorzy podają do 100× szybsze działanie, ok. 40 MB zużycia i instalatory mniejsze o 40%.","why":"Kolejny przykład odejścia od Electrona, ważny przy wyborze stosu dla aplikacji desktopowych.","important":false,"meta":"▲ 800 · 465 komentarzy","sources":[{"name":"artykuł","url":"https://opencode.ai/changelog/v2.6.0"},{"name":"dyskusja HN","url":"https://news.ycombinator.com/item?id=50936753"}]},
+   {"title":"Autouzupełnianie 1Password ujawniało dane stronom","lead":"Strona mogła odczytać imię, e-mail i fragmenty numeru karty, mierząc wysokość menu autofill.","body":"(1Password autofill leaked name, email and partial card numbers) Wyciek imion i kart załatano w wersjach 8.12.50.20 i 8.12.48.25. E-maile nadal wyciekają przy domyślnych ustawieniach, dlatego warto wyłączyć „Show emails and usernames in autofill suggestions”.","why":"Jeśli używasz 1Password, zaktualizuj go i zmień to ustawienie.","important":true,"meta":"▲ 314 · 150 komentarzy","sources":[{"name":"artykuł","url":"https://www.terra.security/blog/1leak-1password-autofill-leak"},{"name":"dyskusja HN","url":"https://news.ycombinator.com/item?id=50939439"}]},
+   {"title":"Keycloak: obejście uwierzytelniania i przejęcie konta","lead":"Nowa krytyczna podatność w popularnym serwerze tożsamości.","body":"(Keycloak authentication bypass/account takeover vulnerability, CVE-2026-127227) Szczegóły znajdziesz w NVD.","why":"Jeśli Twoje API w .NET używa Keycloaka jako IdP, sprawdź wersję i zaktualizuj.","important":false,"meta":"▲ 264 · 63 komentarzy","sources":[{"name":"artykuł","url":"https://nvd.nist.gov/vuln/detail/cve-2026-127227"},{"name":"dyskusja HN","url":"https://news.ycombinator.com/item?id=50942394"}]},
+   {"title":"Google wymusza logowanie po 30 wynikach wyszukiwania","lead":"Bez zalogowania wyszukiwarka pokazuje tylko 30 wyników.","body":"(Google Search now forcing login after 30 results) Zmianę opisał Search Engine Roundtable.","why":"Dotyczy scraperów i narzędzi korzystających z wyników Google.","important":false,"meta":"▲ 361 · 209 komentarzy","sources":[{"name":"artykuł","url":"https://www.seroundtable.com/google-search-login-30-results-42783.html"},{"name":"dyskusja HN","url":"https://news.ycombinator.com/item?id=50928360"}]},
+   {"title":"Wydano Go 1.28 RC","lead":"Kandydat do wydania kolejnej wersji Go.","body":"(Go 1.28 Release Candidate is released) Lista zmian jest w notach wydania.","why":"Warto śledzić konkurencyjny ekosystem backendowy.","important":false,"meta":"▲ 167 · 70 komentarzy","sources":[{"name":"artykuł","url":"https://go.dev/doc/go1.28"},{"name":"dyskusja HN","url":"https://news.ycombinator.com/item?id=50938897"}]},
+   {"title":"Ask HN: Google wyłączył firmie pocztę rozliczeniową","lead":"Firma straciła bez ostrzeżenia skrzynkę używaną do rozliczeń.","body":"(Ask HN: Google disabled my company's billing mail out of the blue) Dyskusja dotyczy uzależnienia od jednego dostawcy.","why":"Przypomnienie, żeby krytyczna infrastruktura nie zależała od jednego konta.","important":false,"meta":"▲ 625 · 235 komentarzy","sources":[{"name":"dyskusja HN","url":"https://news.ycombinator.com/item?id=50936177"}]}
+  ]}
  ]
 }
