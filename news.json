@@ -1,105 +1,81 @@
 {
- "edition": "2026-12-20",
- "generated": "2026-12-20T07:05:00+01:00",
+ "edition": "2026-12-21",
+ "generated": "2026-12-21T06:55:00+01:00",
  "demo": false,
  "summary": [
-  "Halny nie odpuszcza: IMGW utrzymuje ostrzeżenie 2. stopnia przed wiatrem do 90 km/h dla Bielska i powiatu bielskiego aż do północy; w nocy z piątku na sobotę strażacy mieli ok. 50 wyjazdów do drzew i zerwanych linii.",
-  "Nad ranem na ul. Partyzantów policja zakończyła pościg za Skodą blokadą z radiowozu.",
-  "Bielszczanin Kacper Tomasiak stanął na podium Pucharu Świata w Engelbergu – pierwsze polskie podium od marca 2025.",
-  "Według „NYT” za wybuchami w fabryce materiałów wybuchowych pod Belgradem (16 ofiar) stoi rosyjskie GRU.",
-  "W tech: 1Password wycofuje firmowe Linuksy po włamaniu przez fałszywą rekrutację, a KE nałożyła na TikTok rekordową karę 1,91 mld euro."
+  "Bielsko-Biała ma budżet na 2027 r.: 740 mln zł na inwestycje, dług ma sięgnąć 821 mln zł.",
+  "Tragiczny finał poszukiwań 25-latka z Buczkowic – ciało znaleziono w rejonie Nadmesznej.",
+  "Cały dzień deszczowo, 7–9°C i do ok. 10 mm opadu; na trasie Bystra→Bielsko brak zgłoszonych utrudnień, ale jezdnie mokre.",
+  "Ukraina potwierdziła atak dronów na Most Krymski – ruch pociągów wstrzymany.",
+  "W IT burza wokół Anthropic: na HN rekordowo popularny projekt blokujący ruch firmy na stronach."
  ],
  "weather": {
   "place": "Bystra / Bielsko-Biała",
   "now": {
    "temp": 9,
-   "feels": 3,
-   "desc": "pochmurno, silny wiatr halny",
-   "icon": "cloud"
+   "feels": 7,
+   "desc": "deszcz, pochmurno",
+   "icon": "rain"
   },
-  "max": 13,
-  "min": 7,
-  "wind": "S 30 km/h, porywy do 90 km/h",
-  "precip": "0%",
+  "max": 9,
+  "min": 6,
+  "wind": "S/SW 11–14 km/h, porywy do ok. 38 km/h",
+  "precip": "ok. 90% (9–10 mm)",
   "hourly": [
    {
     "h": "06",
-    "t": 7,
-    "p": 0
+    "t": 9,
+    "p": 0.2
    },
    {
     "h": "08",
-    "t": 8,
-    "p": 0
+    "t": 9,
+    "p": 0.6
    },
    {
     "h": "10",
-    "t": 11,
-    "p": 0
+    "t": 9,
+    "p": 0.5
    },
    {
     "h": "12",
-    "t": 12,
-    "p": 0
+    "t": 9,
+    "p": 0.6
    },
    {
     "h": "14",
-    "t": 12,
-    "p": 0
+    "t": 9,
+    "p": 0.7
    },
    {
     "h": "16",
-    "t": 11,
-    "p": 0
+    "t": 8,
+    "p": 0.7
    },
    {
     "h": "18",
-    "t": 11,
-    "p": 0
+    "t": 7,
+    "p": 0.7
    },
    {
     "h": "20",
-    "t": 11,
-    "p": 0
+    "t": 7,
+    "p": 0.8
    },
    {
     "h": "22",
-    "t": 11,
-    "p": 0
+    "t": 7,
+    "p": 0.6
    }
   ],
-  "mountains": "Skrzyczne: ok. 3°C o 6:45, wiatr SW 23 km/h w porywach 43 km/h; na szczytach prognozowane porywy do 110–120 km/h – szlaki niebezpieczne.",
-  "warnings": [
-   {
-    "level": 2,
-    "text": "IMGW: silny wiatr z południa 35–50 km/h, w porywach do 90 km/h – powiaty bielski, cieszyński, żywiecki i Bielsko-Biała, do 21.12 00:00."
-   }
-  ],
-  "tip": "Wiosenne 13°C, ale halny – nie parkuj pod drzewami i uważaj na gałęzie na DW942; w góry dziś raczej nie, a od jutra wraca deszcz."
+  "mountains": "Skrzyczne (pomiar 6:45): 4°C, wiatr SW 11 km/h, porywy 22 km/h; w Szczyrku 4–6°C i deszcz. Na najwyższych szczytach porywy mogą sięgać 70–100 km/h.",
+  "warnings": [],
+  "tip": "Weź parasol i wyjedź kilka minut wcześniej – pada cały dzień, a mokre liście na DW942 wydłużają hamowanie."
  },
  "roads": {
-  "status": "uwaga",
-  "summary": "Na trasie Bystra→Bielsko (DW942) nie znaleziono zgłoszonych wypadków ani zamknięć, ale przy porywach do 90 km/h możliwe są powalone drzewa i gałęzie na jezdni. W Bielsku nad ranem zakończył się pościg policyjny na ul. Partyzantów.",
-  "alerts": [
-   {
-    "place": "dw942",
-    "road": "DW942",
-    "severity": "mid",
-    "title": "Halny – ryzyko drzew na drodze",
-    "detail": "Ostrzeżenie IMGW 2. stopnia do północy; w nocy z piątku na sobotę ok. 50 interwencji straży przy drzewach i liniach energetycznych w regionie.",
-    "source": "bielsko.biala.pl",
-    "url": "https://bielsko.biala.pl/aktualnosci/63201/drzewa-na-drogach-i-zerwane-linie-pol-setki-wyjazdow-strazakow-i-tysiac-osob-bez-pradu-foto"
-   },
-   {
-    "place": "centrum",
-    "road": "inna",
-    "severity": "low",
-    "title": "Pościg policyjny na ul. Partyzantów",
-    "detail": "Kierowca Skody uciekał przed kontrolą, jechał na czerwonym; zatrzymany blokadą z radiowozu nad ranem 20.12.",
-    "source": "bielsko.biala.pl",
-    "url": "https://bielsko.biala.pl/nasygnale/aktualnosci/63209/z-ostatniej-chwili-policyjny-poscig-za-samochodem-kierujacy-autem-pijany-i-poszukiwany-foto"
-   }
-  ]
+  "status": "ok",
+  "summary": "Na trasie Bystra→Bielsko (DW942) nie znaleziono zgłoszonych utrudnień ani wypadków. Uwaga na mokrą nawierzchnię i słabszą widoczność w deszczu.",
+  "alerts": []
  },
  "sections": [
   {
@@ -107,88 +83,67 @@
    "name": "Bielsko-Biała i okolice",
    "items": [
     {
-     "title": "Halny: szkody usunięte, ale alarm 2. stopnia trwa do północy",
-     "lead": "Po nocnej wichurze energetycy przywrócili prąd m.in. w Komorowicach i Kamienicy, ale IMGW podniosło ostrzeżenie do 2. stopnia.",
-     "body": "W nocy z piątku na sobotę drzewa spadały na drogi i zrywały linie – strażacy wyjeżdżali ok. 50 razy, bez prądu było ok. tysiąca osób. Wiatr z południa ma osiągać średnio 35–50 km/h, w porywach ponad 90 km/h, najmocniej w pierwszej połowie niedzieli.",
-     "why": "Bystra leży na trasie halnego – sprawdź, czy nic nie wisi nad autem i podjazdem.",
+     "title": "Budżet miasta na 2027 przyjęty",
+     "lead": "Rada Miejska uchwaliła budżet z 740 mln zł na inwestycje.",
+     "body": "Plan zakłada duże wydatki inwestycyjne, a zadłużenie miasta ma wzrosnąć do 821 mln zł.",
+     "why": "Inwestycje drogowe i komunikacyjne w mieście wpłyną na Twoje codzienne dojazdy.",
      "important": true,
      "sources": [
       {
-       "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63205/szkody-po-halnym-usuniete-ale-to-jeszcze-nie-koniec-wydali-alert-drugiego-stopnia-dla-calego-regionu"
-      },
-      {
-       "name": "Tylko Śląsk",
-       "url": "https://tylkoslask.pl/pogoda-bielsko-biala-cieszyn-20-12-2026-prognoza-dla-podbeskidzia-i-beskidow"
+       "name": "bielsko.info",
+       "url": "https://www.bielsko.info/wiadomosci/50133-bielsko-biala-przyjelo-budzet-na-2027-rok-na-inwestycje-740-mln-zl-dlug-ma-siegnac-821-mln-zl-bielsko-biala"
       }
      ]
     },
     {
-     "title": "Kacper Tomasiak na podium Pucharu Świata",
-     "lead": "19-letni skoczek z Bielska-Białej zajął 3. miejsce w Engelbergu.",
-     "body": "To jego pierwsze podium w Pucharze Świata i pierwsze polskie podium od marca 2025 r. Oddał dwa bardzo dobre skoki.",
-     "why": "Lokalny sukces sportowy – dziś kolejny konkurs w Engelbergu.",
+     "title": "Tragiczny finał poszukiwań 25-latka z Buczkowic",
+     "lead": "Ciało poszukiwanego mężczyzny znaleziono w rejonie Nadmesznej.",
+     "body": "Trwały poszukiwania 25-letniego mieszkańca Buczkowic; zakończyły się odnalezieniem ciała w Beskidzie Małym.",
+     "why": "Sprawa z sąsiedniej gminy, blisko Bystrej.",
      "important": true,
      "sources": [
       {
-       "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63207/kacper-tomasiak-na-podium-w-konkursie-pucharu-swiata-dwa-kapitalne-skoki-i-zyciowy-sukces-bielszczanina"
-      },
-      {
-       "name": "TVN24",
-       "url": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-20-grudnia-2026-roku-st9397215"
+       "name": "bielsko.info",
+       "url": "https://www.bielsko.info/wiadomosci/50134-tragiczny-final-poszukiwan-25-latka-z-buczkowic-cialo-znaleziono-w-rejonie-nadmesznej-bielsko-biala"
       }
      ]
     },
     {
-     "title": "Pościg na Partyzantów zakończony blokadą",
-     "lead": "Kierowca Skody nie zatrzymał się do kontroli i uciekał ulicami Bielska.",
-     "body": "Jechał całą szerokością jezdni i na czerwonym świetle; zatrzymał się dopiero przed radiowozem ustawionym w poprzek drogi. Portal zapowiada, że kierowca był pijany i poszukiwany – szczegóły mają być podane.",
-     "why": "Zdarzenie nad ranem w centrum, bez dalszych utrudnień.",
-     "important": false,
-     "sources": [
-      {
-       "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/nasygnale/aktualnosci/63209/z-ostatniej-chwili-policyjny-poscig-za-samochodem-kierujacy-autem-pijany-i-poszukiwany-foto"
-      }
-     ]
-    },
-    {
-     "title": "MZK w święta rzadziej, w Wigilię krócej",
-     "lead": "Bielska komunikacja miejska ogłosiła świąteczny rozkład.",
-     "body": "W okresie świąt autobusy pojadą rzadziej, a w Wigilię i Boże Narodzenie kursy skończą się wcześniej.",
-     "why": "Przydatne, jeśli w święta zostawisz auto.",
-     "important": false,
-     "sources": [
-      {
-       "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63203/w-swieta-rzadziej-w-wigilie-i-boze-narodzenie-krocej-tak-pojedzie-mzk-w-okresie-swiatecznym"
-      }
-     ]
-    },
-    {
-     "title": "Bielski park handlowy znów zmienia właściciela",
-     "lead": "Kolejna zmiana właściciela centrum handlowego w mieście.",
-     "body": "W tle transakcji jest izraelsko-amerykański beneficjent i wysoka hipoteka na nieruchomości.",
-     "why": "Lokalny rynek nieruchomości komercyjnych.",
-     "important": false,
-     "sources": [
-      {
-       "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63200/bielski-park-handlowy-znow-zmienia-wlasciciela-w-tle-izraelsko-amerykanski-beneficjent-i-potezna-hipoteka"
-      }
-     ]
-    },
-    {
-     "title": "Hałcnów chce autobusu do Wapienicy",
-     "lead": "Mieszkańcy skarżą się, że dojazd do pracy zajmuje nawet dwie godziny.",
-     "body": "Proszą o bezpośrednią linię łączącą Hałcnów z Wapienicą.",
-     "why": "Temat komunikacji publicznej w mieście.",
+     "title": "Radny chce zmian w sygnalizacji",
+     "lead": "„Pół godziny w korku, pół minuty zielonego” – radny domaga się zmian na bielskich skrzyżowaniach.",
+     "body": "Chodzi o długość cykli świateł na zakorkowanych skrzyżowaniach miasta.",
+     "why": "Lepsza sygnalizacja to krótszy dojazd do pracy.",
      "important": false,
      "sources": [
       {
        "name": "bielsko.info",
-       "url": "https://www.bielsko.info/wiadomosci/50109-nawet-dwie-godziny-do-pracy-mieszkancy-halcnowa-chca-autobusu-do-wapienicy-bielsko-biala"
+       "url": "https://www.bielsko.info/wiadomosci/50111-pol-godziny-w-korku-pol-minuty-zielonego-radny-chce-zmian-na-bielskich-skrzyzowaniach-bielsko-biala"
+      }
+     ]
+    },
+    {
+     "title": "Nieletni podejrzani o ataki DDoS",
+     "lead": "Policja ustaliła dwóch nieletnich odpowiedzialnych za ataki DDoS na hosting i serwer gier.",
+     "body": "Sprawa dotyczy ataków na lokalną infrastrukturę hostingową.",
+     "why": "Lokalny przykład, że DDoS to realne zagrożenie także dla małych usług.",
+     "important": false,
+     "sources": [
+      {
+       "name": "bielsko.info",
+       "url": "https://www.bielsko.info/wiadomosci/50091-ataki-ddos-na-hosting-i-serwer-gier-policja-ustalila-dwoch-nieletnich-bielsko-biala"
+      }
+     ]
+    },
+    {
+     "title": "Góralska Pasterka w Straconce",
+     "lead": "24 grudnia odbędzie się XIV Góralska Pasterka w Straconce.",
+     "body": "Nabożeństwo ma tradycyjną, góralską oprawę.",
+     "why": "Pomysł na Wigilię blisko domu.",
+     "important": false,
+     "sources": [
+      {
+       "name": "bielsko.info",
+       "url": "https://www.bielsko.info/wiadomosci/50140-xiv-goralska-pasterka-w-straconce-wyjatkowe-nabozenstwo-w-nietuzinkowej-oprawie-bielsko-biala"
       }
      ]
     }
@@ -199,71 +154,67 @@
    "name": "Polska",
    "items": [
     {
-     "title": "„Superwizjer”: ułaskawienie za wpłatę na fundację Marty Nawrockiej?",
-     "lead": "Skazanemu miano proponować ułaskawienie w zamian za wpłatę na fundację żony prezydenta.",
-     "body": "Mężczyzna zgłosił sprawę prokuraturze, a reporter Bertold Kittel dotarł do nagrań z listopada 2025. Kancelaria Prezydenta zaprzecza, by prezydent, jego żona lub urzędnicy mieli z tym związek.",
-     "why": "Sprawa może mocno wpłynąć na scenę polityczną w najbliższych tygodniach.",
+     "title": "„Superwizjer”: pieniądze za ułaskawienia?",
+     "lead": "Skazany twierdzi, że oferowano mu załatwienie ułaskawienia za 30–40 tys. zł wpłacone na fundację Pierwszej Damy.",
+     "body": "Prezydent Nawrocki i szef KPRP Bogucki zaprzeczają; sprawę bada Prokuratura Krajowa.",
+     "why": "Może to być jeden z głównych tematów politycznych przed świętami.",
      "important": true,
      "sources": [
       {
        "name": "TVN24",
-       "url": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-20-grudnia-2026-roku-st9397215"
+       "url": "https://tvn24.pl/polska/pieniadze-za-ulaskawienia-prezydent-i-jego-ministrowie-komentuja-ustalenia-st9397209"
       }
      ]
     },
     {
-     "title": "Awaria e-recept w całym kraju",
-     "lead": "Platforma Centrum e-Zdrowia nie działała w sobotę ok. dwóch godzin.",
-     "body": "Wiceminister cyfryzacji Dariusz Standerski zapewnił, że nie był to cyberatak.",
-     "why": "Przypomnienie o kruchości krytycznych systemów publicznych.",
+     "title": "Spór kancelarii prezydenta z ABW",
+     "lead": "Bogucki twierdzi, że ABW nie odpowiedziała na jego 9 pytań.",
+     "body": "Rzecznik koordynatora służb mówi, że odpowiedzi wysłano 18 grudnia.",
+     "why": "Kolejny front sporu Pałacu z rządem.",
      "important": false,
      "sources": [
       {
-       "name": "TVN24",
-       "url": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-20-grudnia-2026-roku-st9397215"
-      }
-     ]
-    },
-    {
-     "title": "Tusk podziękował policjantom z Krakowa",
-     "lead": "Premier spotkał się z funkcjonariuszami, którzy powstrzymali zamachowca.",
-     "body": "Na Wieczorze Kolęd w Krakowie podziękował Jakubowi Kulikowi i Arturowi Morańskiemu; minutą ciszy uczczono sześć ofiar zamachu.",
-     "why": "Ciąg dalszy tragedii, o której mówi cała Polska.",
-     "important": false,
-     "sources": [
-      {
-       "name": "TVN24",
-       "url": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-20-grudnia-2026-roku-st9397215"
-      },
-      {
-       "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63206/bohaterscy-policjanci-przy-jednym-stole-z-donaldem-tuskiem-daliscie-milionom-ludzi-nadzieje-foto"
-      }
-     ]
-    },
-    {
-     "title": "Sejm przyjął większość poprawek Senatu do budżetu 2027",
-     "lead": "Budżet na 2027 r. jest bliżej podpisu prezydenta.",
-     "body": "Sejm przyjął 15 z 19 poprawek Senatu. Równolegle prokurator generalny Żurek skierował do TK wniosek ws. Prawa o prokuraturze, a Konfederacja apeluje o weto do noweli Kodeksu wyborczego.",
-     "why": "Budżet przesądza o podatkach i wydatkach w przyszłym roku.",
-     "important": false,
-     "sources": [
-      {
-       "name": "Strefa Inwestorów",
-       "url": "https://strefainwestorow.pl/wiadomosci/20261218/skrot-wiadomosci-piatek-18-grudnia-2100"
+       "name": "TVN24 – pięć rzeczy",
+       "url": "https://tvn24.pl/swiat/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-21-grudnia-2026-roku-st9398174"
       }
      ]
     },
     {
      "title": "Owsiak rezygnuje z kierowania WOŚP",
-     "lead": "Jerzy Owsiak ogłosił, że przestaje kierować fundacją.",
-     "body": "Informację podano w piątkowym skrócie wiadomości; szczegóły następstwa nie zostały podane.",
-     "why": "Koniec epoki największej akcji charytatywnej w Polsce.",
+     "lead": "Jerzy Owsiak ogłosił, że przestaje kierować Orkiestrą po fali hejtu.",
+     "body": "Zapewnił, że fundacja będzie działać dalej.",
+     "why": "Zmiana w jednej z najważniejszych organizacji charytatywnych w kraju.",
+     "important": true,
+     "sources": [
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/polska/zbigniew-holdys-wyslal-wiadomosc-do-jerzego-owsiaka-po-jego-decyzji-przeczytal-ja-na-antenie-tvn24-st9397158"
+      }
+     ]
+    },
+    {
+     "title": "Sikorski o Nawrockim na G20",
+     "lead": "Szef MSZ ocenił, że prezydent trzymał się wytycznych resortu.",
+     "body": "Doradził mu jednak, by mówił „coś ciekawego”, aby być zauważonym.",
+     "why": "Napięcia w polityce zagranicznej między rządem a prezydentem.",
      "important": false,
      "sources": [
       {
-       "name": "Strefa Inwestorów",
-       "url": "https://strefainwestorow.pl/wiadomosci/20261218/skrot-wiadomosci-piatek-18-grudnia-2100"
+       "name": "TVN24 – pięć rzeczy",
+       "url": "https://tvn24.pl/swiat/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-21-grudnia-2026-roku-st9398174"
+      }
+     ]
+    },
+    {
+     "title": "Święta raczej bez śniegu",
+     "lead": "Prognozy na Boże Narodzenie: od 4 do 9°C.",
+     "body": "Lekkie ochłodzenie, do ok. 0°C na wschodzie, ma przyjść na przełomie roku.",
+     "why": "W Beskidach na niższych wysokościach śniegu raczej nie będzie.",
+     "important": false,
+     "sources": [
+      {
+       "name": "TVN24 – pięć rzeczy",
+       "url": "https://tvn24.pl/swiat/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-21-grudnia-2026-roku-st9398174"
       }
      ]
     }
@@ -274,10 +225,23 @@
    "name": "Świat",
    "items": [
     {
-     "title": "NYT: za wybuchami w Serbii stoi rosyjskie GRU",
-     "lead": "Amerykański wywiad wskazuje Rosję jako sprawcę eksplozji w fabryce w Bariczu.",
-     "body": "W pożarze i wybuchach w fabryce materiałów wybuchowych pod Belgradem zginęło 16 osób, ponad 1700 zostało rannych.",
-     "why": "Kolejny sygnał rosyjskiej wojny hybrydowej w Europie.",
+     "title": "Atak na Most Krymski",
+     "lead": "Ukraina potwierdziła atak dronów na Most Krymski.",
+     "body": "Według Kijowa uszkodzono łuk, podporę i tor kolejowy; ruch pociągów wstrzymano. Most był już zamknięty dla aut od listopada.",
+     "why": "Istotny cios w logistykę Rosji na Krymie.",
+     "important": true,
+     "sources": [
+      {
+       "name": "TVN24 – pięć rzeczy",
+       "url": "https://tvn24.pl/swiat/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-21-grudnia-2026-roku-st9398174"
+      }
+     ]
+    },
+    {
+     "title": "NYT: za wybuchami w Serbii stoi GRU",
+     "lead": "Wywiad USA ocenia, że rosyjski GRU odpowiada za eksplozje w zakładach w Bariczu.",
+     "body": "12 grudnia zginęło 16 osób, ponad 1700 zostało rannych; oficjalna przyczyna wciąż nieznana.",
+     "why": "Kolejny sygnał rosyjskiej kampanii sabotażu w Europie.",
      "important": true,
      "sources": [
       {
@@ -287,62 +251,28 @@
      ]
     },
     {
-     "title": "Zełenski i Trump o przedłużeniu rozejmu świątecznego",
-     "lead": "Rozmowy dotyczą także objęcia rozejmem Morza Czarnego.",
-     "body": "UE otworzyła jednocześnie dwa ostatnie bloki negocjacji akcesyjnych z Ukrainą i Mołdawią. Dyplomaci ostrzegają jednak Zełenskiego przed skutkami jego obecnej postawy.",
-     "why": "Od rozejmu zależy sytuacja bezpieczeństwa w regionie.",
-     "important": true,
+     "title": "Trump o „gwałtownej zmianie” na Kubie",
+     "lead": "Trump zapowiedział, że na Kubie w ciągu dwóch lat może dojść do czegoś „gwałtownego i pozytywnego”.",
+     "body": "Prezydent Kuby ostrzegł, że wyspa stanie się „piekłem” dla najeźdźcy. CNN pisze o planowaniu ewentualnej operacji.",
+     "why": "Rośnie napięcie na linii USA–Kuba.",
+     "important": false,
      "sources": [
       {
-       "name": "Strefa Inwestorów",
-       "url": "https://strefainwestorow.pl/wiadomosci/20261218/skrot-wiadomosci-piatek-18-grudnia-2100"
-      },
-      {
-       "name": "TVN24",
-       "url": "https://tvn24.pl/swiat/ukraina-ostrzezenie-dla-zelenskiego-moze-zagrozic-przyszlosci-st9396934"
+       "name": "TVN24 – pięć rzeczy",
+       "url": "https://tvn24.pl/swiat/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-21-grudnia-2026-roku-st9398174"
       }
      ]
     },
     {
-     "title": "Iran zaatakował co najmniej osiem tankowców",
-     "lead": "To największa fala ataków od lutego, według Reutersa.",
-     "body": "Ataki w ciągu doby podbijają ceny ropy.",
-     "why": "Droższa ropa to potencjalnie droższe paliwo na stacjach.",
-     "important": false,
-     "sources": [
-      {
-       "name": "Strefa Inwestorów",
-       "url": "https://strefainwestorow.pl/wiadomosci/20261218/skrot-wiadomosci-piatek-18-grudnia-2100"
-      }
-     ]
-    },
-    {
-     "title": "Burza Diane uderza w Hiszpanię",
-     "lead": "Fale mogą sięgać nawet 12 metrów.",
-     "body": "Służby ostrzegają przed nietypowo wysokimi falami na wybrzeżu.",
-     "why": "Warto sprawdzić, jeśli planujesz świąteczny wyjazd na południe Europy.",
+     "title": "Starcia w Bangladeszu",
+     "lead": "Zwolennicy byłej premier starli się z policją.",
+     "body": "Są ofiary śmiertelne i kilkudziesięciu rannych.",
+     "why": "Destabilizacja ważnego producenta odzieży.",
      "important": false,
      "sources": [
       {
        "name": "TVN24",
-       "url": "https://tvn24.pl/tvnmeteo/swiat/diane-zblizyla-sie-do-hiszpanii-fale-moga-siegac-12-metrow-st9397084"
-      }
-     ]
-    },
-    {
-     "title": "Senat USA odrzucił weto Trumpa ws. akt Epsteina",
-     "lead": "Akta mają zostać ujawnione.",
-     "body": "Sprawa Epsteina odbija się też w Norwegii, gdzie skasowano policyjne zapisy dotyczące rodziny królewskiej.",
-     "why": "Głośna sprawa polityczna w USA i Europie.",
-     "important": false,
-     "sources": [
-      {
-       "name": "Strefa Inwestorów",
-       "url": "https://strefainwestorow.pl/wiadomosci/20261218/skrot-wiadomosci-piatek-18-grudnia-2100"
-      },
-      {
-       "name": "TVN24",
-       "url": "https://tvn24.pl/swiat/norwegia-na-zadanie-krolowej-mette-marit-skasowano-policyjne-zapisy-dotyczace-rodziny-krolewskiej-w-tle-afera-jeffreya-epsteina-st9396976"
+       "url": "https://tvn24.pl/swiat/bangladesz-starcia-zwolennikow-bylej-premier-z-policja-ofiary-smiertelne-i-wielu-rannych-st9397228"
       }
      ]
     }
@@ -353,10 +283,10 @@
    "name": "Gospodarka",
    "items": [
     {
-     "title": "MFW: Polska powinna ciąć deficyt o 1 pkt proc. PKB rocznie",
-     "lead": "Fundusz widzi ryzyko dla złotego i sugeruje lekkie zacieśnienie polityki.",
-     "body": "Szef misji Geoff Gottlieb mówi o celu inflacyjnym 2,5% lub niżej; rezerwy walutowe uznano za wystarczające. PKO BP prognozuje dwie obniżki stóp NBP w 2027 r. do 3,25%.",
-     "why": "Kierunek stóp procentowych przekłada się na raty kredytów.",
+     "title": "MFW: Polska musi ciąć deficyt",
+     "lead": "Fundusz zaleca obniżanie deficytu o ok. 1 pkt proc. PKB rocznie.",
+     "body": "MFW nie martwi się kursem złotego, uważa rezerwy za wystarczające i woli ostrożny ruch stóp zamiast cyklu podwyżek.",
+     "why": "Konsolidacja fiskalna może oznaczać wyższe podatki lub cięcia wydatków.",
      "important": true,
      "sources": [
       {
@@ -366,16 +296,12 @@
      ]
     },
     {
-     "title": "URE: prąd w 2027 r. minimalnie tańszy",
-     "lead": "Cena dla gospodarstw domowych ma wynieść ok. 495 zł/MWh netto.",
-     "body": "Urząd zatwierdził taryfy; większość odbiorców zapłaci symbolicznie mniej.",
-     "why": "Rachunki za prąd bez większych zmian.",
-     "important": false,
+     "title": "Ceny paliw na początek świątecznego tygodnia",
+     "lead": "Maksymalne ceny: Pb95 5,88 zł, ON 6,85 zł.",
+     "body": "Analitycy nie wykluczają podwyżek w tygodniu świątecznym.",
+     "why": "Warto zatankować na początku tygodnia.",
+     "important": true,
      "sources": [
-      {
-       "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63202/ure-zatwierdzil-taryfy-za-prad-na-przyszly-rok-wiekszosc-odbiorcow-ma-zaplacic-symbolicznie-mniej"
-      },
       {
        "name": "Strefa Inwestorów",
        "url": "https://strefainwestorow.pl/wiadomosci/20261218/skrot-wiadomosci-piatek-18-grudnia-2100"
@@ -383,10 +309,23 @@
      ]
     },
     {
-     "title": "Ceny maksymalne paliw do poniedziałku",
-     "lead": "Pb95 5,88 zł, ON 6,85 zł.",
-     "body": "WIG20 zakończył piątek wzrostem o 0,78% (4041,7 pkt). Bank Japonii podniósł stopę do 1,5% – najwyżej od 1995 r.",
-     "why": "Wiesz, ile maksymalnie zapłacisz za tankowanie.",
+     "title": "Prąd w 2027 nie zdrożeje",
+     "lead": "URE: średnia cena w taryfach 2027 to 495,16 zł/MWh netto.",
+     "body": "Premier zapowiada ceny takie same lub nieco niższe niż w 2026 r.",
+     "why": "Rachunki za prąd powinny pozostać stabilne.",
+     "important": false,
+     "sources": [
+      {
+       "name": "Strefa Inwestorów",
+       "url": "https://strefainwestorow.pl/wiadomosci/20261218/skrot-wiadomosci-piatek-18-grudnia-2100"
+      }
+     ]
+    },
+    {
+     "title": "Bank Japonii podniósł stopy do 1,5%",
+     "lead": "Podwyżka o 25 pb – najwyższy poziom od 1995 r.",
+     "body": "Ruch może wpływać na globalne przepływy kapitału.",
+     "why": "Sygnał zmian na światowych rynkach.",
      "important": false,
      "sources": [
       {
@@ -402,41 +341,45 @@
    "name": "Technologia",
    "items": [
     {
-     "title": "KE: rekordowa kara dla TikToka",
-     "lead": "1,91 mld euro za naruszenie DSA przez uzależniający design.",
-     "body": "Komisja wskazuje, że 15% nieletnich spędza w aplikacji ponad 4 godziny dziennie.",
-     "why": "Precedens dla projektowania aplikacji w UE.",
+     "title": "Fala sprzeciwu wobec Anthropic",
+     "lead": "Na Hacker News najwyżej punktowany jest projekt blokujący ruch Anthropic na stronach.",
+     "body": "Repozytorium generuje reguły nftables i WAF Cloudflare dla sieci i crawlerów Anthropic. CNBC pisze, że firma blokuje użycie Claude do pretreningu nowych modeli AI.",
+     "why": "Dotyczy narzędzi AI, z których korzystasz jako programista.",
      "important": true,
      "sources": [
       {
-       "name": "WorldAttention",
-       "url": "https://worldattention.com/daily-briefing/2026-12-19"
+       "name": "GitHub",
+       "url": "https://github.com/LEXUGE/robotic"
+      },
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
       }
      ]
     },
     {
-     "title": "Nowe modele: Gemini Helium i Meta Muse Glimmer 1.5",
-     "lead": "Google wydał model za 1,5/7,5 USD za mln tokenów; Meta – otwarty model 30 mld parametrów.",
-     "body": "Muse Glimmer 1.5 (Apache 2.0) działa lokalnie na jednym konsumenckim GPU. OpenAI pokazał też GPT-Live-1.2 z rozmową głosową i obrazem z kamery.",
-     "why": "Tańsze i lokalne modele to więcej opcji dla własnych projektów.",
+     "title": "Wyciek tytułów czatów Gemini",
+     "lead": "Badacz otrzymywał na żywo tytuły cudzych czatów Gemini – nawet bez logowania.",
+     "body": "Błąd w mechanizmie subskrypcji (IDOR) Google naprawiło w listopadzie i wypłaciło 31 337 USD nagrody.",
+     "why": "Lekcja o autoryzacji w subskrypcjach real-time.",
      "important": false,
      "sources": [
       {
-       "name": "WorldAttention",
-       "url": "https://worldattention.com/daily-briefing/2026-12-19"
+       "name": "paul.koeck.dev",
+       "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
       }
      ]
     },
     {
-     "title": "USA blokują 47 podmiotów za przemyt chipów",
-     "lead": "Na liście jest m.in. indonezyjska Megaspeed.",
-     "body": "Departament Handlu zarzuca firmom przekierowywanie zaawansowanych półprzewodników i serwerów. Micron ma wyprzedaną całą produkcję HBM na 2027 r.",
-     "why": "Niedobór pamięci HBM utrzyma wysokie ceny sprzętu.",
+     "title": "KSF-M: AI największym ryzykiem dla finansów",
+     "lead": "Komitet Stabilności Finansowej uznał ryzyko ICT związane z zaawansowanymi modelami AI za główne zagrożenie.",
+     "body": "Bufor antycykliczny pozostaje na poziomie 2%.",
+     "why": "Bezpieczeństwo IT w finansach będzie zaostrzane.",
      "important": false,
      "sources": [
       {
-       "name": "WorldAttention",
-       "url": "https://worldattention.com/daily-briefing/2026-12-19"
+       "name": "Strefa Inwestorów",
+       "url": "https://strefainwestorow.pl/wiadomosci/20261218/skrot-wiadomosci-piatek-18-grudnia-2100"
       }
      ]
     }
@@ -447,41 +390,28 @@
    "name": "Nauka",
    "items": [
     {
-     "title": "Gaia: 23 nowe czarne dziury i tysiące kandydatów na egzoplanety",
-     "lead": "Polscy astronomowie mieli kluczowy udział w analizie danych.",
-     "body": "Odkrycia pochodzą z danych misji Gaia Europejskiej Agencji Kosmicznej.",
-     "why": "Polska nauka w czołówce astronomii.",
-     "important": true,
-     "sources": [
-      {
-       "name": "Science in Poland",
-       "url": "https://scienceinpoland.pl/en/news/news%2C116211%2Ccosmic-goldmine-gaia-uncovers-23-black-holes-and-thousands-potential-alien-worlds"
-      }
-     ]
-    },
-    {
-     "title": "Polskie drzewa wydają mniej nasion",
-     "lead": "Zmiany klimatu zaburzają rozmnażanie drzew.",
-     "body": "Badacze obserwują spadek produkcji nasion w polskich lasach.",
-     "why": "Dotyczy też beskidzkich lasów wokół Bystrej.",
-     "important": false,
-     "sources": [
-      {
-       "name": "Science in Poland",
-       "url": "https://scienceinpoland.pl/en/news/news%2C116226%2Cpolands-trees-are-producing-fewer-seeds-climate-change-disrupts-reproduction.html"
-      }
-     ]
-    },
-    {
-     "title": "Mniejsze komputery kwantowe też mogą wygrać z klasycznymi",
-     "lead": "Badanie sugeruje przewagę już przy mniejszej liczbie kubitów.",
-     "body": "Wynik może przyspieszyć praktyczne zastosowania komputerów kwantowych.",
-     "why": "Ważne w kontekście przyszłego bezpieczeństwa kryptografii.",
+     "title": "Mniejsze komputery kwantowe mogą wyprzedzić klasyczne",
+     "lead": "Nowe badanie sugeruje, że przewaga kwantowa jest możliwa przy mniejszej liczbie kubitów.",
+     "body": "Doniesienie Science in Poland.",
+     "why": "Kwantowe obliczenia mogą przyjść szybciej, niż zakładano.",
      "important": false,
      "sources": [
       {
        "name": "Science in Poland",
        "url": "https://scienceinpoland.pl/en/news/news%2C116188%2Csmaller-quantum-computers-could-still-outpace-conventional-machines-study-suggests"
+      }
+     ]
+    },
+    {
+     "title": "Spekulacje o AI łamiącym RSA",
+     "lead": "Eksperci ostrzegają, że alarm wokół rzekomego złamania RSA przez AI obnaża słabości bezpieczeństwa.",
+     "body": "Tekst opisuje obawy o kryptografię nowej generacji.",
+     "why": "Temat kluczowy dla każdego, kto pisze kod z kryptografią.",
+     "important": true,
+     "sources": [
+      {
+       "name": "Science in Poland",
+       "url": "https://scienceinpoland.pl/en/news/news%2C116200%2Cai-encryption-scare-exposes-cracks-next-generation-security-warn-experts.html"
       }
      ]
     }
@@ -492,130 +422,126 @@
    "name": "Hacker News",
    "items": [
     {
-     "title": "1Password wycofuje firmowe Linuksy po włamaniu przez fałszywą rekrutację",
-     "lead": "Programista uruchomił złośliwe „zadanie rekrutacyjne” z oferty z LinkedIn.",
-     "body": "Atakujący przeskoczył przez SSH na firmowy komputer, ukradł token GitHub, pobrał prywatne repo i przez 24 min uruchamiał kod w produkcji, wykradając dane klientów (sejfy nienaruszone). Firma blokuje połączenia przychodzące i zaostrza kontrolę wydań. (1Password to stop using Linux devices after fake job interview led to breach)",
-     "why": "Nigdy nie odpalaj kodu z „zadań rekrutacyjnych” na maszynie z dostępem do pracy.",
+     "title": "Zablokuj ruch Anthropic na swoich stronach",
+     "lead": "Narzędzie do blokowania sieci i crawlerów Anthropic przez nftables lub Cloudflare WAF.",
+     "body": "(Block Anthropic traffic from your websites) Skrypt aktualizuje listy ASN i adresów; gotowe reguły w repo.",
+     "why": "Najgorętszy temat dnia na HN – nastroje deweloperów wobec dostawców AI.",
      "important": true,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+       "url": "https://github.com/LEXUGE/robotic"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50965782"
+       "url": "https://news.ycombinator.com/item?id=50976255"
       }
      ],
-     "meta": "▲ 264 · 243 komentarzy"
+     "meta": "▲ 1412 · 606 komentarzy"
     },
     {
-     "title": "„Anthropic zagrożeniem dla wolności nauki”",
-     "lead": "Najgłośniejszy wątek dnia krytykuje ograniczenia modeli Anthropic.",
-     "body": "Wpis na X wywołał ponad 700 komentarzy; powiązany wątek „Tell HN” opisuje odmowy Opus 5.5 przy kodzie związanym z biologią. (Anthropic is becoming one of the greatest threats to scientific freedom)",
-     "why": "Debata o granicach filtrów bezpieczeństwa w narzędziach AI dla programistów.",
+     "title": "Podgląd na żywo cudzych tytułów czatów Gemini",
+     "lead": "Opis podatności IDOR w Gemini, nagrodzonej 31 337 USD.",
+     "body": "(I got a live feed of everyone's Gemini chat titles) Filtr użytkownika w subskrypcji dało się usunąć.",
+     "why": "Klasyczny błąd autoryzacji – warto sprawdzić własne endpointy SignalR/WebSocket.",
      "important": true,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://twitter.com/mark_k/status/2134189805395120497"
+       "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50965083"
-      },
-      {
-       "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50968353"
+       "url": "https://news.ycombinator.com/item?id=50980867"
       }
      ],
-     "meta": "▲ 2006 · 706 komentarzy"
+     "meta": "▲ 522 · 158 komentarzy"
     },
     {
-     "title": "Licencja MIT + NO CLAUDE",
-     "lead": "Wariant licencji MIT zabraniający użycia kodu przez Claude.",
-     "body": "Projekt the-shop/mitnc dodaje do MIT klauzulę wykluczającą konkretny model AI. (MIT + NO CLAUDE License (MITNC-1.0))",
-     "why": "Ciekawy, choć prawnie dyskusyjny trend w licencjach open source.",
+     "title": "Notatki o architekturze Mistral 5",
+     "lead": "Sebastian Raschka omawia budowę nowego modelu Mistral.",
+     "body": "(Mistral 5 Architecture Notes) Analiza zmian w architekturze LLM.",
+     "why": "Dobre źródło, by rozumieć współczesne LLM-y.",
      "important": false,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://github.com/the-shop/mitnc"
+       "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50966598"
+       "url": "https://news.ycombinator.com/item?id=50952276"
       }
      ],
-     "meta": "▲ 1676 · 407 komentarzy"
+     "meta": "▲ 361 · 47 komentarzy"
     },
     {
-     "title": "„Nie płać stawek API Claude”",
-     "lead": "Autor twierdzi, że API Anthropic jest drogie względem jakości.",
-     "body": "Wg Artificial Analysis Index tylko Fable 5.2 jest na granicy koszt–inteligencja, a modele Claude zużywają więcej tokenów na zadanie; radzi porównać dostawców. (Don't pay Claude API rates)",
-     "why": "Przydatne przy wyborze modelu do własnych projektów .NET.",
+     "title": "3FS – rozproszony system plików od DeepSeek",
+     "lead": "Wysokowydajny rozproszony FS do obciążeń AI.",
+     "body": "(3FS: High Performance Distributed Filesystem) Projekt open source na GitHubie.",
+     "why": "Ciekawe podejście do I/O przy dużych danych.",
      "important": false,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+       "url": "https://github.com/deepseek-ai/3fs"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50971112"
+       "url": "https://news.ycombinator.com/item?id=50979897"
       }
      ],
-     "meta": "▲ 375 · 191 komentarzy"
+     "meta": "▲ 258 · 54 komentarzy"
     },
     {
-     "title": "LinkedIn oszukuje, by sprzedać Premium",
-     "lead": "Użytkownicy opisują wątpliwe praktyki sprzedażowe LinkedIna.",
-     "body": "Wątek „Tell HN” zbiera przykłady mylących komunikatów zachęcających do Premium. (Tell HN: LinkedIn is resorting to fraud to sell premium)",
-     "why": "Warto uważać przy subskrypcjach na LinkedIn.",
-     "important": false,
-     "sources": [
-      {
-       "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50968901"
-      }
-     ],
-     "meta": "▲ 422 · 75 komentarzy"
-    },
-    {
-     "title": "Jak wygląda kod, gdy jesteś niewidomy",
-     "lead": "Programista opisuje pracę z kodem przez czytnik ekranu.",
-     "body": "Tekst pokazuje, jak formatowanie i nazewnictwo wpływają na dostępność kodu. (What code looks like when you're blind)",
-     "why": "Inspiracja do pisania czytelniejszego kodu.",
+     "title": "Błąd w macOS sprzed 17 lat",
+     "lead": "Wpis o błędzie, który przetrwał w macOS 17 lat.",
+     "body": "(A 17 year old macOS bug) Analiza na blogu yossarian.net.",
+     "why": "Przykład, jak długo potrafią żyć błędy w systemach.",
      "important": false,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://quin.fyi/posts/what-code-looks-like.html"
+       "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50965110"
+       "url": "https://news.ycombinator.com/item?id=50979750"
       }
      ],
-     "meta": "▲ 201 · 33 komentarzy"
+     "meta": "▲ 160 · 19 komentarzy"
     },
     {
-     "title": "Prawo nieszczelnych abstrakcji (2002)",
-     "lead": "Klasyczny esej Joela Spolsky'ego wraca na HN.",
-     "body": "Każda nietrywialna abstrakcja w pewnym stopniu przecieka – np. TCP, ORM-y czy SQL. (The law of leaky abstractions)",
-     "why": "Lektura obowiązkowa dla każdego, kto używa EF Core.",
+     "title": "Luxir – wyszukiwarka full-text i wektorowa",
+     "lead": "Open source: wyszukiwanie pełnotekstowe, wektorowe i fasetowe z analityką.",
+     "body": "(Luxir: Open-source, Full-text, vector and faceted search with analytics engine)",
+     "why": "Alternatywa dla Elasticsearch przy projektach z wyszukiwaniem.",
      "important": false,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://www.joelonsoftware.com/2002/11/11/the-law-of-leaky-abstractions/"
+       "url": "https://luxir.org/"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=50908720"
+       "url": "https://news.ycombinator.com/item?id=50979538"
       }
      ],
-     "meta": "▲ 81 · 21 komentarzy"
+     "meta": "▲ 117 · 19 komentarzy"
+    },
+    {
+     "title": "Ask HN: przewidywania na 2027",
+     "lead": "Ogromny wątek z prognozami użytkowników na przyszły rok.",
+     "body": "(Ask HN: What are your predictions for 2027?) Ponad 950 komentarzy.",
+     "why": "Przekrój opinii branży o AI i rynku pracy w IT.",
+     "important": false,
+     "sources": [
+      {
+       "name": "dyskusja HN",
+       "url": "https://news.ycombinator.com/item?id=50977627"
+      }
+     ],
+     "meta": "▲ 406 · 951 komentarzy"
     }
    ]
   }
