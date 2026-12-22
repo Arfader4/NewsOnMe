@@ -19,8 +19,8 @@
   },
   "max": 7,
   "min": 4,
-  "wind": "słaby, ok. 3–10 km/h, porywy do 21 km/h",
-  "precip": "ok. 100% (ok. 8 mm)",
+  "wind": "do 10 km/h",
+  "precip": "~100% (8 mm)",
   "hourly": [
    {
     "h": "06",
