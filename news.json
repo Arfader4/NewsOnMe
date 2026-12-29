@@ -1,103 +1,89 @@
 {
- "edition": "2026-12-28",
- "generated": "2026-12-28T06:50:21+01:00",
+ "edition": "2026-12-29",
+ "generated": "2026-12-29T06:50:35+01:00",
  "demo": false,
  "summary": [
-  "Do 10:00 w Bielsku i powiecie obowiązuje ostrzeżenie przed oblodzeniem, a od południa ma padać deszcz.",
-  "Na trasie Bystra→Bielsko nie znaleziono zgłoszonych wypadków ani blokad, ale rano może być ślisko.",
-  "Dron, który spadł pod Hrubieszowem, miał głowicę bojową. To najpewniej odrzutowy Gierań-5.",
-  "W rosyjskich atakach na Ukrainę zginęło co najmniej 13 osób.",
-  "Jutro rząd ma ogłosić, co dalej z limitem cen paliw po 31 grudnia."
+  "Na trasie Bystra→Bielsko nie znaleziono zgłoszonych utrudnień; w sylwestra zamknięte będą ulice w centrum Bielska.",
+  "Kacper Tomasiak z klubu z Bystrej był drugi w kwalifikacjach w Oberstdorfie. Konkurs dziś o 16:30.",
+  "Rząd ma dziś zdecydować, czy limit cen paliw zostanie po 31 grudnia.",
+  "USA zbombardowały magazyny w Hawanie. Unia i ONZ wzywają do deeskalacji.",
+  "Putin zaprzecza, że rosyjski dron wleciał do Polski."
  ],
  "weather": {
   "place": "Bystra / Bielsko-Biała",
   "now": {
-   "temp": 2,
-   "feels": -2,
-   "desc": "pochmurno, bez opadów",
+   "temp": 3,
+   "feels": -1,
+   "desc": "pochmurno, możliwe lekkie kropienie",
    "icon": "cloud"
   },
-  "max": 5,
-  "min": 2,
-  "wind": "do 44 km/h",
-  "precip": "od ok. 12:00",
+  "max": 6,
+  "min": 3,
+  "wind": "do 46 km/h",
+  "precip": "33%",
   "hourly": [
    {
     "h": "06",
-    "t": 2
+    "t": 3
    },
    {
     "h": "08",
-    "t": 2
+    "t": 3
    },
    {
     "h": "10",
-    "t": 3
+    "t": 4
    },
    {
     "h": "12",
-    "t": 3
+    "t": 5
    },
    {
     "h": "14",
-    "t": 3
+    "t": 5
    },
    {
     "h": "16",
-    "t": 4
+    "t": 5
    },
    {
     "h": "18",
-    "t": 4
+    "t": 5
    },
    {
     "h": "20",
-    "t": 4
+    "t": 5
    },
    {
     "h": "22",
     "t": 4
    }
   ],
-  "mountains": "Skrzyczne (stacja na 1160 m, pomiar 6:45): -3,2°C, bezwietrznie. W Szczyrku prognozowany deszcz ze śniegiem, 0–2°C.",
-  "warnings": [
-   {
-    "level": 1,
-    "text": "IMGW: oblodzenie do 10:00 (Bielsko-Biała oraz powiaty bielski, żywiecki i cieszyński). Przy gruncie do ok. -6°C."
-   }
-  ],
-  "tip": "Wyjedź rano kilka minut wcześniej i zachowaj większy odstęp: mokra jezdnia może być oblodzona. Na powrót weź parasol."
+  "mountains": "Skrzyczne (stacja na 1160 m, pomiar 6:45): -2,1°C, bezwietrznie. W Szczyrku 0–3°C, słaby deszcz przechodzący w śnieg.",
+  "warnings": [],
+  "tip": "Ubierz się na wiatr: jest 3°C, ale odczuwalnie -1°C. Wyżej, w stronę Szczyrku, deszcz może przechodzić w śnieg."
  },
  "roads": {
   "status": "uwaga",
-  "summary": "Na trasie Bystra→Bielsko (DW942) nie znaleziono zgłoszonych wypadków ani blokad. Do 10:00 uważaj na oblodzenie, a po południu na mokrą jezdnię.",
+  "summary": "Na trasie Bystra→Bielsko (DW942) nie znaleziono zgłoszonych wypadków ani blokad. Jezdnia może być miejscami mokra, a w sylwestra czekają Cię zamknięcia w centrum Bielska.",
   "alerts": [
    {
-    "place": "dw942",
+    "place": "centrum",
+    "road": "inna",
+    "severity": "low",
+    "title": "Od 31.12 od 9:00: zamknięte ulice w centrum",
+    "detail": "Cyniarska i Targowa będą wyłączone z ruchu do 1 stycznia do 9:00. Podczas imprezy ruch stanie też na 11 Listopada, Łukowej i Ratuszowej.",
+    "source": "Radio Bielsko",
+    "url": "https://www.radiobielsko.pl/bielsko-biala/sylwestrowa-impreza-oznacza-utrudnienia-w-centrum-mapa/109957/"
+   },
+   {
+    "place": "szczyrk",
     "road": "DW942",
-    "severity": "mid",
-    "title": "Możliwe oblodzenie do 10:00",
-    "detail": "Ostrzeżenie IMGW 1. stopnia obejmuje Bielsko-Białą i powiat bielski. Mokre jezdnie i chodniki mogą zamarzać.",
-    "source": "TVN Meteo / IMGW",
-    "url": "https://tvn24.pl/tvnmeteo/prognoza/ostrzezenia-imgw-gololedz-w-polsce-slizgawica-w-kilku-wojewodztwach-st9406735"
-   },
-   {
-    "place": "bielsko",
-    "road": "inna",
     "severity": "low",
-    "title": "Deszcz od ok. 12:00 do wieczora",
-    "detail": "Największa szansa na opady jest ok. 13:00 oraz między 17:00 a 19:00. Porywy wiatru do 44 km/h.",
-    "source": "Trafna Pogoda",
-    "url": "https://www.trafnapogoda.pl/pogoda/bielsko-biala"
-   },
-   {
-    "place": "",
-    "road": "inna",
-    "severity": "low",
-    "title": "Dzikie zwierzęta na drogach",
-    "detail": "Policja odnotowała w tym roku w woj. śląskim ponad tysiąc zdarzeń ze zwierzętami, najwięcej o świcie i zmierzchu.",
-    "source": "Beskidzka24",
-    "url": "https://beskidzka24.pl/ponad-tysiac-zdarzen-z-dzikimi-zwierzetami-na-slasku-policja-ostrzega-kierowcow/"
+    "title": "Szczyrk: deszcz przechodzący w śnieg",
+    "detail": "Prognoza to 0–3°C i ok. 0,7 mm opadu. Wyżej może być ślisko.",
+    "source": "Tylko Śląsk",
+    "url": "https://tylkoslask.pl/pogoda-bielsko-biala-cieszyn-29-12-2026-prognoza-dla-podbeskidzia-i-beskidow"
    }
   ]
  },
@@ -107,71 +93,84 @@
    "name": "Bielsko-Biała i okolice",
    "items": [
     {
-     "title": "Ślisko do 10:00: ostrzeżenie dla Bielska i powiatu",
-     "lead": "Mokre jezdnie i chodniki mogą zamarzać po wczorajszych opadach. Ostrzeżenie obowiązuje do 10:00.",
-     "body": "Temperatura powietrza mogła w nocy spaść do ok. -4°C, a przy gruncie do -6°C. Chodnik przylegający bezpośrednio do posesji musi odśnieżyć i oczyścić z lodu jej właściciel lub zarządca. Wyjątkiem są m.in. chodniki oddzielone od działki pasem zieleni.",
-     "why": "Dotyczy Twojego porannego dojazdu, a jeśli masz chodnik przy posesji, także obowiązku jego oczyszczenia.",
+     "title": "Kacper Tomasiak drugi w kwalifikacjach w Oberstdorfie",
+     "lead": "Skoczek z klubu LKS Klimczok Bystra uzyskał 137 m i przegrał tylko z Norwegiem Mariusem Lindvikiem.",
+     "body": "Dziś o 16:30 pierwszy konkurs 75. Turnieju Czterech Skoczni. W pierwszej serii, rozgrywanej systemem KO, Tomasiak zmierzy się z Piotrem Żyłą. Awansowali też Paweł Wąsek, Klemens Joniak i Maciej Kot. Transmisja w TVN i Eurosporcie 1.",
+     "why": "Zawodnik klubu z Twojej miejscowości powalczy dziś o czołowe miejsce.",
+     "important": true,
+     "sources": [
+      {
+       "name": "Polsat Sport",
+       "url": "https://www.polsatsport.pl/wiadomosc/2026-12-28/tomasiak-drugi-w-kwalifikacjach-do-pierwszego-konkursu-tcs-polak-blysnal-w-oberstdorfie/"
+      },
+      {
+       "name": "Super Sport",
+       "url": "https://supersport.se.pl/sporty-zimowe/skoki-narciarskie/skoki-dzisiaj-o-ktorej-godzinie-turniej-czterech-skoczni-we-wtorek-29122026-aa-JRkp-Gu2D-ZxyN.html"
+      }
+     ]
+    },
+    {
+     "title": "Od 1 stycznia płatne parkowanie na kolejnych ulicach",
+     "lead": "Strefa w Bielsku-Białej powiększy się o około 84 miejsca. Stawki, godziny i ceny abonamentów się nie zmienią.",
+     "body": "Strefa obejmie ulice Budowlanych, Traugutta, Żeromskiego, Lipową, Korna, Przechód Dworcowy i fragment Słowackiego. Staną tam nowe parkomaty. Odcinki Traugutta i Słowackiego, na których parkują pracownicy ZUS i urzędu skarbowego, pozostaną bezpłatne.",
+     "why": "Jeśli zostawiasz auto w tej okolicy, od piątku sprawdzaj oznakowanie.",
      "important": true,
      "sources": [
       {
        "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63296/na-ulicach-i-chodnikach-moze-byc-slisko-temperatura-przy-gruncie-moze-spasc-do-nawet-6-st-c"
-      },
-      {
-       "name": "TVN Meteo",
-       "url": "https://tvn24.pl/tvnmeteo/prognoza/ostrzezenia-imgw-gololedz-w-polsce-slizgawica-w-kilku-wojewodztwach-st9406735"
+       "url": "https://bielsko.biala.pl/aktualnosci/63302/oplaty-bez-zmian-strefa-do-powiekszenia-kolejne-bielskie-ulice-z-platnym-parkowaniem-mapa"
       }
      ]
     },
     {
-     "title": "Autobusy MZK wracają na trzy pętle 4 stycznia",
-     "lead": "Od poniedziałku 4 stycznia autobusy znów pojadą na pętle Beskidzki, Polskich Skrzydeł i Wojska Polskiego.",
-     "body": "Przebudowa trwała od sierpnia do początku grudnia i kosztowała ponad 16,1 mln zł. Pętle mają nowe wiaty i nawierzchnię. Ładowarki dla autobusów elektrycznych mają być gotowe w 2027 roku.",
-     "why": "Po Nowym Roku zmienią się trasy wielu linii, m.in. 1, 3, 4, 6, 15, 20 i 28.",
+     "title": "Sylwester w centrum: które ulice zostaną zamknięte",
+     "lead": "Zmiany w ruchu wokół placu Wojska Polskiego potrwają od czwartku 31 grudnia od 9:00 do piątku do 9:00.",
+     "body": "Wyłączone z ruchu będą Cyniarska i Targowa, z dojazdem do parkingu Klimczoka od Piłsudskiego. Na czas imprezy ruch stanie też na 11 Listopada, Łukowej i Ratuszowej. Koncerty zaczną się o 20:00.",
+     "why": "W sylwestra najlepiej omijać centrum autem.",
+     "important": false,
+     "sources": [
+      {
+       "name": "Radio Bielsko",
+       "url": "https://www.radiobielsko.pl/bielsko-biala/sylwestrowa-impreza-oznacza-utrudnienia-w-centrum-mapa/109957/"
+      }
+     ]
+    },
+    {
+     "title": "W Wapienicy powstanie nowa strażnica",
+     "lead": "Podpisano umowę na projekt siedziby JRG nr 2. Dokumentacja ma być gotowa w osiem miesięcy.",
+     "body": "Obiekt między Cieszyńską a Dzwonkową pomieści też bazę pogotowia, magazyn obrony cywilnej i schron. Zastąpi strażnicę przy ul. Wapienickiej. Terminu budowy jeszcze nie podano.",
+     "why": "To wzmocnienie służb ratunkowych w zachodniej części miasta.",
+     "important": false,
+     "sources": [
+      {
+       "name": "Radio Bielsko",
+       "url": "https://www.radiobielsko.pl/bielsko-biala/podpisali-umowe-na-nowa-straznice-pod-jednym-dachem-straz-pozarna-pogotowie-i-obrona-cywilna/109966/"
+      }
+     ]
+    },
+    {
+     "title": "Pociągi do Czechowic pojadą do 120 km/h",
+     "lead": "Kolejarze skończyli prace na sieci trakcyjnej na blisko 10 km linii Bielsko-Biała – Czechowice-Dziedzice.",
+     "body": "Prace objęły oba tory. Wyższa prędkość ma obowiązywać po certyfikacji, od czerwcowej korekty rozkładu.",
+     "why": "Połączenia kolejowe na północ, w stronę Katowic, mogą się nieco skrócić, ale nie od razu.",
      "important": false,
      "sources": [
       {
        "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63295/elektryki-niebawem-wjada-i-naladuja-sie-na-osiedlach-znamy-date-powrotu-autobusow-na-petle-foto"
+       "url": "https://bielsko.biala.pl/aktualnosci/63306/kolejarze-zakonczyli-prace-na-sieci-trakcyjnej-dzieki-temu-pociagi-przyspiesza-do-120-km-h"
       }
      ]
     },
     {
-     "title": "Bielsko spadło w rankingu „Rzeczpospolitej”",
-     "lead": "Miasto zajęło 29. miejsce w najnowszym rankingu samorządów. Rok wcześniej było jedenaste.",
-     "body": "Bielsko-Biała dostała 66,50 pkt, a zwycięskie Gliwice 90. Najsłabiej wypadło w kategorii środowisko, gdzie straciło do Gliwic ponad 8 pkt. Miesiąc temu miasto wygrało inny ranking, Fundacji Rozwoju Demokracji Lokalnej.",
-     "why": "Pokazuje, w czym miasto odstaje od sąsiadów, choć wynik mocno zależy od metody rankingu.",
-     "important": false,
-     "sources": [
-      {
-       "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63291/tym-wynikiem-prezydent-sie-nie-pochwali-bolesny-spadek-w-jednym-z-najbardziej-prestizowych-rankingow"
-      }
-     ]
-    },
-    {
-     "title": "Koryto Białej odbudowane na granicy z Czechowicami",
-     "lead": "Zakończył się drugi etap naprawy rzeki po powodzi z września 2024 roku.",
-     "body": "Prace objęły ponad kilometr koryta i kosztowały 3,85 mln zł. Wzmocniono skarpy i brzegi. Według Wód Polskich ma to poprawić ochronę przeciwpowodziową nieruchomości nad rzeką.",
-     "why": "Zmniejsza ryzyko szkód przy kolejnym wezbraniu Białej.",
-     "important": false,
-     "sources": [
-      {
-       "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63289/koniec-prac-na-granicy-dwoch-miast-inwestycja-warta-38-mln-zl-ma-zapewnic-wieksze-bezpieczenstwo-foto"
-      }
-     ]
-    },
-    {
-     "title": "Sylwester w Beskidach: gdzie i za ile",
-     "lead": "W Szczyrku i Brennej odbędą się darmowe imprezy pod chmurką, a kilka ośrodków zaprasza na nocną jazdę.",
-     "body": "W amfiteatrze Skalite w Szczyrku zabawa zacznie się o 23:00, bramy otworzą o 22:00. Nocny karnet w Beskid Sport Arenie kosztuje 195 zł, a w Szczyrk Mountain Resort 249 zł online lub 299 zł w kasie. Jazda zależy od pogody.",
-     "why": "Skalite masz blisko, ale miejsc jest mało, więc warto przyjść wcześniej.",
+     "title": "Pogotowie: 442 wyjazdy od Wigilii do niedzieli",
+     "lead": "Karetki bielskiego pogotowia ruszały średnio co 13 minut, w tym 12 razy do Bystrej.",
+     "body": "121 wezwań miało najwyższy priorytet. Blisko 60% pacjentów miało co najmniej 65 lat. Pogotowie prosi, by zaglądać do starszych i samotnych bliskich.",
+     "why": "Warto zadzwonić do starszych krewnych i sąsiadów.",
      "important": false,
      "sources": [
       {
        "name": "bielsko.info",
-       "url": "https://www.bielsko.info/najnowsze/50207-sylwester-w-beskidach-siedem-propozycji-na-stoku-i-pod-golym-niebem-brenna-istebna-szczyrk-wisla"
+       "url": "https://www.bielsko.info/wiadomosci/50224-co-13-minut-kolejne-wezwanie-bielskie-pogotowie-podsumowalo-swieta-bielsko-biala"
       }
      ]
     }
@@ -182,84 +181,67 @@
    "name": "Polska",
    "items": [
     {
-     "title": "Dron spod Hrubieszowa miał głowicę bojową",
-     "lead": "Prokuratura podała, że obiekt, który spadł w sobotę w Miętkiem-Kolonii, to najpewniej odrzutowy dron Gierań-5.",
-     "body": "Eksplozja uszkodziła trzy gospodarstwa, głównie wybijając szyby ok. 300 m od miejsca upadku. Nikt nie ucierpiał. Śledczy nie wiedzą jeszcze, czy dron wleciał do Polski celowo, ani czy wybuchł dopiero po uderzeniu w ziemię.",
-     "why": "To znacznie poważniejszy incydent, niż wyglądało w sobotę wieczorem: w Polsce eksplodował uzbrojony dron.",
+     "title": "Putin zaprzecza, że rosyjski dron wleciał do Polski",
+     "lead": "Rosyjski prezydent nazwał polskie ustalenia nieprawdą, choć tego samego dnia przyznał się do wtargnięcia pocisku nad Finlandię.",
+     "body": "Według Dowództwa Operacyjnego dron naruszył przestrzeń 26 grudnia o 19:24 koło miejscowości Miętkie-Kolonia pod Hrubieszowem. Prokuratura wstępnie wskazała na odrzutowy Gerań-5 z głowicą bojową. Według wojska maszyna mogła zboczyć z kursu przez ukraińskie zakłócenia. Nikt nie ucierpiał.",
+     "why": "Spór dotyczy bezpieczeństwa polskiego nieba.",
      "important": true,
      "sources": [
       {
-       "name": "Lublin112",
-       "url": "https://www.lublin112.pl/dron-pod-hrubieszowem-mial-glowice-bojowa-prokuratura-ujawnia-nowe-ustalenia/"
-      },
-      {
-       "name": "Kurier Lubelski",
-       "url": "https://kurierlubelski.pl/dron-z-glowica-bojowa-spadl-pod-hrubieszowem-prokuratura-przekazala-najnowsze-ustalenia/ar/c1p2-29641997"
+       "name": "TVN24",
+       "url": "https://tvn24.pl/swiat/wladimir-putin-skomentowal-sprawe-drona-ktory-spadl-w-polsce-st9408587"
       }
      ]
     },
     {
-     "title": "Alert RCB na wschodzie, odwołany po kilku minutach",
-     "lead": "Wczoraj przed 15:00 mieszkańcy części Lubelskiego i Podkarpacia dostali ostrzeżenie w związku z rosyjskim atakiem na Ukrainę.",
-     "body": "Alert objął m.in. Zamość i Rzeszów. Informował o podniesieniu gotowości obrony powietrznej. Po kilku minutach RCB podało, że na terenie Polski nie ma zagrożenia.",
-     "why": "Takie alerty mogą się powtarzać, dopóki Rosja atakuje zachód Ukrainy.",
+     "title": "Tusk do Fico: to wyłącznie pana pogląd",
+     "lead": "Premier odpowiedział szefowi słowackiego rządu, który w Moskwie mówił, że UE i Rosja potrzebują siebie nawzajem.",
+     "body": "Robert Fico rozmawiał z Putinem ponad dwie godziny, między innymi o wojnie, ropie i gazie. Ostrzegał przed kryzysem energetycznym po odcięciu rosyjskich surowców. Tusk napisał, że nie jest to stanowisko ani jego, ani Unii.",
+     "why": "Widać rozdźwięk wśród sąsiadów w sprawie Rosji i energii.",
      "important": false,
      "sources": [
       {
        "name": "TVN24",
-       "url": "https://tvn24.pl/polska/alert-rcb-do-czesci-wojewodztw-lubelskiego-i-podkarpackiego-st9407087"
+       "url": "https://tvn24.pl/swiat/donald-tusk-zwrocil-sie-do-premiera-slowacji-roberta-ficy-to-wylacznie-pana-poglad-st9408535"
       }
      ]
     },
     {
-     "title": "Nowa aplikacja ostrzega o zagrożeniach",
-     "lead": "Od kilku dni działa ALARM.SOiA. Przy najwyższym alercie włącza wibracje i latarkę, także gdy telefon jest wyciszony.",
-     "body": "Można wybrać do 10 obszarów albo włączyć śledzenie lokalizacji. Według służb nie wymaga konta ani danych. W ciągu kilku miesięcy ma zostać połączona z syrenami alarmowymi, a w przyszłym roku ma dojść Cell Broadcast.",
-     "why": "Warto ją zainstalować i ustawić powiat bielski jako obserwowany obszar.",
+     "title": "Nad morzem wiatr do 85 km/h",
+     "lead": "Ostrzeżenia IMGW 1. stopnia obowiązują dziś do 16:00 w pasie nadmorskim.",
+     "body": "Dotyczą nadmorskich powiatów województw zachodniopomorskiego i pomorskiego, w tym Koszalina i Słupska. Wiatr wieje z zachodu.",
+     "why": "Śląskiego te ostrzeżenia nie obejmują, ale są ważne przy podróży nad Bałtyk.",
      "important": false,
      "sources": [
       {
-       "name": "Beskidzka24",
-       "url": "https://beskidzka24.pl/najszybsza-aplikacja-ostrzegajaca-o-zagrozeniach-uruchomi-wibracje-i-latarke/"
+       "name": "TVN Meteo",
+       "url": "https://tvn24.pl/tvnmeteo/prognoza/silny-wiatr-da-sie-we-znaki-imgw-wydalo-ostrzezenia-st9407762"
       }
      ]
     },
     {
-     "title": "Toruń: wojenna amunicja w trzech garażach",
-     "lead": "Saperzy znaleźli pociski z czasów II wojny światowej. Ewakuowano ponad 50 osób.",
-     "body": "Garaże należały do 49-latka, który najprawdopodobniej zginął przed świętami w wybuchu na działkach. Jego ciało znaleziono w Wigilię. Nieoficjalnie mówi się nawet o tonie materiałów wybuchowych, ale tego nie potwierdzono.",
-     "why": "Niewybuchów nie wolno ruszać: po znalezieniu trzeba odejść i zadzwonić pod 112.",
+     "title": "Renta wdowia wzrośnie od 1 stycznia",
+     "lead": "Udział drugiego świadczenia w rencie wdowiej wzrośnie z 15 do 25 procent.",
+     "body": "ZUS przeliczy wypłaty automatycznie osobom, które już pobierają świadczenie. Pozostali uprawnieni muszą złożyć wniosek ERWD. Przy drugim świadczeniu 3000 zł brutto zysk to do 300 zł miesięcznie, z ustawowym limitem łącznej wypłaty.",
+     "why": "Warto przekazać to starszym krewnym, którzy mogą być uprawnieni.",
      "important": false,
      "sources": [
       {
-       "name": "Nowości",
-       "url": "https://nowosci.com.pl/wielka-akcja-saperow-w-toruniu-w-trzech-garazach-odkryto-wojenny-arsenal-tajemnicza-smierc/ar/c1p2-29641565"
+       "name": "GS24",
+       "url": "https://gs24.pl/nawet-400-zl-wiecej-dla-seniorow-zus-wprowadza-wazna-zmiane-od-stycznia-27-12-2026/ar/c1p2-29630301"
       }
      ]
     },
     {
-     "title": "Braun oblany farbą na wiecu w Poznaniu",
-     "lead": "Nieznany mężczyzna oblał wczoraj wieczorem Grzegorza Brauna i kilka osób obok niebiesko-zieloną cieczą.",
-     "body": "Doszło do tego ok. 19:30 podczas wiecu po marszu upamiętniającym Powstanie Wielkopolskie. Interweniowała policja. Polityk dokończył przemówienie i nie prosił o pomoc medyczną.",
-     "why": "Incydent pokazuje rosnące napięcie przed wyborami w 2027 roku.",
-     "important": false,
-     "sources": [
-      {
-       "name": "TVN24",
-       "url": "https://tvn24.pl/polska/grzegorz-braun-oblany-farba-na-wiecu-w-poznaniu-st9407243"
-      }
-     ]
-    },
-    {
-     "title": "Chałupy: 32-latek zginął pod pociągiem",
-     "lead": "Pociąg relacji Gdynia–Hel śmiertelnie potrącił wczoraj pieszego.",
-     "body": "Zgłoszenie wpłynęło o 13:28. Ewakuowano 80 pasażerów, a kolej podstawiła autobusy. Okoliczności badają policja i prokurator.",
-     "why": "Przyczyny nie są jeszcze znane.",
+     "title": "10 tysięcy pielgrzymów w Łodzi",
+     "lead": "W poniedziałek zaczęło się Europejskie Spotkanie Młodych organizowane przez wspólnotę Taizé.",
+     "body": "Uczestnicy mieszkają przy ponad 50 parafiach. Dziś wieczorem wspólna modlitwa w Atlas Arenie. Spotkanie potrwa do piątku.",
+     "why": "W Łodzi może być w tych dniach tłoczniej.",
      "important": false,
      "sources": [
       {
        "name": "TVN24",
-       "url": "https://tvn24.pl/trojmiasto/chalupy-tragedia-nad-morzem-pociag-smiertelnie-potracil-mezczyzne-st9407138"
+       "url": "https://tvn24.pl/lodz/lodz-10-tysiecy-pielgrzymow-na-europejskim-spotkaniu-mlodych-st9408251"
       }
      ]
     }
@@ -270,67 +252,100 @@
    "name": "Świat",
    "items": [
     {
-     "title": "Rosyjskie ataki na Ukrainę: co najmniej 13 zabitych",
-     "lead": "Rosja uderzyła w wiele miast kilka dni po 48-godzinnym rozejmie świątecznym.",
-     "body": "Po cztery osoby zginęły w obwodzie donieckim i w Charkowie, a w Mikołajowie kobieta w ciąży. W Krzemieńczuku rannych jest co najmniej 26 osób. Ukraina podała, że własnymi rakietami trafiła w Rosji zakład produkujący części do Iskanderów i Kindżałów.",
-     "why": "Nasilenie ataków zwiększa też ryzyko kolejnych incydentów z dronami nad Polską.",
+     "title": "USA zbombardowały cele w Hawanie",
+     "lead": "W poniedziałek około 8:00 czasu polskiego myśliwce F-35 zrzuciły 32 kierowane bomby na cztery magazyny.",
+     "body": "Trump twierdzi, że powstawały tam drony, i nazwał Kubę bezpośrednim zagrożeniem. Kuba temu zaprzecza i zwraca się do ONZ o pilne posiedzenia. Kubańskie władze mówiły o jednej osobie rannej. Według CBS News Pentagon nie planuje kolejnych uderzeń, a Kuba nie odpowiedziała ogniem.",
+     "why": "To największa wiadomość doby, z możliwym wpływem na rynki i loty.",
      "important": true,
      "sources": [
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine"
+       "name": "Interia",
+       "url": "https://wydarzenia.interia.pl/zagranica/news-f-35-zrzucily-32-kierowane-bomby-trump-o-szczegolach-ataku-n,nId,23593402"
+      },
+      {
+       "name": "Reuters / Devdiscourse",
+       "url": "https://www.devdiscourse.com/article/international/4026430-reuters-world-news-summary"
+      },
+      {
+       "name": "DigitalNexus",
+       "url": "https://digitalnexus.pl/swiat/ofiary-ataku-usa-na-kube-ilu-rannych-zabitych/"
       }
      ]
     },
     {
-     "title": "Serbia: kandydat studentów wygrywa wybory",
-     "lead": "Radomir Saiczić, profesor chemii popierany przez ruch studencki, zdobył 83,7% głosów w pierwszej turze.",
-     "body": "To wynik podany przez organizację CRTA, a nie oficjalny. Odchodzący szef MSW Ivica Dačić dostał 9,2%. Do 18:00 zagłosowało 30,17% uprawnionych.",
-     "why": "Ruch, który zaczął się od protestów studentów, przejmuje urząd prezydenta.",
-     "important": true,
+     "title": "Macron i szef ONZ: atak naruszył prawo międzynarodowe",
+     "lead": "Unia wezwała do deeskalacji, a Demokraci w USA chcą ograniczyć Trumpowi użycie siły.",
+     "body": "Oświadczenie UE poparło 26 z 27 państw. Trump odpowiedział Macronowi, że Francja nie ma z Kubą nic wspólnego. Polskie MSZ od marca odradza podróże na wyspę.",
+     "why": "Atak wywołał otwarty spór USA z częścią sojuszników.",
+     "important": false,
      "sources": [
       {
        "name": "TVN24",
-       "url": "https://tvn24.pl/swiat/wybory-prezydenckie-w-serbii-organizacja-pozarzadowa-crta-wygrywa-radomir-saiczic-st9407252"
+       "url": "https://tvn24.pl/swiat/emmanuel-macron-skrytykowal-atak-na-kube-donald-trump-mu-odpowiedzial-dlaczego-francje-mialoby-to-obchodzic-st9408707"
+      },
+      {
+       "name": "Reuters / Devdiscourse",
+       "url": "https://www.devdiscourse.com/article/international/4026430-reuters-world-news-summary"
+      },
+      {
+       "name": "SilesiON",
+       "url": "https://silesion.pl/atak-usa-na-kube-hawana-f-35-polacy-msz/"
       }
      ]
     },
     {
-     "title": "Tel Awiw: 100 zatrzymanych po zamieszkach",
-     "lead": "W sobotę protest przeciw rządowi Gadiego Eisenkota przerodził się w starcia. Rannych zostało 31 policjantów.",
-     "body": "Autostrada Ajalon była zablokowana przez siedem godzin. To trzeci tygodniowy protest z rzędu zwołany przez Benjamina Netanjahu, odkąd nowy rząd objął władzę 10 grudnia. Eisenkot zapowiada stanowcze działania.",
-     "why": "Napięcie wewnętrzne w Izraelu zbiega się z uderzeniami na cele w Libanie.",
-     "important": false,
+     "title": "Putin przyznał: rosyjski pocisk wleciał nad Finlandię",
+     "lead": "W rozmowie z prezydentem Alexandrem Stubbem wyraził ubolewanie i mówił o awarii technicznej.",
+     "body": "Finlandia zestrzeliła pocisk manewrujący Ch-101 23 grudnia.",
+     "why": "Finlandia jest w NATO, więc takie incydenty dotyczą też Polski.",
+     "important": true,
      "sources": [
       {
-       "name": "The New Arab",
-       "url": "https://www.newarab.com/news/hundred-arrested-31-police-injured-israels-anti-gov-riots"
+       "name": "Reuters / Devdiscourse",
+       "url": "https://www.devdiscourse.com/article/international/4026430-reuters-world-news-summary"
+      },
+      {
+       "name": "TVN24",
+       "url": "https://tvn24.pl/swiat/wladimir-putin-skomentowal-sprawe-drona-ktory-spadl-w-polsce-st9408587"
       }
      ]
     },
     {
-     "title": "Bangladesz czeka na powrót Hasiny",
-     "lead": "Partia obalonej premier zapowiada, że Szejk Hasina spróbuje dziś wjechać do kraju z Indii.",
-     "body": "79-latka ma się pojawić na przejściu Benapole. Władze zapowiadają natychmiastowe aresztowanie, bo ciąży na niej wyrok śmierci. W kraju zaostrzono środki bezpieczeństwa.",
-     "why": "Jej powrót może wywołać rozruchy w kraju, z którego pochodzi dużo odzieży sprzedawanej w Europie.",
+     "title": "Ukraina: cztery ofiary dronów pod Charkowem",
+     "lead": "Rosyjskie drony trafiły w dwa samochody w obwodzie charkowskim.",
+     "body": "Zełenski ostrzega, że Rosja szykuje kolejne zmasowane ataki na infrastrukturę przed świątecznym rozejmem. Ukraina podała, że trafiła obiekt obrony przeciwlotniczej koło Adleru.",
+     "why": "Duże ataki na Ukrainę bywają powodem alertów na wschodzie Polski.",
      "important": false,
      "sources": [
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina"
+       "name": "Reuters / Devdiscourse",
+       "url": "https://www.devdiscourse.com/article/international/4026430-reuters-world-news-summary"
       }
      ]
     },
     {
-     "title": "Kaszmir sparaliżowany przez śnieg i deszcz",
-     "lead": "W indyjskiej części Kaszmiru zginęło co najmniej dziewięć osób.",
-     "body": "W Banihalu głaz spadł na minivan z turystami i zabił co najmniej cztery osoby. W Drass lawina zasypała dworzec, uratowano ok. 60 osób. Według meteorologów spadło już więcej śniegu niż przez którąkolwiek całą zimę ostatniej dekady.",
-     "why": "Wiele wiosek jest odciętych od świata, a zagrożenie lawinami trwa.",
+     "title": "Leverkusen: blok zawalił się po wybuchu",
+     "lead": "Zginęły co najmniej dwie osoby, a ratownicy szukali kolejnych.",
+     "body": "Do katastrofy budynku mieszkalnego w zachodnich Niemczech doszło po eksplozji.",
+     "why": "Bilans może się jeszcze zmienić.",
      "important": false,
      "sources": [
       {
-       "name": "TVN Meteo",
-       "url": "https://tvn24.pl/tvnmeteo/swiat/indie-najwieksze-opady-sniegu-od-dekady-sa-ofiary-smiertelne-st9407186"
+       "name": "Reuters / Devdiscourse",
+       "url": "https://www.devdiscourse.com/article/international/4026430-reuters-world-news-summary"
+      }
+     ]
+    },
+    {
+     "title": "Kamerun: 21 ofiar ścisku na koncercie",
+     "lead": "Tłum stratował ludzi na koncercie rapera Tiakoli. Organizatorów zatrzymano.",
+     "body": "Bilans mówi o co najmniej 21 zabitych.",
+     "why": "Pokazuje, jak ważne jest zabezpieczenie dużych imprez.",
+     "important": false,
+     "sources": [
+      {
+       "name": "Reuters / Devdiscourse",
+       "url": "https://www.devdiscourse.com/article/international/4026430-reuters-world-news-summary"
       }
      ]
     }
@@ -341,45 +356,45 @@
    "name": "Gospodarka",
    "items": [
     {
-     "title": "Jutro decyzja o limicie cen paliw",
-     "lead": "Program „Ceny Paliwa Niżej” kończy się 31 grudnia. Minister energii zapowiedział komunikat na 29 grudnia.",
-     "body": "Program obniża VAT z 23 do 8%, zmniejsza akcyzę i wprowadza ceny maksymalne. Bez przedłużenia paliwa mogą zdrożeć o ok. 1,20–1,30 zł na litrze. Możliwe jest też przedłużenie tylko części ulg.",
-     "why": "Dojeżdżasz autem, więc rozważ zatankowanie do pełna przed 31 grudnia.",
+     "title": "Dziś rząd decyduje o limicie cen paliw",
+     "lead": "Program CPN, czyli niższy VAT i akcyza oraz ceny maksymalne, wygasa 31 grudnia.",
+     "body": "Według nieoficjalnych doniesień rząd skłania się do przedłużenia do końca marca. Bez programu szacunkowa cena Pb95 wzrosłaby do ok. 7,11 zł, a diesla do ok. 8,28 zł za litr. Do rana nie znaleziono informacji o decyzji.",
+     "why": "Przy tankowaniu 50 litrów różnica to ok. 60 zł, więc warto rozważyć pełny bak przed Nowym Rokiem.",
      "important": true,
      "sources": [
       {
-       "name": "Interia Motoryzacja",
-       "url": "https://motoryzacja.interia.pl/wiadomosci/news-ceny-paliw-od-28-grudnia-kto-ma-diesla-ten-zaluje,nId,23593238"
+       "name": "GLOBEnergia",
+       "url": "https://globenergia.pl/ceny-paliw-styczen-2027-decyzja-cpn/"
       },
       {
-       "name": "Forsal",
-       "url": "https://forsal.pl/gospodarka/aktualnosci/artykuly/11416393,nadchodzi-czarny-styczen-na-stacjach-paliw-lepiej-zatankowac-na-zapas-jeszcze-w-grudniu-czy-poczekac.html"
+       "name": "Motoguru",
+       "url": "https://motoguru.pl/na-czasie/ceny-paliw-29-grudnia-2026-decyzja-cpn/"
       }
      ]
     },
     {
-     "title": "Dziś: Pb95 do 5,93 zł, diesel do 6,97 zł",
-     "lead": "Nowe ceny maksymalne są wyższe o 5 gr dla Pb95 i o 12 gr dla oleju napędowego.",
-     "body": "Pb98 może kosztować najwyżej 6,57 zł. Główny powód podwyżki to droższa ropa Brent, która w tydzień poszła w górę z ok. 83 do 93 dolarów za baryłkę.",
-     "why": "To górne limity, więc na wielu stacjach zapłacisz mniej.",
+     "title": "Dziś: Pb95 do 5,92 zł, diesel do 6,91 zł",
+     "lead": "Ceny maksymalne lekko spadły, najmocniej diesla, o 6 groszy.",
+     "body": "Pb95 staniała o 1 grosz, a Pb98 o 2 grosze, do 6,55 zł. To górne limity, stacje mogą sprzedawać taniej.",
+     "why": "Tyle najwyżej zapłacisz dziś za litr w drodze do pracy.",
      "important": false,
      "sources": [
       {
-       "name": "Finwire",
-       "url": "https://finwire.pl/artykuly/ceny-paliw-28-grudnia-2026-3-stycznia-2027"
+       "name": "Motoguru",
+       "url": "https://motoguru.pl/na-czasie/ceny-paliw-29-grudnia-2026-decyzja-cpn/"
       }
      ]
     },
     {
-     "title": "Prąd w 2027 bez podwyżki",
-     "lead": "Cena energii w zatwierdzonych taryfach dla domów nie wzrośnie, a przeciętny rachunek w G11 ma spaść o ok. 0,56%.",
-     "body": "Średnia cena netto to 495,16 zł/MWh. Taryfy Enei i Energi nie były jeszcze zatwierdzone. Limit ceny gazu ma zostać utrzymany na 197,29 zł/MWh, ale 21 grudnia ustawa wciąż czekała na podpis prezydenta.",
-     "why": "Domowe rachunki za prąd powinny w styczniu zostać na podobnym poziomie.",
+     "title": "Giełda w górę, mWIG40 z rekordem",
+     "lead": "WIG20 zyskał w poniedziałek 1,24% i zamknął się na 4167,88 pkt.",
+     "body": "Najmocniej w WIG20 rosły PGE (5,11%), Kruk i Orlen. Indeks średnich spółek mWIG40 zakończył dzień na rekordowych 11 131,48 pkt. Spadały między innymi Pepco i Allegro.",
+     "why": "Dobra końcówka roku pomaga funduszom i PPK z polskimi akcjami.",
      "important": false,
      "sources": [
       {
-       "name": "zWielkopolski24",
-       "url": "https://zwielkopolski24.pl/twoje-pieniadze/co-zdrozeje-od-stycznia-2027-ceny-oplaty/TEOm38mDxyVKxpA4uAOk"
+       "name": "XYZ",
+       "url": "https://xyz.pl/rekordowy-dzien-mwig40-notowania-gpw-z-28-grudnia-2026-r/"
       }
      ]
     }
@@ -390,41 +405,41 @@
    "name": "Technologia",
    "items": [
     {
-     "title": "Hakerzy z Korei Płn. korzystali z czatów AI",
-     "lead": "Według „Wall Street Journal” używali Gemini, ChatGPT, Claude i Groka niemal na każdym etapie kradzieży kryptowalut.",
-     "body": "FBI szacuje straty na ponad 400 mln dolarów. Atak zaczynał się od fałszywej wideorozmowy z przejętego konta, podczas której ofiara instalowała złośliwy program, a kamera potajemnie ją nagrywała. Anthropic i OpenAI podały, że zamknęły powiązane konta.",
-     "why": "Nie instaluj „poprawek” do wideorozmów, nawet gdy prosi o to ktoś znajomy.",
+     "title": "USA zaostrzą eksport chipów AI do Chin",
+     "lead": "Trump nie podpisze ustawy, ale też jej nie zawetuje, więc wejdzie w życie bez jego podpisu.",
+     "body": "Firmy będą musiały pilnować, by układy, głównie Nvidii, nie były przemycane. Ostrzejsze będą też limity na maszyny do produkcji chipów. Chiny zapowiadają odwet, a według źródeł rozważają ograniczenie eksportu metali ziem rzadkich.",
+     "why": "Odwet Chin mógłby podnieść ceny elektroniki i kart graficznych.",
      "important": true,
      "sources": [
       {
-       "name": "The Next Web",
-       "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+       "name": "TVN24 Biznes",
+       "url": "https://tvn24.pl/biznes/ze-swiata/donald-trump-nie-podpisze-ustawy-ograniczajacej-chinom-dostep-do-chipow-ai-przepisy-wejda-w-zycie-bez-jego-podpisu-st9408609"
       }
      ]
     },
     {
-     "title": "Fala cyberataków w Azji przed końcem roku",
-     "lead": "W Chinach zaatakowano w święta ponad 50 firm płatniczych, a w Singapurze wyciekły dane ok. 1,1 mln osób.",
-     "body": "Chińscy napastnicy mieli przejmować systemy ERP i przez połączenia z bankami zlecać przelewy. Wycieki zgłosiły też Japonia, Korea Południowa i Australia. Udział AI potwierdzono tylko w części przypadków.",
-     "why": "Integracje ERP z bankiem to typowy obszar pracy w .NET i warto pilnować ich uprawnień.",
+     "title": "Mistral: ktoś miał dostęp do środowisk Vibe",
+     "lead": "Nieznana osoba dostała się do części środowisk utworzonych 3 i 4 listopada.",
+     "body": "Wyciec mogły kod z repozytoriów GitHub, przesłane pliki i historia sesji. Firma nie potrafi ustalić, co skopiowano. Zaleca wymianę kluczy i haseł oraz sprawdzenie kont.",
+     "why": "Dobra lekcja, by nie trzymać sekretów w środowiskach agentów AI.",
      "important": false,
      "sources": [
       {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert"
+       "name": "ai.info",
+       "url": "https://ai.info/news/mistral-vibe-workspace-code-exposure-warning"
       }
      ]
     },
     {
-     "title": "Vercel sam dobierze model AI do zadania",
-     "lead": "W publicznej becie ruszył Auto Routing: zapytanie trafia do modelu odpowiedniego do jego trudności.",
-     "body": "Wystarczy podać „vercel/auto” jako nazwę modelu. Zapytania są dzielone na cztery poziomy, a rozmowa zostaje przy jednym modelu, dopóki działa cache. Vercel nie dolicza opłaty za routing, ale płaci się za wywołanie modelu decyzyjnego.",
-     "why": "Działa z API zgodnym z OpenAI, więc teoretycznie można z niego skorzystać też z C#.",
+     "title": "Chiny pracują nad ustawą o AI",
+     "lead": "Projekt liczący 81 artykułów trafił do pierwszego czytania.",
+     "body": "Obejmuje rozwój, bezpieczeństwo, współpracę międzynarodową i odpowiedzialność prawną.",
+     "why": "Może wpłynąć na to, jak chińskie modele będą udostępniane za granicą.",
      "important": false,
      "sources": [
       {
-       "name": "Vercel",
-       "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"
+       "name": "ai.info",
+       "url": "https://ai.info/news/china-draft-ai-law-first-legislative-review"
       }
      ]
     }
@@ -435,28 +450,45 @@
    "name": "Nauka",
    "items": [
     {
-     "title": "Tworzywo z CO2 w kilka sekund",
-     "lead": "Chemicy z Uniwersytetu Tokijskiego otrzymali plastik z dwutlenku węgla w temperaturze pokojowej i bez katalizatora.",
-     "body": "Metoda działa też z rozcieńczonym CO2, np. z dusznej sali. Materiał można poddać recyklingowi. Na razie jest kilka razy droższy od obecnych odpowiedników, a zwiększenie skali ma zająć 3–5 lat. Wyniki opisano w „Science”.",
-     "why": "Produkcja tworzyw to ok. 6% światowych emisji, więc tania wersja miałaby duże znaczenie.",
+     "title": "OpenAI twierdzi, że AI rozwiązała problem milenijny",
+     "lead": "Chodzi o hipotezę Bircha i Swinnertona-Dyera. Dowód ma blisko 900 stron i nie jest jeszcze uznany.",
+     "body": "Zapisano go w języku Lean, który pozwala sprawdzać dowody komputerowo. PAP podaje, że poprawność formalną potwierdził Andrew Sutherland z MIT, a według ai.info 28 grudnia niezależne sprawdzanie jeszcze trwało. Instytut Claya może ocenić dowód najwcześniej dwa lata po publikacji.",
+     "why": "Krzywe eliptyczne z tej hipotezy to też podstawa popularnej kryptografii.",
      "important": true,
      "sources": [
       {
        "name": "Nauka w Polsce",
-       "url": "https://naukawpolsce.pl/aktualnosci/news%2C116561%2Ctworzywa-sztuczne-z-dwutlenku-wegla.html"
+       "url": "https://naukawpolsce.pl/aktualnosci/news%2C116601%2Copenai-oglosilo-ze-rozwiazalo-kolejny-problem-milenijny.html"
+      },
+      {
+       "name": "ai.info",
+       "url": "https://ai.info/news/openai-strong-birch-swinnerton-dyer-claim"
       }
      ]
     },
     {
-     "title": "Dziennikarze z AI sięgają po mniej źródeł",
-     "lead": "Teksty pisane z pomocą modeli językowych powstawały o 7,6% szybciej, ale miały o 6% mniej źródeł.",
-     "body": "Badacze przeanalizowali ponad milion artykułów z Korei Południowej. W eksperymencie osoby z asystentem AI poświęcały na sprawdzanie źródeł 1,32 minuty, a korzystające z Google 4,02. Teksty z AI dostawały też mniej polubień i komentarzy.",
-     "why": "Ta gazeta też powstaje z pomocą AI, dlatego przy ważnych sprawach zaglądaj do podlinkowanych źródeł.",
+     "title": "Voyager 1 znów przysyła dane naukowe",
+     "lead": "Sonda milczała od 14 listopada. Pomogła dokumentacja podobnej awarii z 1981 roku.",
+     "body": "Inżynierowie zresetowali komputer przygotowujący dane i poprawili konfigurację tzw. wektorów stanu. Pierwsze dane naukowe dotarły 19 grudnia. NASA wciąż bada przyczynę.",
+     "why": "Świetny przykład, ile znaczy dobra dokumentacja starego systemu.",
+     "important": false,
+     "sources": [
+      {
+       "name": "TVN Meteo",
+       "url": "https://tvn24.pl/tvnmeteo/swiat/voyager-1-znow-pracuje-wszystko-dzieki-trikowi-sprzed-45-lat-st9407697"
+      }
+     ]
+    },
+    {
+     "title": "Spacer kosmiczny w sprawie chłodzenia ISS",
+     "lead": "28 grudnia dwoje astronautów wyszło na zewnątrz stacji, by odłączyć uszkodzoną pompę.",
+     "body": "Awaria wystąpiła 21 grudnia, a pierwszy, sześciogodzinny spacer w Wigilię nie wystarczył. Drugi obwód chłodzenia działa. Możliwe jest trzecie wyjście.",
+     "why": "Pokazuje, po co w krytycznych systemach jest redundancja.",
      "important": false,
      "sources": [
       {
        "name": "Nauka w Polsce",
-       "url": "https://naukawpolsce.pl/aktualnosci/news%2C116545%2Cnaukowcy-ai-psuje-dziennikarstwo.html"
+       "url": "https://naukawpolsce.pl/aktualnosci/news%2C116610%2Cusa-dwoch-astronautow-wyszlo-z-iss-w-przestrzen-kosmiczna-naprawic-system"
       }
      ]
     }
@@ -467,112 +499,112 @@
    "name": "Hacker News",
    "items": [
     {
-     "title": "SHA-512: praktyczne kolizje dla 38 z 80 kroków",
-     "lead": "Badacze z Tsinghua pokazali kolizje dla skróconej wersji SHA-512. Pełna funkcja nie została złamana.",
-     "body": "Oryginał: „New Collision Attacks on SHA-512”. Poprzedni praktyczny rekord wynosił 36 kroków. Atak wymaga ok. 2^53,6 operacji i 7 GiB pamięci.",
-     "why": "Nie musisz niczego zmieniać w kodzie używającym SHA512, ale margines bezpieczeństwa się kurczy.",
+     "title": "Claude Desktop z ukrytym, zaszyfrowanym modułem",
+     "lead": "Najwyżej punktowany wątek dnia zarzuca firmie Anthropic umieszczenie „trojana” w aplikacji Claude Desktop.",
+     "body": "(„Anthropic engineer confirms putting a trojan in Claude Desktop”) Zewnętrzna analiza opisuje moduł, który po uruchomieniu z serwera zbiera dane o urządzeniu, między innymi o procesach, sieci i zabezpieczeniach. Nie ustalono, co firma robi z wynikami. Część komentujących porównuje to do zabezpieczeń w grach. Samego wpisu inżyniera nie udało się odczytać. Dla jasności: gazetę przygotowuje Claude, model firmy Anthropic.",
+     "why": "Jeśli masz Claude Desktop na Windows, warto przeczytać analizę i samemu ocenić ryzyko.",
      "important": true,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://eprint.iacr.org/2026/3595"
+       "url": "https://twitter.com/addyosmani/status/2137276318526148657"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=51072633"
+       "url": "https://news.ycombinator.com/item?id=51080837"
+      },
+      {
+       "name": "analiza modułu",
+       "url": "https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md"
       }
      ],
-     "meta": "▲ 527 · 165 komentarzy"
+     "meta": "▲ 2386 · 665 komentarzy"
     },
     {
-     "title": "Czy laboratoria AI odcinają innych od wiedzy?",
-     "lead": "Autor krytykuje firmy AI za ograniczanie tego, do czego wolno używać ich modeli.",
-     "body": "Oryginał: „Pulling Up the Ladder, Locking Down the Future”. Zdaniem Josha Strange'a zakazy, np. trenowania własnych modeli, pogłębią nierówności. Za jedyną drogę do swobody uważa modele z otwartymi wagami.",
-     "why": "Dobry punkt wyjścia do pytania, jak bardzo uzależniać swój warsztat od jednego dostawcy.",
+     "title": "„Jestem wyczerpany”: programista o tempie pracy z AI",
+     "lead": "Autor z 15-letnim stażem pisze, że męczy go nie tyle AI, co pęd, by wszystko wdrażać natychmiast.",
+     "body": "(„I'm Exhausted”) Brakuje mu wspólnego, powolnego rozwiązywania problemów z zespołem. Komentujący radzą ruch, hobby bez ekranu i kilka jasnych priorytetów. Inni piszą, że AI zdjęła z nich najnudniejszą część pracy.",
+     "why": "Dobry punkt odniesienia, gdy łączysz pracę programisty ze studiami.",
+     "important": false,
+     "sources": [
+      {
+       "name": "dyskusja HN",
+       "url": "https://news.ycombinator.com/item?id=51083345"
+      }
+     ],
+     "meta": "▲ 1838 · 735 komentarzy"
+    },
+    {
+     "title": "Linux na M4 Max: do 2,8 raza dłużej na baterii",
+     "lead": "Autor usunął 18 problemów z poborem energii na 16-calowym MacBooku Pro.",
+     "body": "(„M4 Max on Linux: up to 2.8× the battery life”) Pobór w pięciu testach spadł o 32–64%, na przykład przy wideo 1080p w oknie z 8,83 do 3,16 W. Pomogły między innymi usypianie nieużywanych bloków i mniej pracy GPU. To pomiary jednego laptopa z mocno przyciemnionym ekranem, a część poprawek czeka na włączenie.",
+     "why": "Ciekawa, dobrze zmierzona historia optymalizacji od sterownika po pulpit.",
+     "important": false,
+     "sources": [
+      {
+       "name": "artykuł",
+       "url": "https://axxzywastaken.github.io/aurora-feed/"
+      },
+      {
+       "name": "dyskusja HN",
+       "url": "https://news.ycombinator.com/item?id=51080048"
+      }
+     ],
+     "meta": "▲ 718 · 345 komentarzy"
+    },
+    {
+     "title": "OpenSSH 10.7: poprawki bezpieczeństwa i nowe domyślne klucze",
+     "lead": "Wydanie z 28 grudnia łata między innymi błąd klienta, który mógł wykorzystać wrogi serwer.",
+     "body": "(„OpenSSH 10.7”) ssh-keygen domyślnie tworzy teraz klucze ECDSA P-384 zamiast ed25519. Doszły podpisy postkwantowe ML-DSA-87. Uwaga na niezgodności: stare gniazda ControlPath nie zadziałają, a ProxyJump odrzuca znaki specjalne powłoki.",
+     "why": "Przed aktualizacją sprawdź skrypty i konfigurację SSH na serwerach i w CI.",
+     "important": false,
+     "sources": [
+      {
+       "name": "artykuł",
+       "url": "https://www.openssh.org/releasenotes.html"
+      },
+      {
+       "name": "dyskusja HN",
+       "url": "https://news.ycombinator.com/item?id=51087429"
+      }
+     ],
+     "meta": "▲ 388 · 92 komentarzy"
+    },
+    {
+     "title": "Włamanie do Ansible Galaxy",
+     "lead": "Oficjalny rejestr kolekcji Ansible przejęto przez nieznaną wcześniej lukę. Serwis jest wyłączony.",
+     "body": "(„Major breach of Ansible's official registry”) Według firmy Lava atak nastąpił 7 grudnia, a wykryto go 26 grudnia. Zaleca ona sprawdzić kolekcje pobrane od tego dnia, porównać sumy SHA-256 i w razie wątpliwości wymienić dane dostępowe.",
+     "why": "Samo przypięcie wersji nie chroni przed podmianą paczki; to samo ryzyko dotyczy innych rejestrów.",
      "important": true,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+       "url": "https://lava.security/blog/ansible-galaxy-compromise"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=51074546"
+       "url": "https://news.ycombinator.com/item?id=51090466"
       }
      ],
-     "meta": "▲ 873 · 400 komentarzy"
+     "meta": "▲ 124 · 26 komentarzy"
     },
     {
-     "title": "Google blokuje Gemini w łamaniu szyfrów",
-     "lead": "Najnowsze modele mają odmawiać pomocy w atakach na powszechnie używaną kryptografię.",
-     "body": "Oryginał: „Dedicated Cryptanalysis Safeguards for Gemini”. Nadal wolno m.in. przenosić kod na kryptografię postkwantową i uczyć się kryptoanalizy. Google przyznaje, że zdarzą się błędne odmowy.",
-     "why": "Przy pracy z kryptografią model może czasem odmówić także w uzasadnionych przypadkach.",
+     "title": "FastAPI z wbudowaną obsługą MCP",
+     "lead": "Funkcję z API można jednym dekoratorem udostępnić jako narzędzie dla agentów AI.",
+     "body": "(„FastAPI now supports MCP (powered by FastMCP)”) app.mcp() tworzy serwer pod adresem /mcp, a @mcp.tool wystawia funkcję. Uwaga: zależności FastAPI nie działają dla narzędzi MCP, więc bez osobnej autoryzacji każdy z dostępem do serwera może je wywołać.",
+     "why": "Warto porównać z podejściem do MCP w ASP.NET Core.",
      "important": false,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+       "url": "https://fastapi.tiangolo.com/tutorial/mcp/"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=51074534"
+       "url": "https://news.ycombinator.com/item?id=51086720"
       }
      ],
-     "meta": "▲ 160 · 186 komentarzy"
-    },
-    {
-     "title": "Parsowanie JSON-a na karcie graficznej",
-     "lead": "Wpis pokazuje, jak rozbić parsowanie JSON-a na operacje równoległe.",
-     "body": "Oryginał: „JSON Huang: an algorithm for parsing JSON on GPUs”. Pierwsza część opisuje wykrywanie, które bajty leżą wewnątrz napisów, za pomocą automatu stanów i sum prefiksowych. Autor nie podaje jeszcze pomiarów wydajności.",
-     "why": "Świetny przykład na studia: automat skończony policzony równolegle.",
-     "important": false,
-     "sources": [
-      {
-       "name": "artykuł",
-       "url": "http://chunkofcoal.com/posts/gpu-json/"
-      },
-      {
-       "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=51075712"
-      }
-     ],
-     "meta": "▲ 424 · 83 komentarzy"
-    },
-    {
-     "title": "Asahi Linux: postępy przy Linuksie 7.4",
-     "lead": "Do jądra zgłoszono pierwsze pliki obsługi układów Apple M5, a maszyny wirtualne przyspieszą na M3.",
-     "body": "Oryginał: „Asahi Linux Progress Linux 7.4”. Poprawiono też dźwięk, skalowanie wideo poza GPU i odrzucanie dotyku dłoni na gładziku.",
-     "why": "Linux na Macach staje się coraz realniejszą opcją dla programistów.",
-     "important": false,
-     "sources": [
-      {
-       "name": "artykuł",
-       "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
-      },
-      {
-       "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=51072336"
-      }
-     ],
-     "meta": "▲ 437 · 180 komentarzy"
-    },
-    {
-     "title": "Stryker: sprawdź, czy testy naprawdę coś łapią",
-     "lead": "Narzędzie wstawia do kodu drobne błędy i sprawdza, czy testy je wykryją.",
-     "body": "Oryginał: „Stryker – What is mutation testing?”. Mutant, który przetrwał, wskazuje lukę w testach. Narzędzie obsługuje C# (Stryker.NET), JavaScript, TypeScript i Scalę.",
-     "why": "Możesz od razu wypróbować Stryker.NET na własnym projekcie i zobaczyć więcej niż samo pokrycie kodu.",
-     "important": false,
-     "sources": [
-      {
-       "name": "artykuł",
-       "url": "https://stryker-mutator.io/docs/"
-      },
-      {
-       "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=51071138"
-      }
-     ],
-     "meta": "▲ 72 · 44 komentarzy"
+     "meta": "▲ 130 · 34 komentarzy"
     }
    ]
   }
