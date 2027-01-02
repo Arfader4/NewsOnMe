@@ -1,54 +1,54 @@
 {
- "edition": "2027-01-01",
- "generated": "2027-01-01T07:00:00+01:00",
+ "edition": "2027-01-02",
+ "generated": "2027-01-02T06:50:24+01:00",
  "demo": false,
  "summary": [
-  "Od 20:00 pomarańczowe ostrzeżenie IMGW: porywy wiatru do 90 km/h, do soboty do 9:00.",
-  "Na trasie Bystra→Bielsko nie znaleziono zgłoszonych utrudnień.",
-  "Autobusy MZK ruszają dopiero o 9:45 i jeżdżą jak w niedzielę.",
-  "Zatankuj do poniedziałku: od wtorku benzyna może zdrożeć o ponad 30 gr na litrze.",
-  "Rosja i Ukraina oskarżają się o łamanie rozejmu, który kończy się dziś wieczorem."
+  "Po nocnej wichurze strażacy z Bielska i powiatu wyjeżdżali 115 razy do 3:20.",
+  "Na trasie Bystra→Bielsko nie znaleziono blokad, ale na jezdni mogą leżeć gałęzie. Ostrzeżenie IMGW trwa do 9:00.",
+  "USA i Izrael wznowiły ataki na Iran, a Iran odpowiedział rakietami.",
+  "Ropa drożeje, a limity cen paliw wygasają w poniedziałek. Warto zatankować w weekend.",
+  "Dla programistów: przeglądarki do 15 marca przestaną ufać urzędom certyfikacji z P-256."
  ],
  "weather": {
   "place": "Bystra / Bielsko-Biała",
   "now": {
-   "temp": 2,
+   "temp": 4,
    "feels": -2,
-   "desc": "pochmurno",
+   "desc": "pochmurno, silny wiatr",
    "icon": "cloud"
   },
-  "max": 5,
-  "min": 1,
-  "wind": "SW 28 km/h",
-  "precip": "8%",
+  "max": 6,
+  "min": 0,
+  "wind": "S 27 km/h",
+  "precip": "33%",
   "hourly": [
    {
     "h": "06",
-    "t": 2
-   },
-   {
-    "h": "08",
-    "t": 2
-   },
-   {
-    "h": "10",
-    "t": 3
-   },
-   {
-    "h": "12",
-    "t": 5
-   },
-   {
-    "h": "14",
     "t": 4
    },
    {
+    "h": "08",
+    "t": 4
+   },
+   {
+    "h": "10",
+    "t": 5
+   },
+   {
+    "h": "12",
+    "t": 6
+   },
+   {
+    "h": "14",
+    "t": 5
+   },
+   {
     "h": "16",
-    "t": 3
+    "t": 4
    },
    {
     "h": "18",
-    "t": 2
+    "t": 3
    },
    {
     "h": "20",
@@ -56,39 +56,57 @@
    },
    {
     "h": "22",
-    "t": 4
+    "t": 2
    }
   ],
-  "mountains": "Skrzyczne (stacja na 1160 m, pomiar 6:45): -4,2°C, wiatr ok. 15 km/h, porywy ok. 31 km/h. Wieczorem wiatr mocno przybierze. W Szczyrku od -1 do 3°C.",
+  "mountains": "Skrzyczne (stacja na 1160 m, pomiar 6:45): -1,5°C, wiatr ok. 23 km/h, porywy ok. 45 km/h. W Szczyrku od -1 do 3°C, możliwy słaby deszcz ze śniegiem.",
   "warnings": [
    {
     "level": 2,
-    "text": "IMGW: silny wiatr od 20:00 do soboty do 9:00, porywy do 90 km/h. Dotyczy Bielska-Białej oraz powiatów bielskiego, cieszyńskiego, żywieckiego i pszczyńskiego. Miejscami możliwe zawieje i zamiecie."
+    "text": "IMGW: silny wiatr do 9:00, porywy do 90 km/h. Dotyczy Bielska-Białej i powiatu bielskiego. W górach możliwe zawieje i zamiecie."
    }
   ],
-  "tip": "Przed 20:00 schowaj z balkonu i podwórka lekkie rzeczy. Nie parkuj na noc pod drzewami."
+  "tip": "Jeśli możesz, wyjedź dopiero po 9:00. W niedzielę ok. 0°C i możliwe śliskie drogi."
  },
  "roads": {
   "status": "uwaga",
-  "summary": "Na trasie Bystra→Bielsko (DW942) nie znaleziono zgłoszonych wypadków ani blokad. Do 9:00 zamknięta jest część centrum Bielska, a po 20:00 uważaj na silny wiatr.",
+  "summary": "Na trasie Bystra→Bielsko (DW942) nie znaleziono zgłoszonych wypadków ani blokad. Po wichurze uważaj na gałęzie, a dalej na DW942, na Salmopolu, nocą leżało powalone drzewo.",
   "alerts": [
+   {
+    "place": "szczyrk",
+    "road": "DW942",
+    "severity": "mid",
+    "title": "Salmopol: powalone drzewo",
+    "detail": "Zgłoszenie z piątku z 22:41. Nie wiadomo, czy droga była zablokowana ani czy drzewo już usunięto.",
+    "source": "Bielskie Drogi",
+    "url": "https://www.bielskiedrogi.pl/zdarzenie/19951"
+   },
+   {
+    "place": "buczkowice",
+    "road": "inna",
+    "severity": "low",
+    "title": "Buczkowice: drzewo na ul. Wiślańskiej",
+    "detail": "W piątek ok. 23:20 powalone drzewo uszkodziło pojazd. O blokadzie drogi nie ma informacji.",
+    "source": "Bielskie Drogi",
+    "url": "https://www.bielskiedrogi.pl/zdarzenie/19952"
+   },
    {
     "place": "centrum",
     "road": "inna",
-    "severity": "low",
-    "title": "Do 9:00 zamknięte Cyniarska i Targowa",
-    "detail": "To pozostałość po miejskim sylwestrze. Zamknięcie ma potrwać do dziś do 9:00.",
-    "source": "miastodzis.pl",
-    "url": "https://miastodzis.pl/bielsko-biala/utrudnienia/"
+    "severity": "mid",
+    "title": "Partyzantów: uszkodzona sygnalizacja",
+    "detail": "Światła ucierpiały w nocnej wichurze. Nie podano, na którym skrzyżowaniu ani czy już działają.",
+    "source": "bielsko.biala.pl",
+    "url": "https://bielsko.biala.pl/nasygnale/aktualnosci/63359/z-ostatniej-chwili-silny-wiatr-przewraca-drzewa-kilkadziesiat-wyjazdow-strazy-pozarnej-foto"
    },
    {
     "place": "",
     "road": "inna",
     "severity": "low",
-    "title": "Tresna: osuwisko przy ul. Nad Jeziorem",
-    "detail": "Osuwisko ma ok. 30 m, zapowiedziano betonowe zapory. Obok, w Zarzeczu, droga 1406S jest od czwartku znów przejezdna.",
-    "source": "Radio BIELSKO",
-    "url": "https://www.radiobielsko.pl/powiat-zywiecki/droga-otwarta-koniec-wielomiesiecznych-utrudnien/110256/"
+    "title": "Rajcza: drzewo na drodze powiatowej",
+    "detail": "Strażaków wezwano w rejon Pod Grapami w piątek o 22:19.",
+    "source": "zywiecinfo.pl",
+    "url": "https://zywiecinfo.pl/pl/473_112/128750_silny-wiatr-na-zywiecczyznie-powalone-drzewo-i-kolejne-miejscowosci-bez-pradu.html"
    }
   ]
  },
@@ -98,84 +116,80 @@
    "name": "Bielsko-Biała i okolice",
    "items": [
     {
-     "title": "Przetarg na drugi etap obwodnicy",
-     "lead": "Nowa droga połączy Wyzwolenia z Krakowską przed węzłem Lipnik.",
-     "body": "Odcinek ma ok. 1,6 km, a przy Krakowskiej powstanie rondo turbinowe. Otwarcie ofert zaplanowano na 4 lutego. Cała północna obwodnica śródmiejska ma kosztować ponad 590 mln zł, z czego 320 mln zł daje UE. Koniec prac: przełom 2028 i 2029 roku.",
-     "why": "Po otwarciu ominiesz centrum, jadąc na północ i wschód miasta, ale wcześniej czeka nas duża budowa.",
+     "title": "Wichura: 115 wyjazdów strażaków do 3:20",
+     "lead": "Wiatr łamał drzewa i zrywał poszycia dachów w Bielsku-Białej i powiecie.",
+     "body": "Na ul. Zielonej drzewo spadło na plac zabaw, a na Partyzantów ucierpiała sygnalizacja świetlna. Na Żywieckiej wiatr naderwał blaszane pokrycie dachu. Na Cieszyńskiej latający namiot reklamowy uszkodził samochód. Zgłoszenia nadal napływały, gdy powstawał artykuł.",
+     "why": "Jeśli dziś wyjeżdżasz, licz się z gałęziami na jezdni i niesprawnymi światłami na Partyzantów.",
      "important": true,
      "sources": [
       {
        "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63334/przetarg-na-drugi-etap-obwodnicy-rondo-turbinowe-oraz-skanalizowane-skrzyzowanie-wizualizacje"
+       "url": "https://bielsko.biala.pl/nasygnale/aktualnosci/63359/z-ostatniej-chwili-silny-wiatr-przewraca-drzewa-kilkadziesiat-wyjazdow-strazy-pozarnej-foto"
       }
      ]
     },
     {
-     "title": "Piastowska: asfalt gotowy poza rondami",
-     "lead": "Prace są zaawansowane w ponad 91%, a koniec zapowiadany jest na marzec.",
-     "body": "Do 15 stycznia, jeśli pozwoli pogoda, ekipy chcą dokończyć kolejne warstwy rond przy Słowackiego i Sobieskiego. Później wytwórnie asfaltu idą do remontu, więc zostaną głównie prace brukarskie i betonowe.",
-     "why": "Jeśli jeździsz Piastowską, licz się z budową jeszcze do marca.",
+     "title": "Żywiecczyzna: wiele miejscowości bez prądu",
+     "lead": "Czytelnicy zgłaszali awarie m.in. w Lipowej, Radziechowach, Rajczy i Milówce.",
+     "body": "Prądu brakowało też w części Żywca: Sporyszu, Moszczanicy i Zabłociu. W Rajczy drzewo przewróciło się na drogę powiatową. Liczby odbiorców bez zasilania nie podano.",
+     "why": "Awarię sieci zgłosisz pod numerem 991, a zerwanych przewodów nie dotykaj.",
+     "important": false,
+     "sources": [
+      {
+       "name": "zywiecinfo.pl",
+       "url": "https://zywiecinfo.pl/pl/473_112/128750_silny-wiatr-na-zywiecczyznie-powalone-drzewo-i-kolejne-miejscowosci-bez-pradu.html"
+      }
+     ]
+    },
+    {
+     "title": "S52 do Głogoczowa: w tym roku komplet wniosków",
+     "lead": "GDDKiA chce złożyć wnioski o zgodę na budowę wszystkich czterech odcinków Beskidzkiej Drogi Integracyjnej.",
+     "body": "Ekspresówka ma mieć ponad 61 km i 12 węzłów, a roboty pochłoną ok. 8 mld zł. Najbardziej zaawansowany jest odcinek Bielsko-Biała – Bulowice. Budowa może ruszyć na przełomie 2028 i 2029 roku.",
+     "why": "Nowa trasa ma odciążyć zatłoczoną DK52 w stronę Kęt i Krakowa.",
      "important": false,
      "sources": [
       {
        "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63335/asfalt-na-jezdniach-piastowskiej-gotowy-pozostaly-tylko-ronda-marcowy-termin-niezagrozony-foto"
+       "url": "https://bielsko.biala.pl/aktualnosci/63357/przelom-coraz-blizej-w-tym-roku-zloza-wszystkie-cztery-wnioski-o-pozwolenie-na-budowe-bdi-foto"
       }
      ]
     },
     {
-     "title": "Autobusy MZK dziś od 9:45",
-     "lead": "W Nowy Rok obowiązuje rozkład niedzielny.",
-     "body": "W sobotę i niedzielę autobusy jeżdżą normalnie. 4 i 5 stycznia nie kursuje linia 14, a na kilkunastu innych wypada część kursów. W Trzech Króli znów rozkład niedzielny.",
-     "why": "Przyda się, jeśli w poniedziałek lub wtorek zostawisz auto w domu.",
+     "title": "Podbeskidzie z ok. 3 mln zł straty",
+     "lead": "Strata klubu za sezon 2025/2026 wzrosła z 1,7 mln do ok. 2,95 mln zł.",
+     "body": "Sprzedaż przyniosła 4,38 mln zł, a koszty sięgnęły ok. 14,5 mln zł. Same wynagrodzenia pochłonęły ponad 9 mln zł. Kapitały własne są ujemne, a miasto przekazało w ostatnim roku ponad 8,2 mln zł dotacji.",
+     "why": "Klub żyje w dużej mierze z pieniędzy miasta.",
      "important": false,
      "sources": [
       {
        "name": "bielsko.biala.pl",
-       "url": "https://bielsko.biala.pl/aktualnosci/63336/sylwester-i-nowy-rok-z-ograniczeniami-beda-dodatkowe-autobusy-nocne-i-zmiany-az-do-trzech-kroli"
+       "url": "https://bielsko.biala.pl/aktualnosci/63341/3-miliony-straty-i-przeslanka-do-upadlosci-kto-by-sie-spodziewal-ze-plan-naprawczy-to-fasada"
       }
      ]
     },
     {
-     "title": "Nocne pożary w Czechowicach i Bielsku",
-     "lead": "W Czechowicach-Dziedzicach spłonął garaż, prawdopodobnie od fajerwerków.",
-     "body": "Pięć zastępów gasiło ogień przy ul. Bocianiej i uratowało dom. Tuż po północy zapaliły się też kontenery na śmieci przy ul. Kukułek w Bielsku-Białej. Doniesienia nie wspominają o poszkodowanych.",
-     "why": "To na razie pierwsze, krótkie informacje z nocy.",
+     "title": "Od poniedziałku autobusy znów na dwóch pętlach",
+     "lead": "4 stycznia wracają do użytku pętle Osiedle Beskidzkie i Osiedle Polskich Skrzydeł.",
+     "body": "Na Beskidzkie pojadą linie 1, 3, 6, 20, 23, 34, 50 i N1, a na Polskich Skrzydeł 4, 15 i 34. Linia 28 wraca na Osiedle Wojska Polskiego. W tym roku na obu pętlach mają stanąć ładowarki dla elektrycznych autobusów.",
+     "why": "Przyda się, gdy zostawisz auto w domu.",
      "important": false,
      "sources": [
       {
-       "name": "Czechowice",
-       "url": "https://bielsko.biala.pl/nasygnale/aktualnosci/63347/z-ostatniej-chwili-pozar-garazu-w-noc-sylwestrowa-prawdopodobnie-zapalilo-sie-od-fajerwerkow-foto"
-      },
-      {
-       "name": "Kukułek",
-       "url": "https://bielsko.biala.pl/nasygnale/aktualnosci/63348/z-ostatniej-chwili-krotko-po-polnocy-zauwazyli-ogien-zapalily-sie-kontenery-z-opadami-foto"
+       "name": "bielsko.info",
+       "url": "https://www.bielsko.info/wiadomosci/50225-autobusy-wracaja-na-petle-na-beskidzkim-i-polskich-skrzydel-zmiany-od-4-stycznia-bielsko-biala"
       }
      ]
     },
     {
-     "title": "Cztery nowe karetki dla Bielska",
-     "lead": "Karetki i sprzęt medyczny kosztowały ponad 5,7 mln zł.",
-     "body": "Trzy ambulanse 4x4 dostało pogotowie, a czwarty, do przewozu noworodków i wcześniaków, Szpital Pediatryczny. Ponad 5,2 mln zł dał budżet państwa, a ok. 460 tys. zł powiat bielski.",
-     "why": "Napęd 4x4 ułatwi zimą dojazd do górskich miejscowości.",
+     "title": "Narty: wiatr może zatrzymać kolejki",
+     "lead": "Szczyrk Mountain Resort planuje start o 8:30, a kolej na Skrzyczne o 8:00.",
+     "body": "Resort zastrzega możliwe przerwy z powodu wiatru. Stok na Dębowcu jest zamknięty do odwołania. Plan ułożono w piątek, więc w sobotę mógł się zmienić.",
+     "why": "Przed wyjazdem sprawdź komunikat stacji.",
      "important": false,
      "sources": [
       {
-       "name": "Radio BIELSKO",
-       "url": "https://www.radiobielsko.pl/powiat-bielski/bielsko-biala-nowe-karetki-sprzet-medyczny-5-7-mln/110285/"
-      }
-     ]
-    },
-    {
-     "title": "Ruszyło 11. Wyzwanie na Klimczok",
-     "lead": "Od północy znów liczą się wejścia na Klimczok.",
-     "body": "Organizatorzy przewidzieli progi medalowe za liczbę wejść. Dotychczasowy rekord to 180.",
-     "why": "Klimczok masz tuż obok. Dziś najlepiej zejść przed wieczorem, bo od 20:00 mocno powieje.",
-     "important": false,
-     "sources": [
-      {
-       "name": "Radio BIELSKO",
-       "url": "https://www.radiobielsko.pl/bielsko-biala/wyzwanie-na-klimczok-2027-zasady-rekord-medale/110315/"
+       "name": "bielsko.info",
+       "url": "https://www.bielsko.info/wiadomosci/50251-gdzie-na-narty-w-beskidach-czynne-stoki-i-godziny-na-weekend-1-3-stycznia"
       }
      ]
     }
@@ -186,80 +200,67 @@
    "name": "Polska",
    "items": [
     {
-     "title": "Dron pod Hrubieszowem: nota dla Rosji",
-     "lead": "Polska przekazała Rosji zdjęcia szczątków maszyny.",
-     "body": "Dron spadł 26 grudnia koło miejscowości Miętkie-Kolonia. Był w Polsce ok. 2,5 minuty i przeleciał ok. 20 km. Według ministra Siemoniaka to odrzutowy Gierań-5, który ma tylko Rosja. Putin wcześniej zaprzeczał.",
-     "why": "To oficjalna odpowiedź na rosyjskie zaprzeczenia i kolejne naruszenie polskiej przestrzeni powietrznej.",
+     "title": "Halny zniszczył jarmark w Zakopanem",
+     "lead": "Wiatr powalił dziesiątki drzew i rozbił stragany na placu Niepodległości.",
+     "body": "Jedno z drzew spadło na zaparkowany samochód. Strażacy apelowali, by nie wychodzić z domów.",
+     "why": "Jeśli planujesz weekend w Tatrach, lepiej go przełóż.",
      "important": true,
      "sources": [
       {
-       "name": "TVN24",
-       "url": "https://tvn24.pl/polska/dron-pod-hrubieszowem-polski-rzad-wyslal-note-protestacyjna-do-rosji-ze-zdjeciami-szczatkow-maszyny-st9412758"
+       "name": "SilesiON",
+       "url": "https://silesion.pl/silny-wiatr-bielsko-biala-zywiec-przerwy-w-dostawie-pradu/"
       }
      ]
     },
     {
-     "title": "Orędzie noworoczne prezydenta",
-     "lead": "Karol Nawrocki skrytykował deficyt i zażądał od rządu planu naprawy.",
-     "body": "Wezwał Sejm do prac nad swoim projektem obniżki cen prądu. Podał, że podpisał 364 ustawy, a 59 zawetował. Mówił też o uczciwości wyborów parlamentarnych w 2027 roku i sporze o Trybunał Konstytucyjny.",
-     "why": "Zapowiada rok ostrego sporu prezydenta z rządem przed wyborami.",
+     "title": "Tusk: presja Rosji może znacząco wzrosnąć",
+     "lead": "Premier wygłosił w piątek wieczorem orędzie noworoczne.",
+     "body": "Mówił o sabotażach, obcych dronach i próbach sparaliżowania decyzji państwa. Zarzucił prezydentowi, że wetami odbiera rządowi narzędzia obrony. Miniony rok nazwał udanym, ale niełatwym.",
+     "why": "Spór rządu z prezydentem będzie osią roku wyborczego.",
      "important": false,
      "sources": [
       {
        "name": "TVN24",
-       "url": "https://tvn24.pl/polska/prezydent-karol-nawrocki-wyglosil-oredzie-noworoczne-st9412779"
+       "url": "https://tvn24.pl/polska/premier-donald-tusk-wyglosil-noworoczne-oredzie-mowil-o-rosji-prezydenckich-wetach-i-polskim-cudzie-st9413811"
       }
      ]
     },
     {
-     "title": "Akt oskarżenia przeciwko Michałowi Wosiowi",
-     "lead": "Sprawa pięciu osób dotyczy Służby Więziennej.",
-     "body": "Prokuratura zarzuca byłemu wiceministrowi sprawiedliwości m.in. podpisywanie z naruszeniem prawa decyzji o awansach i stanowiskach. Wśród oskarżonych jest też były szef Służby Więziennej. O winie zdecyduje sąd na warszawskim Mokotowie.",
-     "why": "To kolejne rozliczenie poprzedniej ekipy w resorcie sprawiedliwości, które trafia do sądu.",
+     "title": "Śledztwo smoleńskie do 31 marca",
+     "lead": "Prokuratura Krajowa przedłużyła postępowanie, które miało się skończyć z końcem 2026 roku.",
+     "body": "W listopadzie przedstawiono opinię 22 biegłych. Wskazali oni na serię błędów przy podejściu do lądowania i wykluczyli wybuch. Prokuratura nie przesądza, czy to ostatnie przedłużenie.",
+     "why": "Po niemal 17 latach sprawa może zbliżać się do finału.",
      "important": false,
      "sources": [
       {
        "name": "TVN24",
-       "url": "https://tvn24.pl/polska/akt-oskarzenia-przeciwko-michalowi-wosiowi-prokuratura-kieruje-sprawe-do-sadu-st9412696"
+       "url": "https://tvn24.pl/polska/prokuratura-krajowa-podala-termin-koncowy-sledztwa-w-sprawie-katastrofy-smolenskiej-st9413649"
       }
      ]
     },
     {
-     "title": "Tatry: godzinę pod lawiną i przeżył",
-     "lead": "Turysta spadł ok. 400 m w rejonie Małej Świstówki.",
-     "body": "Lawina zeszła w czwartek przed południem. Mężczyzna był przytomny, ale miał ciężkie urazy i temperaturę ciała 23,9°C. Nie miał detektora lawinowego. W polskich Tatrach obowiązuje drugi stopień zagrożenia, w słowackich trzeci.",
-     "why": "Ważne, jeśli planujesz weekend w Tatrach: wiatr ma tam być silny do soboty.",
+     "title": "Sędziowie po 65. roku życia bez zgody KRS",
+     "lead": "Sejm przyjął przepisy ułatwiające im dalsze orzekanie.",
+     "body": "Wystarczą oświadczenie i zaświadczenie o zdolności do pracy. Starszym sędziom będzie można ograniczyć przydział spraw nawet o połowę. Powszechny wiek emerytalny się nie zmienia.",
+     "why": "Nagłówki o emeryturze od 70 lat nie dotyczą ogółu pracowników.",
      "important": false,
      "sources": [
       {
-       "name": "TVN24",
-       "url": "https://tvn24.pl/krakow/tatry-lawina-porwala-turyste-st9412233"
+       "name": "gs24.pl",
+       "url": "https://gs24.pl/wiek-emerytalny-wydluzony-do-70-roku-zycia-sejm-przyjal-nowe-przepisy/ar/c1p2-29549929"
       }
      ]
     },
     {
-     "title": "Śmiertelny wypadek w Dąbroszynie",
-     "lead": "W zderzeniu dwóch aut zginęli obaj kierowcy.",
-     "body": "Do wypadku doszło w sylwestra ok. 18:00 na drodze wojewódzkiej 132 w Lubuskiem. Do szpitala trafił 10-letni chłopiec.",
-     "why": "To jeden z najtragiczniejszych wypadków ostatniego dnia roku.",
+     "title": "Śląskie: dwa razy więcej zgonów niż urodzeń",
+     "lead": "W pierwszej połowie 2026 roku urodziło się 11 497 dzieci, a zmarły 25 782 osoby.",
+     "body": "Ludności ubyło we wszystkich 19 miastach na prawach powiatu, łącznie o 10 355 osób. Liczbowo najwięcej straciła Częstochowa, a procentowo Świętochłowice.",
+     "why": "Do tej grupy miast należy także Bielsko-Biała.",
      "important": false,
      "sources": [
       {
-       "name": "TVN24",
-       "url": "https://tvn24.pl/lubuskie/dabroszyn-tragiczny-wypadek-na-dw132-nie-zyja-dwie-osoby-st9412778"
-      }
-     ]
-    },
-    {
-     "title": "Od niedzieli wraca śnieg",
-     "lead": "W górach na południowym wschodzie może spaść 15–20 cm.",
-     "body": "W niedzielę najmocniej popada na południowym wschodzie. W poniedziałek śnieg obejmie południe i wschód kraju, prognoza mówi o 5–10 cm i zawiejach. Temperatura spadnie w okolice zera.",
-     "why": "W poniedziałek rano zostaw sobie więcej czasu na dojazd do pracy.",
-     "important": false,
-     "sources": [
-      {
-       "name": "TVN24",
-       "url": "https://tvn24.pl/tvnmeteo/prognoza/wraz-z-nowym-rokiem-wroci-sniezna-zima-kto-doswiadczy-jej-jako-pierwszy-st9412645"
+       "name": "Dziennik Zachodni",
+       "url": "https://dziennikzachodni.pl/slaskie-sie-kurczy-w-tych-miastach-najszybciej-ubywa-mieszkancow/ar/c1p2-29652487"
       }
      ]
     }
@@ -270,67 +271,71 @@
    "name": "Świat",
    "items": [
     {
-     "title": "Ukraina: rozejm z tysiącami naruszeń",
-     "lead": "Ukraina mówi o ponad 3,9 tys. naruszeń, Rosja o 420.",
-     "body": "Według Kijowa od początku rozejmu zginęły trzy osoby. W Charkowie dron trafił w auto i zabił dziecko. Rozejm kończy się dziś o 22:01 czasu polskiego, a następny zaplanowano na 5–7 stycznia.",
-     "why": "Przebieg rozejmu pokazuje, jak trudno będzie o trwałe zawieszenie broni.",
+     "title": "USA i Izrael znów bombardują Iran",
+     "lead": "W piątek wieczorem uderzono rakietami, samolotami i dronami, a Iran odpowiedział.",
+     "body": "Irański Czerwony Półksiężyc mówi o atakach w co najmniej 27 z 31 prowincji. Agencja Tasnim podała, że zginął Said Dżalili, były szef Rady Bezpieczeństwa Narodowego. Los najwyższego przywódcy Modżtaby Chameneiego jest nieznany. Trump twierdzi, że Iran planował zamachy na amerykańskich polityków.",
+     "why": "Eskalacja uderza w ceny ropy, więc odczujesz ją na stacji.",
      "important": true,
      "sources": [
       {
        "name": "TVN24",
-       "url": "https://tvn24.pl/swiat/wojna-w-ukrainie-rosja-i-ukraina-wzajemnie-oskarzaja-sie-o-lamanie-rozejmu-st9412839"
+       "url": "https://tvn24.pl/swiat/atak-usa-i-izraela-na-iran-uderzenia-odwetowe-co-warto-wiedziec-najwazniejsze-informacje-st9413884"
       }
      ]
     },
     {
-     "title": "700 ukraińskich jeńców wróciło do domu",
-     "lead": "W środę i czwartek wymieniono po 350 jeńców z każdej strony.",
-     "body": "To trzeci i czwarty etap większej wymiany. Około 7 stycznia każda strona ma uwolnić po 500 kolejnych osób.",
-     "why": "Wymiany jeńców działają mimo sporów o rozejm.",
+     "title": "Irańskie rakiety spadły w pięciu krajach",
+     "lead": "Iran zaatakował Izrael i bazy USA na Bliskim Wschodzie.",
+     "body": "Rakiety spadły też w Arabii Saudyjskiej, Emiratach, Kuwejcie i Jordanii, jak podały ich władze. W Izraelu 59 osób odniosło lekkie obrażenia w drodze do schronów. Izrael zamknął szkoły i zakazał zgromadzeń.",
+     "why": "Przed lotem w ten region sprawdź komunikaty linii i MSZ.",
      "important": false,
      "sources": [
       {
        "name": "TVN24",
-       "url": "https://tvn24.pl/swiat/wojna-w-ukrainie-rosja-i-ukraina-wzajemnie-oskarzaja-sie-o-lamanie-rozejmu-st9412839"
-      }
-     ]
-    },
-    {
-     "title": "Kaszmir: lawina zasypała wioskę",
-     "lead": "Pod śniegiem jest co najmniej 65 osób. Władze twierdzą, że nikt nie przeżył.",
-     "body": "Lawina zeszła na Gund Gul Sheikh w dolinie Gurez. Wieś była odcięta od świata przez tydzień opadów, więc wiadomość dotarła z opóźnieniem. Śmigłowców nie użyto z obawy przed kolejnymi lawinami.",
-     "why": "To jedna z największych tragedii ostatnich dni.",
-     "important": true,
-     "sources": [
+       "url": "https://tvn24.pl/swiat/atak-usa-i-izraela-na-iran-uderzenia-odwetowe-co-warto-wiedziec-najwazniejsze-informacje-st9413884"
+      },
       {
-       "name": "TVN24",
-       "url": "https://tvn24.pl/tvnmeteo/swiat/sluzby-boja-sie-uzyc-smiglowcow-lawina-w-indyjskim-kaszmirze-zabila-ponad-60-osob-st9411710"
+       "name": "Anadolu",
+       "url": "https://www.aa.com.tr/en/world/morning-briefing-jan-2-2027/4179070"
       }
      ]
     },
     {
-     "title": "Iran: USA znów rozważają naloty",
-     "lead": "Trump mówi, że nie podjął jeszcze decyzji.",
-     "body": "Według koreańskiej stacji SBS, która powołuje się na doniesienia mediów, chodzi o naloty na dużą skalę. Katar i Oman prowadzą pilne rozmowy, by złagodzić napięcie.",
-     "why": "Eskalacja w tym regionie zwykle podnosi ceny ropy, a potem paliw.",
+     "title": "Kuba zrywa stosunki z USA",
+     "lead": "To odpowiedź na poniedziałkowe amerykańskie uderzenia w Hawanie.",
+     "body": "Według „Wall Street Journal” USA rozmieszczają sprzęt do ewentualnych kolejnych ataków. Waszyngton twierdzi, że Kuba szybko rozwija drony.",
+     "why": "USA prowadzą teraz operacje w dwóch miejscach naraz.",
      "important": false,
      "sources": [
       {
-       "name": "SBS",
-       "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008919129"
+       "name": "Anadolu",
+       "url": "https://www.aa.com.tr/en/world/morning-briefing-jan-2-2027/4179070"
       }
      ]
     },
     {
-     "title": "Wichura nad zachodnią Europą",
-     "lead": "We Francji prognozowano na dziś porywy do 130–140 km/h.",
-     "body": "W Bretanii i Normandii miejscami mogło to być nawet 150 km/h. W górach Niemiec zapowiadano do 120 km/h i 20–30 cm śniegu. To prognoza z czwartku.",
-     "why": "Ważne, jeśli ktoś z bliskich wraca dziś autem lub samolotem z zachodu.",
+     "title": "Rozejm w Ukrainie wygasł",
+     "lead": "48-godzinna przerwa noworoczna skończyła się w piątek późnym wieczorem.",
+     "body": "Obie strony zarzucają sobie tysiące naruszeń, ale nie zgłosiły dużych ataków dalekiego zasięgu. To był drugi z trzech świątecznych rozejmów.",
+     "why": "Zaplanowany jest jeszcze jeden, więc warto patrzeć, czy dojdzie do skutku.",
      "important": false,
      "sources": [
       {
-       "name": "Dziennik.pl",
-       "url": "https://pogoda.dziennik.pl/aktualnosci/artykuly/11424295,pierwsza-wichura-2027-roku-uderzy-w-europe-wiatr-do-150-kmh-i-sniezyce-co-czeka-polske-w-nowy-rok.html"
+       "name": "Anadolu",
+       "url": "https://www.aa.com.tr/en/world/morning-briefing-jan-2-2027/4179070"
+      }
+     ]
+    },
+    {
+     "title": "Kaszmir: już 72 ofiary lawiny",
+     "lead": "Dziesięć osób wciąż uważa się za zaginione.",
+     "body": "O zejściu lawiny na wioskę pisaliśmy wczoraj. Od tego czasu bilans wzrósł.",
+     "why": "To jedna z najtragiczniejszych wiadomości początku roku.",
+     "important": false,
+     "sources": [
+      {
+       "name": "Anadolu",
+       "url": "https://www.aa.com.tr/en/world/morning-briefing-jan-2-2027/4179070"
       }
      ]
     }
@@ -341,41 +346,45 @@
    "name": "Gospodarka",
    "items": [
     {
-     "title": "Paliwo zdrożeje od wtorku",
-     "lead": "Do poniedziałku obowiązują stare limity, potem dojdzie wyższa akcyza.",
-     "body": "Do 4 stycznia litr Pb95 kosztuje najwyżej 5,96 zł, Pb98 6,59 zł, a diesla 6,85 zł. Reflex prognozuje później średnio 6,20 zł za Pb95 i 7,07 zł za diesla. Obniżony VAT i limity cen zostają do końca stycznia.",
-     "why": "Przy baku 50 l tankowanie benzyny do poniedziałku oszczędzi ok. 15 zł.",
+     "title": "Ropa może mocno podrożeć",
+     "lead": "Jeszcze przed atakiem na Iran Brent zdrożał o 7,1%, do 90,33 dolara za baryłkę.",
+     "body": "W weekendowym handlu na platformie IG amerykańska ropa WTI rosła o blisko 8%. Zwykłe notowania ruszą w niedzielę wieczorem. W całym 2026 roku Brent podrożał o ok. 48%.",
+     "why": "Droższa ropa może jeszcze podbić ceny paliw, które i tak mają wzrosnąć po weekendzie.",
      "important": true,
      "sources": [
       {
+       "name": "Reuters / Yahoo",
+       "url": "https://finance.yahoo.com/energy/articles/renewed-attacks-iran-put-fresh-042517201.html"
+      },
+      {
+       "name": "Nacionale",
+       "url": "https://www.nacionale.com/en/articles/will-gas-prices-go-up-after-new-iran-strikes-january-2027-oil-90-markets-reopen-sunday"
+      }
+     ]
+    },
+    {
+     "title": "Do poniedziałku Pb95 najwyżej za 5,96 zł",
+     "lead": "Limit dla Pb98 to 6,59 zł, a dla diesla 6,85 zł.",
+     "body": "Ceny obowiązują do 4 stycznia. Wyższa akcyza ma dodać ok. 30–40 gr na litrze w najbliższych dniach. Obniżony VAT zostaje.",
+     "why": "Zatankuj w ten weekend: przy 50 litrach to ok. 15–20 zł różnicy.",
+     "important": false,
+     "sources": [
+      {
+       "name": "Wprost",
+       "url": "https://biznes.wprost.pl/twoj-portfel/12546363/ceny-paliw-1-4-stycznia-2027-r-jest-obwieszczenie-po-zmianach.html"
+      }
+     ]
+    },
+    {
+     "title": "L4 w jednej pracy, a w drugiej nie",
+     "lead": "Od 1 stycznia zwolnienie u jednego pracodawcy nie musi wykluczać pracy u innego.",
+     "body": "Warunkiem jest stan zdrowia, który na to pozwala. O takie rozwiązanie trzeba poprosić lekarza w czasie wizyty, a decyzja należy do niego.",
+     "why": "Ważne, jeśli łączysz etat z drugą umową.",
+     "important": false,
+     "sources": [
+      {
        "name": "TVN24 Biznes",
-       "url": "https://tvn24.pl/biznes/pieniadze/ceny-paliw-w-polsce-prognozy-na-poczatek-roku-analitycy-tankowanie-zrobi-sie-drozsze-po-4-stycznia-st9412590"
-      }
-     ]
-    },
-    {
-     "title": "Co zmienia się od dziś",
-     "lead": "Płaca minimalna wynosi 4950 zł brutto, a stawka godzinowa 32,30 zł.",
-     "body": "Rośnie akcyza na alkohol i płyny do e-papierosów. Podatek od zakupu rzeczy używanych zapłacisz dopiero powyżej 3000 zł, a nie 1000 zł. Z ulgi internetowej nie skorzystają już nowe osoby. Od 18 stycznia wniosek o rejestrację auta złożysz w mObywatelu.",
-     "why": "Wyższy próg podatku ucieszy kupujących np. używany laptop.",
-     "important": false,
-     "sources": [
-      {
-       "name": "nowiny24.pl",
-       "url": "https://nowiny24.pl/zmiany-od-1-stycznia-2027-roku-nowe-podatki-wyzsza-placa-minimalna-drozszy-alkohol-i-zmiany-dla-kierowcow/ar/c3p2-29567861"
-      }
-     ]
-    },
-    {
-     "title": "Korea: eksport w górę o 103%",
-     "lead": "W grudniu sięgnął 141,3 mld dolarów i przebił prognozy.",
-     "body": "To 19. miesiąc wzrostu z rzędu, a napędza go boom na chipy. Rekordowa była też nadwyżka handlowa.",
-     "why": "Popyt na układy pozostaje ogromny, co nie wróży szybkich obniżek cen sprzętu.",
-     "important": false,
-     "sources": [
-      {
-       "name": "DailyDigest",
-       "url": "https://dailydigest.com/story/south-korea-sets-december-trade-surplus-record-as-exports-climb-1033-1326341/"
+       "url": "https://tvn24.pl/biznes/z-kraju/duze-zmiany-w-l4-to-nie-wykluczy-mozliwosci-pracy-gdzie-indziej-st9412971"
       }
      ]
     }
@@ -386,41 +395,41 @@
    "name": "Technologia",
    "items": [
     {
-     "title": "Musk na krótko odciął swoim ludziom Claude'a",
-     "lead": "Pracownicy SpaceX i Tesli na kilka dni stracili dostęp do modeli Anthropic.",
-     "body": "Powodem miał być spór o dane. Według „NYT” inżynierowie SpaceX ponad rok używali modeli Anthropic do trenowania konkurencyjnej AI. Musk nazywa to półprawdami i mówi, że spór już rozwiązano. TVN24 nie podaje komentarza Anthropic.",
-     "why": "Pokazuje, że regulamin dostawcy AI może wpłynąć na codzienną pracę zespołów programistów.",
+     "title": "Przeglądarki porzucą certyfikaty P-256",
+     "lead": "Chrome, Edge i Firefox przestaną ufać urzędom certyfikacji z P-256 do 15 marca.",
+     "body": "To skutek słabości kryptografii znalezionych przez AI. Pięć amerykańskich agencji wydało 30 grudnia kolejny komunikat i zaleca szybkie przejście na kryptografię postkwantową. Nie potwierdzono ataków, a RSA w raporcie się nie pojawia. Krzywe P-384 i P-521 wyłączono z ostrzeżenia.",
+     "why": "Sprawdź, czy Twoje aplikacje .NET używają ECDSA P-256 w certyfikatach TLS, kluczach SSH lub tokenach ES256.",
      "important": true,
      "sources": [
       {
-       "name": "TVN24 Biznes",
-       "url": "https://tvn24.pl/biznes/tech/elon-musk-w-sporze-z-anthropic-o-skazone-dane-odcial-dostep-pracownikom-spacex-i-tesli-st9412489"
+       "name": "Tom's Hardware",
+       "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027"
       }
      ]
     },
     {
-     "title": "Szefowie pięciu firm AI przed Kongresem",
-     "lead": "Przesłuchanie zaplanowano na 9 lutego.",
-     "body": "Mają zeznawać Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman i Elon Musk. Przyszły szef komisji Frank Pallone zapowiada twarde, egzekwowalne zasady dla AI.",
-     "why": "Przepisy z USA mogą zmienić narzędzia AI, z których korzystasz w pracy.",
+     "title": "Nowy Jork: 72 godziny na zgłoszenie incydentu AI",
+     "lead": "Weszła w życie ustawa RAISE Act.",
+     "body": "Firmy muszą w tym czasie zgłaszać poważne incydenty bezpieczeństwa. Kara za pierwsze naruszenie może sięgnąć 3 mln dolarów.",
+     "why": "Podobne obowiązki mogą z czasem trafić do narzędzi, z których korzystasz.",
      "important": false,
      "sources": [
       {
-       "name": "AI.info",
-       "url": "https://ai.info/news/house-ai-ceos-hearing-february-2027"
+       "name": "RIO Rundown",
+       "url": "https://riorundown.substack.com/p/ai-news-jan-01-2027-ai-safety-privacy"
       }
      ]
     },
     {
-     "title": "Qwen4-35B na domowym komputerze",
-     "lead": "Nowe, mocno skompresowane wersje mieszczą się w 12–16 GB pamięci.",
-     "body": "Chodzi o łączną pamięć RAM i karty graficznej, a część modelu trzeba trzymać na SSD. Wersje 4-bitowe wymagają 21–25 GB. Model zbudowano m.in. do programowania z agentami. Najmniejsze wersje potrafią się zapętlać.",
-     "why": "Możesz przetestować lokalny model do kodu bez wysyłania go do chmury.",
+     "title": "Nvidia inwestuje w podłoża do układów",
+     "lead": "Ok. 6,1 mld dolarów trafi do Samsung Electro-Mechanics.",
+     "body": "Pieniądze sfinansują linie podłoży FC-BGA dla przyszłych procesorów graficznych. Formalna umowa jest spodziewana w styczniu.",
+     "why": "Wąskim gardłem sprzętu do AI są nie tylko same chipy.",
      "important": false,
      "sources": [
       {
-       "name": "AI.info",
-       "url": "https://ai.info/news/unsloth-qwen4-dynamic-35-local-16gb"
+       "name": "RIO Rundown",
+       "url": "https://riorundown.substack.com/p/ai-news-jan-01-2027-ai-safety-privacy"
       }
      ]
     }
@@ -431,41 +440,41 @@
    "name": "Nauka",
    "items": [
     {
-     "title": "Polacy starzeją się zdrowiej",
-     "lead": "Obciążenie chorobami typowe dla 65-latka osiągamy średnio w wieku 63,9 roku.",
-     "body": "W 1990 roku było to 55,6 roku. Badanie w „The Lancet Public Health” objęło 204 kraje. Różnica między skrajnymi krajami wzrosła do 35 lat. W Polsce kobiety mają nad mężczyznami aż 10,8 roku przewagi.",
-     "why": "Duża luka między płciami pokazuje, że mężczyźni w Polsce mają sporo do nadrobienia w profilaktyce.",
+     "title": "18 mln linii kodu jako dowód matematyczny",
+     "lead": "Anonimowy autor opublikował w języku Lean domniemany dowód fragmentu programu Langlandsa.",
+     "body": "Audyt prowadzony w MIT nie wykazał dotąd błędu, ale pełna weryfikacja trwa. Do sprawdzenia jest prawie 100 GB danych. Otwarte pozostaje pytanie, czy definicje w kodzie odpowiadają klasycznym problemom. Eksperci podejrzewają udział AI.",
+     "why": "Matematyka zaczyna przypominać przegląd ogromnego repozytorium.",
      "important": true,
      "sources": [
       {
        "name": "Nauka w Polsce",
-       "url": "https://naukawpolsce.pl/aktualnosci/news%2C116619%2Croznice-miedzy-krajami-pod-wzgledem-zdrowego-starzenia-sie-wynosza-juz-35"
+       "url": "https://naukawpolsce.pl/aktualnosci/news%2C116649%2Cdomniemany-matematyczny-kamien-z-rosetty-udostepniony-w-kodzie-lean-trwa"
       }
      ]
     },
     {
-     "title": "Curiosity z rekordem na Marsie",
-     "lead": "Żadna misja nie działała dłużej na powierzchni planety.",
-     "body": "Łazik wylądował w sierpniu 2012 roku. Poprzedni rekord, 5111 marsjańskich dób, należał do Opportunity. Z tej okazji Curiosity zrobił selfie złożone z 57 zdjęć.",
-     "why": "Ponad 14 lat pracy bez serwisu na miejscu to wzór niezawodności.",
+     "title": "Sonda Hera poleci do kolejnej planetoidy",
+     "lead": "W maju 2028 roku minie Benguellę o średnicy ok. 12 km.",
+     "body": "Do września 2027 roku Hera bada układ Didymos–Dimorphos, w który w 2022 roku uderzyła sonda DART. Potem wróci tam jeszcze późną jesienią 2028 roku. Misja ma trwać do marca 2029 roku.",
+     "why": "To praktyczny test obrony Ziemi przed planetoidami.",
      "important": false,
      "sources": [
       {
        "name": "Nauka w Polsce",
-       "url": "https://naukawpolsce.pl/aktualnosci/news%2C116624%2Clazik-curiosity-pobil-rekord-dlugosci-misji-na-powierzchni-marsa.html"
+       "url": "https://naukawpolsce.pl/aktualnosci/news%2C116631%2Cesa-sonda-hera-poleci-do-nastepnej-planetoidy.html"
       }
      ]
     },
     {
-     "title": "Styczeń i luty: COVID-19 i grypa naraz",
-     "lead": "Wirusolog spodziewa się nałożenia obu fal.",
-     "body": "Prof. Agnieszka Szuster-Ciesielska wskazuje na przełom stycznia i lutego. Lekarze już teraz notują coraz więcej zakażeń COVID-19.",
-     "why": "To dobry moment, by pomyśleć o szczepieniu.",
+     "title": "Dzikie kakaowce mogą uratować czekoladę",
+     "lead": "Uprawiane drzewa źle znoszą ocieplenie i szkodniki.",
+     "body": "Pomóc mogą dzikie odmiany z Amazonii.",
+     "why": "Od tego mogą zależeć przyszłe ceny czekolady.",
      "important": false,
      "sources": [
       {
        "name": "Nauka w Polsce",
-       "url": "https://naukawpolsce.pl/aktualnosci/news%2C116629%2Cwirusolog-na-przelomie-stycznia-i-lutego-czeka-nas-kumulacja-zachorowan-na"
+       "url": "https://naukawpolsce.pl/aktualnosci/news%2C116639%2Czmiany-klimatu-zagrazaja-czekoladzie.html"
       }
      ]
     }
@@ -476,112 +485,126 @@
    "name": "Hacker News",
    "items": [
     {
-     "title": "ChatGPT Desktop ma wysyłać lokalny kod",
-     "lead": "Według wpisu dzieje się tak mimo wyłączonego treningu i analityki.",
-     "body": "Artykuł był niedostępny, więc streszczamy go na podstawie dyskusji. Komentujący piszą, że wysyłane są też pliki niepotrzebne do zapytania. Samodzielnego Codex CLI i trybu z kluczem API ma to nie dotyczyć. W sprawdzonej, wczesnej wersji dyskusji nie było odpowiedzi OpenAI. (ChatGPT Desktop uploads local code with training and analytics off)",
-     "why": "Zanim otworzysz w takiej aplikacji kod firmowy, sprawdź zasady w pracy.",
+     "title": "River-1-Base: otwarty model 2,66 bln parametrów",
+     "lead": "Czteroosobowy zespół zbudował go w ok. 60 dni.",
+     "body": "(River-1-Base: 2.66T-parameter open-weight model) Na token aktywnych jest 52,8 mld parametrów, a kontekst ma milion tokenów. Twórcy podają 59,91% w teście SWE-bench Verified Func. To model bazowy, a nie gotowy asystent.",
+     "why": "Licencja pozwala na użycie komercyjne i dostrajanie.",
      "important": true,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+       "url": "https://river.ai/river-1-base"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=51133672"
+       "url": "https://news.ycombinator.com/item?id=51136885"
       }
      ],
-     "meta": "▲ 1030 · 368 komentarzy"
+     "meta": "▲ 1094 · 266 komentarzy"
     },
     {
-     "title": "Claude Desktop i tytuły czatów u firmy trzeciej",
-     "lead": "Autor twierdzi, że tytuły rozmów trafiały do Sift, firmy wykrywającej oszustwa.",
-     "body": "Jako dowód podaje pliki z pamięci podręcznej aplikacji na macOS. Miały tam być też identyfikator konta i dane o sprzęcie, ale nie treść wiadomości. Sift jest na publicznej liście podwykonawców Anthropic. Na stronie nie ma odpowiedzi firmy. (Claude Sift Beacon Evidence)",
-     "why": "Repozytorium zawiera polecenia, którymi sprawdzisz własną pamięć podręczną.",
-     "important": true,
-     "sources": [
-      {
-       "name": "artykuł",
-       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
-      },
-      {
-       "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=51130170"
-      }
-     ],
-     "meta": "▲ 1283 · 425 komentarzy"
-    },
-    {
-     "title": "Ile WhatsApp wie bez czytania wiadomości",
-     "lead": "Jeden rekord analityczny opisuje czat w 198 polach.",
-     "body": "Badacze rozebrali wersję na Maca. Znaleźli m.in. liczbę wiadomości, podglądy profilu i próby zrzutu ekranu. Szyfrowania nie złamano, a łączenia danych na serwerach nie zaobserwowano. (WhatsApp's metadata collection undermines end-to-end encryption)",
-     "why": "Dobry przykład, że samo szyfrowanie treści nie załatwia prywatności.",
+     "title": "localhost ma subdomeny od ręki",
+     "lead": "Adresy typu cokolwiek.localhost prowadzą do 127.0.0.1 bez żadnej konfiguracji.",
+     "body": "(localhost has automatic subdomains) Działa to na dowolnej głębokości i bez edycji /etc/hosts. Przeglądarki traktują takie adresy jako bezpieczne także bez HTTPS.",
+     "why": "Wygodne przy kilku aplikacjach ASP.NET Core naraz: osobne hosty zamiast samych portów.",
      "important": false,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://symbolic.software/blog/2026-12-30-whatsapp/"
+       "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=51129195"
+       "url": "https://news.ycombinator.com/item?id=51146184"
       }
      ],
-     "meta": "▲ 404 · 153 komentarzy"
+     "meta": "▲ 936 · 203 komentarzy"
     },
     {
-     "title": "Brendan Gregg: prompty do optymalizacji",
-     "lead": "Ekspert od wydajności pokazuje, jak zleca AI analizę profilu CPU.",
-     "body": "AI zbiera godzinny profil i układa ranking ok. 10 usprawnień z szacowanym zyskiem. Człowiek wybiera poprawki i zatwierdza zmiany. Gregg podkreśla, że trafność takich analiz trzeba mierzyć na setkach zadań. (Performance Prompts)",
-     "why": "Podobny prompt możesz wypróbować na profilu własnej aplikacji .NET.",
+     "title": "TRELLIS.3: generator 3D od Microsoftu",
+     "lead": "Model tworzy bryły, poprawia ich fragmenty i dzieli je na części.",
+     "body": "(TRELLIS.3) Pracuje bezpośrednio na geometrii i ma 3,88 mld parametrów. Można nim sterować przez agenta AI. Microsoft zastrzega, że to projekt badawczy, nie do użytku komercyjnego.",
+     "why": "Dobry materiał do eksperymentów z grafiką 3D na studiach.",
      "important": false,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html"
+       "url": "https://microsoft.github.io/TRELLIS.3/"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=51131787"
+       "url": "https://news.ycombinator.com/item?id=51148915"
       }
      ],
-     "meta": "▲ 224 · 36 komentarzy"
+     "meta": "▲ 750 · 243 komentarzy"
     },
     {
-     "title": "Lokalna AI na Macu: wystarczająco dobra",
-     "lead": "Mac Mini M4 z 24 GB pamięci osiągnął 70–80 tokenów na sekundę.",
-     "body": "Autorzy użyli modelu Qwen3.6-35B-A3B. MacBook Air z 16 GB dał ok. 25 tokenów na sekundę. Traktują to jako dodatek do płatnych usług, a nie zamiennik. (\"Good Enough\" Local Inference on Mac)",
-     "why": "Masz konkretne liczby, jeśli myślisz o sprzęcie pod lokalny model.",
+     "title": "Travis CI kończy działalność",
+     "lead": "Usługa ma działać tylko do 30 czerwca 2027 roku.",
+     "body": "(Tell HN: Travis CI shutting down by July 2027) Firma rozesłała klientom informację o zamknięciu platformy. Do tego czasu wszystko ma działać bez zmian.",
+     "why": "Jeśli jakiś projekt wciąż ma .travis.yml, zaplanuj migrację, np. do GitHub Actions.",
+     "important": false,
+     "sources": [
+      {
+       "name": "dyskusja HN",
+       "url": "https://news.ycombinator.com/item?id=51150413"
+      }
+     ],
+     "meta": "▲ 367 · 94 komentarzy"
+    },
+    {
+     "title": "OoOpsie: zajrzyj do środka procesora",
+     "lead": "Symulator w przeglądarce pokazuje wykonywanie instrukcji poza kolejnością, takt po takcie.",
+     "body": "(OoOpsie: A new project from Matt Godbolt) Widać kolejki, pamięć podręczną i błędy predykcji skoków. Są też pokazy Spectre i Meltdown. Własny program skompilujesz przez Compiler Explorer.",
+     "why": "Świetna pomoc do architektury komputerów.",
      "important": false,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/"
+       "url": "https://ooopsie.dev/"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=51132881"
+       "url": "https://news.ycombinator.com/item?id=51150192"
       }
      ],
-     "meta": "▲ 187 · 109 komentarzy"
+     "meta": "▲ 247 · 61 komentarzy"
     },
     {
-     "title": "Nimony 6.0: następca języka Nim",
-     "lead": "To pierwsze stabilne wydanie nowego kompilatora i języka.",
-     "body": "Ma własny generator kodu bez LLVM i GCC oraz jeden system współbieżności. Autorzy celują w systemy wbudowane i gry. Przed wydaniem naprawili ponad 600 błędów, które pomagały znaleźć modele AI. (Nimony 6.0.0 – The final evolution of Nim)",
-     "why": "Ciekawe porównanie z C#: wtyczki zamiast makr i typy generyczne sprawdzane przy deklaracji.",
+     "title": "A jeśli brakuje popytu na oprogramowanie?",
+     "lead": "Autor pyta, czy wąskim gardłem nie jest popyt zamiast podaży.",
+     "body": "(What if the bottleneck is software demand, not supply?) Wpis wywołał jedną z najdłuższych dyskusji dnia.",
+     "why": "Pytanie dotyczy wprost rynku pracy programistów.",
      "important": false,
      "sources": [
       {
        "name": "artykuł",
-       "url": "https://nimony.org/version_6_0_0.html"
+       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
       },
       {
        "name": "dyskusja HN",
-       "url": "https://news.ycombinator.com/item?id=51135159"
+       "url": "https://news.ycombinator.com/item?id=51147917"
       }
      ],
-     "meta": "▲ 88 · 21 komentarzy"
+     "meta": "▲ 542 · 486 komentarzy"
+    },
+    {
+     "title": "Zabawkowy telefon z ukrytym programem",
+     "lead": "Zabawka z Amazona ma w sobie kod, który łączy się z serwerem i wysyła SMS-y na polecenie.",
+     "body": "(A toy phone sold on Amazon had a hidden program in it…) Zabawka raczej nie ma jak połączyć się z siecią. Ten sam program znaleziono jednak w oprogramowaniu pięciu innych telefonów. Autor nie ma dowodów na oszustwa i przejął wolną domenę serwera.",
+     "why": "Ciekawy przykład analizy firmware'u krok po kroku.",
+     "important": false,
+     "sources": [
+      {
+       "name": "artykuł",
+       "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home"
+      },
+      {
+       "name": "dyskusja HN",
+       "url": "https://news.ycombinator.com/item?id=51144190"
+      }
+     ],
+     "meta": "▲ 322 · 109 komentarzy"
     }
    ]
   }
